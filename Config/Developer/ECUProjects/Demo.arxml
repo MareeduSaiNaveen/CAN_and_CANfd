@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--This file was saved with a tool from Vector Informatik GmbH-->
+<AUTOSAR xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd" xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="814b7a394f733e4a8c748793c7d40ba2">
+      <SHORT-NAME>System</SHORT-NAME>
+      <ELEMENTS>
+        <SYSTEM UUID="Na31609215dd026d88d20339xMa31495315f054e1675583a00">
+          <SHORT-NAME>VectorEthernetDemo</SHORT-NAME>
+          <MAPPINGS>
+            <SYSTEM-MAPPING UUID="B8A99389-6F84-4BFF-B8B2-7C7C3C658697">
+              <SHORT-NAME>VectorEthernetDemo_MPPNG</SHORT-NAME>
+              <DATA-MAPPINGS>
+                <CLIENT-SERVER-TO-SIGNAL-MAPPING>
+                  <CALL-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Add_call</CALL-SIGNAL-REF>
+                  <CLIENT-SERVER-OPERATION-IREF>
+                    <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/System/VectorEthernetDemo/VectorEthernetDemo</CONTEXT-COMPOSITION-REF>
+                    <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_MathsInterface</CONTEXT-PORT-REF>
+                    <TARGET-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/SoftwareTypes/Interfaces/SI_MathsInterface/Add</TARGET-OPERATION-REF>
+                  </CLIENT-SERVER-OPERATION-IREF>
+                  <RETURN-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Add_return</RETURN-SIGNAL-REF>
+                </CLIENT-SERVER-TO-SIGNAL-MAPPING>
+                <CLIENT-SERVER-TO-SIGNAL-MAPPING>
+                  <CALL-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Divide_call</CALL-SIGNAL-REF>
+                  <CLIENT-SERVER-OPERATION-IREF>
+                    <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/System/VectorEthernetDemo/VectorEthernetDemo</CONTEXT-COMPOSITION-REF>
+                    <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_MathsInterface</CONTEXT-PORT-REF>
+                    <TARGET-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/SoftwareTypes/Interfaces/SI_MathsInterface/Divide</TARGET-OPERATION-REF>
+                  </CLIENT-SERVER-OPERATION-IREF>
+                  <RETURN-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Divide_return</RETURN-SIGNAL-REF>
+                </CLIENT-SERVER-TO-SIGNAL-MAPPING>
+                <CLIENT-SERVER-TO-SIGNAL-MAPPING>
+                  <CALL-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Multiply_call</CALL-SIGNAL-REF>
+                  <CLIENT-SERVER-OPERATION-IREF>
+                    <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/System/VectorEthernetDemo/VectorEthernetDemo</CONTEXT-COMPOSITION-REF>
+                    <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_MathsInterface</CONTEXT-PORT-REF>
+                    <TARGET-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/SoftwareTypes/Interfaces/SI_MathsInterface/Multiply</TARGET-OPERATION-REF>
+                  </CLIENT-SERVER-OPERATION-IREF>
+                  <RETURN-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Multiply_return</RETURN-SIGNAL-REF>
+                </CLIENT-SERVER-TO-SIGNAL-MAPPING>
+                <CLIENT-SERVER-TO-SIGNAL-MAPPING>
+                  <CALL-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Substract_call</CALL-SIGNAL-REF>
+                  <CLIENT-SERVER-OPERATION-IREF>
+                    <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/System/VectorEthernetDemo/VectorEthernetDemo</CONTEXT-COMPOSITION-REF>
+                    <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_MathsInterface</CONTEXT-PORT-REF>
+                    <TARGET-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/SoftwareTypes/Interfaces/SI_MathsInterface/Substract</TARGET-OPERATION-REF>
+                  </CLIENT-SERVER-OPERATION-IREF>
+                  <RETURN-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Substract_return</RETURN-SIGNAL-REF>
+                </CLIENT-SERVER-TO-SIGNAL-MAPPING>
+                <SENDER-RECEIVER-TO-SIGNAL-MAPPING>
+                  <DATA-ELEMENT-IREF>
+                    <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/System/VectorEthernetDemo/VectorEthernetDemo</CONTEXT-COMPOSITION-REF>
+                    <CONTEXT-PORT-REF DEST="R-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_EchoInterface</CONTEXT-PORT-REF>
+                    <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/SoftwareTypes/Interfaces/EchoInterface/Echo</TARGET-DATA-PROTOTYPE-REF>
+                  </DATA-ELEMENT-IREF>
+                  <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Basics_Echo</SYSTEM-SIGNAL-REF>
+                </SENDER-RECEIVER-TO-SIGNAL-MAPPING>
+                <SENDER-RECEIVER-TO-SIGNAL-MAPPING>
+                  <DATA-ELEMENT-IREF>
+                    <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/System/VectorEthernetDemo/VectorEthernetDemo</CONTEXT-COMPOSITION-REF>
+                    <CONTEXT-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_TriangleInterface</CONTEXT-PORT-REF>
+                    <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/SoftwareTypes/Interfaces/TriangleInterface/Triangle</TARGET-DATA-PROTOTYPE-REF>
+                  </DATA-ELEMENT-IREF>
+                  <SYSTEM-SIGNAL-REF DEST="SYSTEM-SIGNAL">/Communication/SystemSignals/Maths_Triangle</SYSTEM-SIGNAL-REF>
+                </SENDER-RECEIVER-TO-SIGNAL-MAPPING>
+              </DATA-MAPPINGS>
+              <SW-MAPPINGS>
+                <SWC-TO-ECU-MAPPING UUID="imex_a31609215dd026d88d62def_a31609215dd026d88d62dd1">
+                  <SHORT-NAME>SW_NET_Component_Mapping358</SHORT-NAME>
+                  <COMPONENT-IREFS>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/System/VectorEthernetDemo/VectorEthernetDemo</CONTEXT-COMPOSITION-REF>
+                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/ServiceImpl</CONTEXT-COMPONENT-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/SoftwareTypes/ComponentTypes/ServiceImpl/P_Maths_MyECU</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                  </COMPONENT-IREFS>
+                  <ECU-INSTANCE-REF DEST="ECU-INSTANCE">/ECU/MyECU</ECU-INSTANCE-REF>
+                </SWC-TO-ECU-MAPPING>
+                <SWC-TO-ECU-MAPPING UUID="imex_a31609215dd026d88d63cd5_a31609215dd026d88d63cb7">
+                  <SHORT-NAME>SW_NET_Component_Mapping361</SHORT-NAME>
+                  <COMPONENT-IREFS>
+                    <COMPONENT-IREF>
+                      <CONTEXT-COMPOSITION-REF DEST="ROOT-SW-COMPOSITION-PROTOTYPE">/System/VectorEthernetDemo/VectorEthernetDemo</CONTEXT-COMPOSITION-REF>
+                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/ServiceImpl</CONTEXT-COMPONENT-REF>
+                      <TARGET-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/SoftwareTypes/ComponentTypes/ServiceImpl/C_Basics_MyECU</TARGET-COMPONENT-REF>
+                    </COMPONENT-IREF>
+                  </COMPONENT-IREFS>
+                  <ECU-INSTANCE-REF DEST="ECU-INSTANCE">/ECU/MyECU</ECU-INSTANCE-REF>
+                </SWC-TO-ECU-MAPPING>
+              </SW-MAPPINGS>
+            </SYSTEM-MAPPING>
+          </MAPPINGS>
+          <ROOT-SOFTWARE-COMPOSITIONS>
+            <ROOT-SW-COMPOSITION-PROTOTYPE UUID="Na31609215dd026d88d61edfXNa31609215dd026d88d61ec100">
+              <SHORT-NAME>VectorEthernetDemo</SHORT-NAME>
+              <SOFTWARE-COMPOSITION-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo</SOFTWARE-COMPOSITION-TREF>
+            </ROOT-SW-COMPOSITION-PROTOTYPE>
+          </ROOT-SOFTWARE-COMPOSITIONS>
+        </SYSTEM>
+      </ELEMENTS>
+    </AR-PACKAGE>
+    <AR-PACKAGE UUID="a6d3ea9731e031668c161933c19cb8d6">
+      <SHORT-NAME>SoftwareTypes</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="5a099a20b9943503bdbfb2d67e1094a4">
+          <SHORT-NAME>ComponentTypes</SHORT-NAME>
+          <ELEMENTS>
+            <COMPOSITION-SW-COMPONENT-TYPE UUID="Na31609215dd026d88d61e97XNa31609215dd026d88d61e7900">
+              <SHORT-NAME>VectorEthernetDemo</SHORT-NAME>
+              <PORTS>
+                <P-PORT-PROTOTYPE UUID="F16CCF46-3B61-463D-AD46-6AFAF5721B5C">
+                  <SHORT-NAME>SI_MathsInterface</SHORT-NAME>
+                  <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/SoftwareTypes/Interfaces/SI_MathsInterface</PROVIDED-INTERFACE-TREF>
+                </P-PORT-PROTOTYPE>
+                <P-PORT-PROTOTYPE UUID="5F44E409-6E6B-4741-A52C-D4511F92EE8B">
+                  <SHORT-NAME>SI_TriangleInterface</SHORT-NAME>
+                  <PROVIDED-COM-SPECS>
+                    <NONQUEUED-SENDER-COM-SPEC>
+                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/SoftwareTypes/Interfaces/TriangleInterface/Triangle</DATA-ELEMENT-REF>
+                    </NONQUEUED-SENDER-COM-SPEC>
+                  </PROVIDED-COM-SPECS>
+                  <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/SoftwareTypes/Interfaces/TriangleInterface</PROVIDED-INTERFACE-TREF>
+                </P-PORT-PROTOTYPE>
+                <R-PORT-PROTOTYPE UUID="A6F7CCA3-6B06-47CD-86F6-57C885E2C78A">
+                  <SHORT-NAME>SI_EchoInterface</SHORT-NAME>
+                  <REQUIRED-COM-SPECS>
+                    <NONQUEUED-RECEIVER-COM-SPEC>
+                      <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/SoftwareTypes/Interfaces/EchoInterface/Echo</DATA-ELEMENT-REF>
+                      <MAX-DELTA-COUNTER-INIT>-1</MAX-DELTA-COUNTER-INIT>
+                      <USES-END-TO-END-PROTECTION>false</USES-END-TO-END-PROTECTION>
+                      <ALIVE-TIMEOUT>0</ALIVE-TIMEOUT>
+                      <ENABLE-UPDATE>false</ENABLE-UPDATE>
+                      <FILTER>
+                        <DATA-FILTER-TYPE>ALWAYS</DATA-FILTER-TYPE>
+                      </FILTER>
+                      <HANDLE-NEVER-RECEIVED>false</HANDLE-NEVER-RECEIVED>
+                    </NONQUEUED-RECEIVER-COM-SPEC>
+                  </REQUIRED-COM-SPECS>
+                  <REQUIRED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/SoftwareTypes/Interfaces/EchoInterface</REQUIRED-INTERFACE-TREF>
+                </R-PORT-PROTOTYPE>
+              </PORTS>
+              <COMPONENTS>
+                <SW-COMPONENT-PROTOTYPE UUID="Na31609215dd026d88d61f7dXNa31609215dd026d88d61f5f00">
+                  <SHORT-NAME>ServiceImpl</SHORT-NAME>
+                  <TYPE-TREF DEST="COMPOSITION-SW-COMPONENT-TYPE">/SoftwareTypes/ComponentTypes/ServiceImpl</TYPE-TREF>
+                </SW-COMPONENT-PROTOTYPE>
+                <SW-COMPONENT-PROTOTYPE UUID="CC9290C1-6C35-49E1-B057-9B0FB8D8CFEB">
+                  <SHORT-NAME>ServiceControl</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="DV:DEV">
+                        <SD GID="DV:ImportModePreset">Keep</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <TYPE-TREF DEST="APPLICATION-SW-COMPONENT-TYPE">/ComponentTypes/ServiceControl</TYPE-TREF>
+                </SW-COMPONENT-PROTOTYPE>
+              </COMPONENTS>
+              <CONNECTORS>
+                <DELEGATION-SW-CONNECTOR UUID="F42BA45C-9A43-418E-A00B-CF344E1FE8DB">
+                  <SHORT-NAME>Assembly_Triangle</SHORT-NAME>
+                  <INNER-PORT-IREF>
+                    <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/ServiceImpl</CONTEXT-COMPONENT-REF>
+                      <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/ServiceImpl/SI_TriangleInterface</TARGET-P-PORT-REF>
+                    </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                  </INNER-PORT-IREF>
+                  <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_TriangleInterface</OUTER-PORT-REF>
+                </DELEGATION-SW-CONNECTOR>
+                <DELEGATION-SW-CONNECTOR UUID="80471732-47CE-4760-95DF-5A312649E173">
+                  <SHORT-NAME>Assembly_Maths</SHORT-NAME>
+                  <INNER-PORT-IREF>
+                    <P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/ServiceImpl</CONTEXT-COMPONENT-REF>
+                      <TARGET-P-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/ServiceImpl/SI_MathsInterface</TARGET-P-PORT-REF>
+                    </P-PORT-IN-COMPOSITION-INSTANCE-REF>
+                  </INNER-PORT-IREF>
+                  <OUTER-PORT-REF DEST="P-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_MathsInterface</OUTER-PORT-REF>
+                </DELEGATION-SW-CONNECTOR>
+                <DELEGATION-SW-CONNECTOR UUID="BF87C545-DFF1-4ABA-A507-2ACC6CDCDBCA">
+                  <SHORT-NAME>Assembly_Echo</SHORT-NAME>
+                  <INNER-PORT-IREF>
+                    <R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                      <CONTEXT-COMPONENT-REF DEST="SW-COMPONENT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/ServiceImpl</CONTEXT-COMPONENT-REF>
+                      <TARGET-R-PORT-REF DEST="R-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/ServiceImpl/SI_EchoInterface</TARGET-R-PORT-REF>
+                    </R-PORT-IN-COMPOSITION-INSTANCE-REF>
+                  </INNER-PORT-IREF>
+                  <OUTER-PORT-REF DEST="R-PORT-PROTOTYPE">/SoftwareTypes/ComponentTypes/VectorEthernetDemo/SI_EchoInterface</OUTER-PORT-REF>
+                </DELEGATION-SW-CONNECTOR>
+              </CONNECTORS>
+            </COMPOSITION-SW-COMPONENT-TYPE>
+          </ELEMENTS>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+    <AR-PACKAGE UUID="7A34285F-5393-4416-8326-DA26C644A1AB">
+      <SHORT-NAME>VehicleProject</SHORT-NAME>
+    </AR-PACKAGE>
+    <AR-PACKAGE UUID="395DC2E2-57CC-40E5-A282-3BF98894E7D9">
+      <SHORT-NAME>ECUCompositionTypes</SHORT-NAME>
+    </AR-PACKAGE>
+    <AR-PACKAGE UUID="58D5BFFD-EDA6-4E67-89DD-7C22F8C0D07A">
+      <SHORT-NAME>Systems</SHORT-NAME>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

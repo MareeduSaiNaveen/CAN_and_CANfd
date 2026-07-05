@@ -1,0 +1,16 @@
+/*@!Encoding:1252*/
+includes
+{
+  
+}
+
+variables
+{
+  
+}
+
+on sysvar_update sysvar::Udef::MyECU::UserDefined::VttSysVar_ResetRequestDiva
+{
+  @VTT::MyECU::UserDefined::VttSysVar_ResetRequest = @this;
+}
+

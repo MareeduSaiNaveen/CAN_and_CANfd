@@ -1,0 +1,6 @@
+[*]	Start of measurement 04:46:19.280 pm
+[W]	Node '<< default >>' (NodeLayer) LIN channel 1: LIN API call LINStopScheduler() ignored! This command can only be used when LIN-Master node is simulated!
+[*]	Test Started Fri Apr 10 16:46:20 2026
+[*]	DEBUG: 5 sec timer triggered
+[*]	PASS: Transmission started after 5 sec Fri Apr 10 16:46:27 2026
+[*]	End of measurement 04:47:48.880 pm

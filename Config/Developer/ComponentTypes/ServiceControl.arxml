@@ -1,0 +1,1027 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--This file was saved with a tool from Vector Informatik GmbH-->
+<AUTOSAR xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00044.xsd" xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="E5904E03-9CCF-4CC5-AE66-C7F9AFA7EB01">
+      <SHORT-NAME>ComponentTypes</SHORT-NAME>
+      <ELEMENTS>
+        <APPLICATION-SW-COMPONENT-TYPE UUID="6BC54E1C-1E40-41AA-927A-61AA8AA095E4">
+          <SHORT-NAME>ServiceControl</SHORT-NAME>
+          <PORTS>
+            <P-PORT-PROTOTYPE UUID="1C41187B-0490-4C60-90B4-3C0EF8B99519">
+              <SHORT-NAME>Request_SDC_C_CSI_Basics_0bfbbc03</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <NONQUEUED-SENDER-COM-SPEC>
+                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdClientServiceRequest_BswM_MDGP_SDC_SdClientServiceRequest/requestedMode</DATA-ELEMENT-REF>
+                </NONQUEUED-SENDER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdClientServiceRequest_BswM_MDGP_SDC_SdClientServiceRequest</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="7F653558-F4A3-41F1-9241-352919D2354A">
+              <SHORT-NAME>Request_SDC_C_CSI_Basics_0bfbbc03_CEG_CEG_Basics_72dd3cbe</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <NONQUEUED-SENDER-COM-SPEC>
+                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdConsumedEventGroupRequest_BswM_MDGP_SDC_SdConsumedEventGroupRequest/requestedMode</DATA-ELEMENT-REF>
+                </NONQUEUED-SENDER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdConsumedEventGroupRequest_BswM_MDGP_SDC_SdConsumedEventGroupRequest</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="C2BA4222-3302-492F-87A8-4A15C5DE8720">
+              <SHORT-NAME>Request_SDC_S_PSI_Maths_5547a58a</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <NONQUEUED-SENDER-COM-SPEC>
+                  <DATA-ELEMENT-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdServerServiceRequest_BswM_MDGP_SDC_SdServerServiceRequest/requestedMode</DATA-ELEMENT-REF>
+                </NONQUEUED-SENDER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="SENDER-RECEIVER-INTERFACE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdServerServiceRequest_BswM_MDGP_SDC_SdServerServiceRequest</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <R-PORT-PROTOTYPE UUID="A1712867-919D-46B2-9CC7-F1E3501E78E5">
+              <SHORT-NAME>Switch_SDC_Mode_C_CSI_Basics_0bfbbc03</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <REQUIRED-COM-SPECS>
+                <MODE-SWITCH-RECEIVER-COM-SPEC>
+                  <MODE-GROUP-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdClientServiceState/BswM_MDGP_SDC_SdClientServiceState</MODE-GROUP-REF>
+                </MODE-SWITCH-RECEIVER-COM-SPEC>
+              </REQUIRED-COM-SPECS>
+              <REQUIRED-INTERFACE-TREF DEST="MODE-SWITCH-INTERFACE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdClientServiceState</REQUIRED-INTERFACE-TREF>
+            </R-PORT-PROTOTYPE>
+            <R-PORT-PROTOTYPE UUID="F292B2A4-1FF2-4655-91D8-9AC5E19D279A">
+              <SHORT-NAME>Switch_SDC_Mode_C_CSI_Basics_0bfbbc03_CEG_CEG_Basics_72dd3cbe</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <REQUIRED-COM-SPECS>
+                <MODE-SWITCH-RECEIVER-COM-SPEC>
+                  <MODE-GROUP-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdConsumedEventGroupState/BswM_MDGP_SDC_SdConsumedEventGroupState</MODE-GROUP-REF>
+                </MODE-SWITCH-RECEIVER-COM-SPEC>
+              </REQUIRED-COM-SPECS>
+              <REQUIRED-INTERFACE-TREF DEST="MODE-SWITCH-INTERFACE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdConsumedEventGroupState</REQUIRED-INTERFACE-TREF>
+            </R-PORT-PROTOTYPE>
+            <R-PORT-PROTOTYPE UUID="E05F2BA5-52B8-4150-94AB-F5ACF16D584B">
+              <SHORT-NAME>Switch_SDC_Mode_S_PSI_Maths_5547a58a_EH_EH_Maths_8810a8d8</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <REQUIRED-COM-SPECS>
+                <MODE-SWITCH-RECEIVER-COM-SPEC>
+                  <MODE-GROUP-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdEventHandlerState/BswM_MDGP_SDC_SdEventHandlerState</MODE-GROUP-REF>
+                </MODE-SWITCH-RECEIVER-COM-SPEC>
+              </REQUIRED-COM-SPECS>
+              <REQUIRED-INTERFACE-TREF DEST="MODE-SWITCH-INTERFACE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdEventHandlerState</REQUIRED-INTERFACE-TREF>
+            </R-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="1B2FAA72-0265-4D5B-B07A-38A3BFA9A1CF">
+              <SHORT-NAME>SecurityAccess_Unlocked_L2</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_Unlocked_L2/GetSeed</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_Unlocked_L2/CompareKey</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_Unlocked_L2</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="33B06355-2460-4272-982A-07F5E191AC7C">
+              <SHORT-NAME>SecurityAccess_UnlockedL1</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_UnlockedL1/GetSeed</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_UnlockedL1/CompareKey</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_UnlockedL1</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="C4B62AAD-E99B-4D3E-BA7E-091FA571C51C">
+              <SHORT-NAME>DataServices_DID_0xF410_DID_Data</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF410_DID_Data/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF410_DID_Data/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF410_DID_Data</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="C7B64A99-BBF8-4280-94C9-C6DC9A54E498">
+              <SHORT-NAME>DataServices_DID_0xF412_DID_Data</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF412_DID_Data/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF412_DID_Data/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF412_DID_Data</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="D3E719EA-8723-4F97-8EA5-07C541A86EC1">
+              <SHORT-NAME>DataServices_DID_0xF413_DID_Data</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF413_DID_Data/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF413_DID_Data/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF413_DID_Data</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="2878D760-20E2-4EA5-A704-0683B13F8C9B">
+              <SHORT-NAME>DataServices_EcuIdentification_Part_Number</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_EcuIdentification_Part_Number/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_EcuIdentification_Part_Number/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_EcuIdentification_Part_Number/WriteData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_EcuIdentification_Part_Number</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="DAD0641F-B8A4-4C68-B891-EE405E065A43">
+              <SHORT-NAME>DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="65B46FC5-DB13-4371-B876-2BBB7603A0DF">
+              <SHORT-NAME>DataServices_Example_ReadWriteData_GlobalTime</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadWriteData_GlobalTime/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadWriteData_GlobalTime/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadWriteData_GlobalTime/WriteData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadWriteData_GlobalTime</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="719D994B-4B00-4B3F-9C01-7D8582D70FE8">
+              <SHORT-NAME>DataServices_Example_WriteOnlyDID_DID_DataObject</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_WriteOnlyDID_DID_DataObject/WriteData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_WriteOnlyDID_DID_DataObject</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="0EACB1DA-535D-47F2-BA45-36C8C7AF3C59">
+              <SHORT-NAME>DataServices_Hardware_Version_Hardware_Version_Number</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Hardware_Version_Hardware_Version_Number/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Hardware_Version_Hardware_Version_Number/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Hardware_Version_Hardware_Version_Number/WriteData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_Hardware_Version_Hardware_Version_Number</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="0C62D175-0F44-495E-820A-9A74AB82503B">
+              <SHORT-NAME>DataServices_PeriodicDataSample_DataRecord</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_PeriodicDataSample_DataRecord/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_PeriodicDataSample_DataRecord/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_PeriodicDataSample_DataRecord</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="73CA1B30-277B-4D0A-AE5A-EA1ADF5550FE">
+              <SHORT-NAME>DataServices_SampleIoControl_DID_Data</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/ReturnControlToECU</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/ResetToDefault</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/FreezeCurrentState</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/ShortTermAdjustment</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="FDFDA944-CF59-40A8-9B29-438FCECAC660">
+              <SHORT-NAME>DataServices_SerialNumber_SerialNumber</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SerialNumber_SerialNumber/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SerialNumber_SerialNumber/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SerialNumber_SerialNumber/WriteData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_SerialNumber_SerialNumber</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="96A0541A-97D2-4037-9A8A-8FE56C48183C">
+              <SHORT-NAME>DataServices_Spare_Part_Number_Spare_Part_Number</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Spare_Part_Number_Spare_Part_Number/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Spare_Part_Number_Spare_Part_Number/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Spare_Part_Number_Spare_Part_Number/WriteData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_Spare_Part_Number_Spare_Part_Number</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="72CC4ED5-589D-48E4-8E8C-4DC0F73D5B1D">
+              <SHORT-NAME>DataServices_Vehicle_Identification_VIN</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Vehicle_Identification_VIN/ReadData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Vehicle_Identification_VIN/ConditionCheckRead</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Vehicle_Identification_VIN/WriteData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_Vehicle_Identification_VIN</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+            <P-PORT-PROTOTYPE UUID="16F4BF84-7766-4FF4-99EF-47CFA9FC0C3B">
+              <SHORT-NAME>DataServices_Write_Inactive_SW_Fingerprint_CombinedSignal</SHORT-NAME>
+              <ADMIN-DATA>
+                <SDGS>
+                  <SDG GID="DV:DEV">
+                    <SD GID="DV:ImportModePreset">Keep</SD>
+                  </SDG>
+                </SDGS>
+              </ADMIN-DATA>
+              <PROVIDED-COM-SPECS>
+                <SERVER-COM-SPEC>
+                  <OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Write_Inactive_SW_Fingerprint_CombinedSignal/WriteData</OPERATION-REF>
+                  <QUEUE-LENGTH>1</QUEUE-LENGTH>
+                </SERVER-COM-SPEC>
+              </PROVIDED-COM-SPECS>
+              <PROVIDED-INTERFACE-TREF DEST="CLIENT-SERVER-INTERFACE">/MICROSAR/Dcm_swc/Interfaces/DataServices_Write_Inactive_SW_Fingerprint_CombinedSignal</PROVIDED-INTERFACE-TREF>
+            </P-PORT-PROTOTYPE>
+          </PORTS>
+          <INTERNAL-BEHAVIORS>
+            <SWC-INTERNAL-BEHAVIOR UUID="F4A9322F-48F5-4C18-9658-F0B9BD867450">
+              <SHORT-NAME>ServiceControl_InternalBehavior</SHORT-NAME>
+              <DATA-TYPE-MAPPING-REFS>
+                <DATA-TYPE-MAPPING-REF DEST="DATA-TYPE-MAPPING-SET">/MICROSAR/BswM_swc/BswMMappingSet</DATA-TYPE-MAPPING-REF>
+              </DATA-TYPE-MAPPING-REFS>
+              <EVENTS>
+                <INIT-EVENT UUID="36AAE2A1-9BAC-40AB-BA36-93583E75D3FF">
+                  <SHORT-NAME>ServiceControl_InitEvent</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_Init</START-ON-EVENT-REF>
+                </INIT-EVENT>
+                <TIMING-EVENT UUID="D9FCB9F0-95EF-4B0D-A377-711F223E382F">
+                  <SHORT-NAME>TMT_ServiceControl_Main</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_Main</START-ON-EVENT-REF>
+                  <PERIOD>0.05</PERIOD>
+                </TIMING-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="427E43E0-6036-4937-9BFB-8F4C9849BB97">
+                  <SHORT-NAME>OIT_ServiceControl_SecurityAccess_Unlocked_L2_CompareKey_SecurityAccess_Unlocked_L2_CompareKey</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_SecurityAccess_Unlocked_L2_CompareKey</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/SecurityAccess_Unlocked_L2</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_Unlocked_L2/CompareKey</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="FAB0E3DC-03C7-4318-BDE1-8C9B25D2F34D">
+                  <SHORT-NAME>OIT_ServiceControl_SecurityAccess_Unlocked_L2_GetSeed_SecurityAccess_Unlocked_L2_GetSeed</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_SecurityAccess_Unlocked_L2_GetSeed</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/SecurityAccess_Unlocked_L2</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_Unlocked_L2/GetSeed</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="BF574CAB-3AE0-4329-A562-FE3CF6754A90">
+                  <SHORT-NAME>OIT_ServiceControl_SecurityAccess_UnlockedL1_CompareKey_SecurityAccess_UnlockedL1_CompareKey</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_SecurityAccess_UnlockedL1_CompareKey</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/SecurityAccess_UnlockedL1</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_UnlockedL1/CompareKey</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="0991A08F-B917-4EFF-B283-881C632333B9">
+                  <SHORT-NAME>OIT_ServiceControl_SecurityAccess_UnlockedL1_GetSeed_SecurityAccess_UnlockedL1_GetSeed</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_SecurityAccess_UnlockedL1_GetSeed</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/SecurityAccess_UnlockedL1</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/SecurityAccess_UnlockedL1/GetSeed</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="A623651A-558A-44A4-A568-F03BB3490FB9">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_DID_0xF410_DID_Data_ConditionCheckRead_DataServices_DID_0xF410_DID_Data_ConditionCheckRead</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_DID_0xF410_DID_Data_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_DID_0xF410_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF410_DID_Data/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="87612E9D-908B-45B5-BD8E-013E78FD7BA7">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_DID_0xF410_DID_Data_ReadData_DataServices_DID_0xF410_DID_Data_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_DID_0xF410_DID_Data_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_DID_0xF410_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF410_DID_Data/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="BC51D218-60C2-4E40-A2D8-F8FEB7FB16C6">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_DID_0xF412_DID_Data_ConditionCheckRead_DataServices_DID_0xF412_DID_Data_ConditionCheckRead</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_DID_0xF412_DID_Data_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_DID_0xF412_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF412_DID_Data/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="F9F84A6C-B198-4714-A96D-31CB44C018E8">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_DID_0xF412_DID_Data_ReadData_DataServices_DID_0xF412_DID_Data_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_DID_0xF412_DID_Data_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_DID_0xF412_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF412_DID_Data/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="4DDC53BB-4B46-4D0C-B93E-5A01D4A56268">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_DID_0xF413_DID_Data_ConditionCheckRead_DataServices_DID_0xF413_DID_Data_ConditionCheckRead</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_DID_0xF413_DID_Data_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_DID_0xF413_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF413_DID_Data/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="EEF51113-4441-4259-856C-7A5BA54F73FB">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_DID_0xF413_DID_Data_ReadData_DataServices_DID_0xF413_DID_Data_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_DID_0xF413_DID_Data_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_DID_0xF413_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_DID_0xF413_DID_Data/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="42C0E1A8-7C5B-4769-9C6D-CB512D0CC665">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_EcuIdentification_Part_Number_WriteData_DataServices_EcuIdentification_Part_Number_WriteData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_EcuIdentification_Part_Number_WriteData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_EcuIdentification_Part_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_EcuIdentification_Part_Number/WriteData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="4CDC9223-37FE-440D-BD34-6FDCD9B993A2">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_EcuIdentification_Part_Number_ConditionCheckRead_DataServices_EcuIdentification_Part_Num6BFA7C86</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_EcuIdentification_Part_Number_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_EcuIdentification_Part_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_EcuIdentification_Part_Number/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="DDF76F5B-7815-40B5-AA92-1372AA0863FA">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_EcuIdentification_Part_Number_ReadData_DataServices_EcuIdentification_Part_Number_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_EcuIdentification_Part_Number_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_EcuIdentification_Part_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_EcuIdentification_Part_Number/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="8208AC06-19F1-42E6-B052-02D7A2A0C7DA">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime_ConditionCheckRead_DataServices_Example_ReadOnly32CCCE20</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="FC7865A2-F3F7-4888-B978-C8E877F02F4F">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime_ReadData_DataServices_Example_ReadOnlyDID_DID_Da29224D07</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="FF3CED03-877E-484B-AA3E-10C777F5E52A">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_WriteData_DataServices_Example_ReadWriteData_GlobalTime3F3DA69C</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_WriteData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Example_ReadWriteData_GlobalTime</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadWriteData_GlobalTime/WriteData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="EA010860-C51A-4D23-A7D7-AEDA95287C54">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_ConditionCheckRead_DataServices_Example_ReadWriteData_G61E8C40B</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Example_ReadWriteData_GlobalTime</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadWriteData_GlobalTime/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="6163C89D-8DD0-4A07-94BA-868E56E72381">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_ReadData_DataServices_Example_ReadWriteData_GlobalTime_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Example_ReadWriteData_GlobalTime</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_ReadWriteData_GlobalTime/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="B899B97B-50F0-4EAE-AEFA-6BEC99B253F9">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Example_WriteOnlyDID_DID_DataObject_WriteData_DataServices_Example_WriteOnlyDID_DID_DataFE2C3054</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Example_WriteOnlyDID_DID_DataObject_WriteData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Example_WriteOnlyDID_DID_DataObject</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Example_WriteOnlyDID_DID_DataObject/WriteData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="A32D6188-AB9F-47D0-BC63-ABC7B7205F35">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_WriteData_DataServices_Hardware_Version_HardwarE4456EC9</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_WriteData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Hardware_Version_Hardware_Version_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Hardware_Version_Hardware_Version_Number/WriteData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="082C0930-6405-4562-84D3-B80AAC44D638">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_ConditionCheckRead_DataServices_Hardware_Versio058BD968</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Hardware_Version_Hardware_Version_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Hardware_Version_Hardware_Version_Number/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="E138F765-A825-4816-A939-EDDE446E7073">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_ReadData_DataServices_Hardware_Version_Hardware6479A026</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Hardware_Version_Hardware_Version_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Hardware_Version_Hardware_Version_Number/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="E6939443-8C01-46CB-9283-C48D262BDFB8">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_PeriodicDataSample_DataRecord_ConditionCheckRead_DataServices_PeriodicDataSample_DataRec5339801A</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_PeriodicDataSample_DataRecord_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_PeriodicDataSample_DataRecord</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_PeriodicDataSample_DataRecord/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="D5C6810C-FC3A-4292-B6EB-D215DB7CD972">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_PeriodicDataSample_DataRecord_ReadData_DataServices_PeriodicDataSample_DataRecord_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_PeriodicDataSample_DataRecord_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_PeriodicDataSample_DataRecord</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_PeriodicDataSample_DataRecord/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="EE470CFA-F907-4C56-BB41-458FAB252DE3">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_SampleIoControl_DID_Data_ShortTermAdjustment_DataServices_SampleIoControl_DID_Data_Short3D01830C</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_SampleIoControl_DID_Data_ShortTermAdjustment</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_SampleIoControl_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/ShortTermAdjustment</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="5E27E005-6D74-4C93-B816-1B21E7D095DB">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_SampleIoControl_DID_Data_FreezeCurrentState_DataServices_SampleIoControl_DID_Data_Freeze76DDB343</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_SampleIoControl_DID_Data_FreezeCurrentState</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_SampleIoControl_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/FreezeCurrentState</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="50F84177-B73E-41C8-A691-E11CC8CD69A9">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_SampleIoControl_DID_Data_ResetToDefault_DataServices_SampleIoControl_DID_Data_ResetToDefault</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_SampleIoControl_DID_Data_ResetToDefault</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_SampleIoControl_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/ResetToDefault</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="CD73C592-CA93-4AC0-B849-A3AE4E5888EC">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_SampleIoControl_DID_Data_ReturnControlToECU_DataServices_SampleIoControl_DID_Data_Return760F9BCA</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_SampleIoControl_DID_Data_ReturnControlToECU</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_SampleIoControl_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/ReturnControlToECU</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="2F0ABC6B-F3F0-4648-A424-449CED556F22">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_SampleIoControl_DID_Data_ReadData_DataServices_SampleIoControl_DID_Data_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_SampleIoControl_DID_Data_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_SampleIoControl_DID_Data</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SampleIoControl_DID_Data/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="C387CDD5-E90E-447E-A994-33624C7DC3CE">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_SerialNumber_SerialNumber_WriteData_DataServices_SerialNumber_SerialNumber_WriteData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_SerialNumber_SerialNumber_WriteData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_SerialNumber_SerialNumber</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SerialNumber_SerialNumber/WriteData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="340F5109-B0E1-47A1-BD7D-15D440A62A63">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_SerialNumber_SerialNumber_ConditionCheckRead_DataServices_SerialNumber_SerialNumber_CondA3572C04</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_SerialNumber_SerialNumber_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_SerialNumber_SerialNumber</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SerialNumber_SerialNumber/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="D7B2019E-277E-45E2-93C2-CEE9E110D58E">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_SerialNumber_SerialNumber_ReadData_DataServices_SerialNumber_SerialNumber_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_SerialNumber_SerialNumber_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_SerialNumber_SerialNumber</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_SerialNumber_SerialNumber/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="9E7FC88B-9E59-49FD-8F4A-F62382A3AF77">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_WriteData_DataServices_Spare_Part_Number_Spare_Part_FAEC92F5</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_WriteData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Spare_Part_Number_Spare_Part_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Spare_Part_Number_Spare_Part_Number/WriteData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="EF6043D2-3667-45A7-AE11-F69046AA2C85">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_ConditionCheckRead_DataServices_Spare_Part_Number_Sp6AEB0BBB</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Spare_Part_Number_Spare_Part_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Spare_Part_Number_Spare_Part_Number/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="24F502FC-CF32-4987-B813-73491DC1A48B">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_ReadData_DataServices_Spare_Part_Number_Spare_Part_NB087D237</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Spare_Part_Number_Spare_Part_Number</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Spare_Part_Number_Spare_Part_Number/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="457E49BF-A064-4E43-A787-6CC305BEF073">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Vehicle_Identification_VIN_WriteData_DataServices_Vehicle_Identification_VIN_WriteData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Vehicle_Identification_VIN_WriteData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Vehicle_Identification_VIN</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Vehicle_Identification_VIN/WriteData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="9630570F-175B-4F83-AB2D-B13937860544">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Vehicle_Identification_VIN_ConditionCheckRead_DataServices_Vehicle_Identification_VIN_CoF7C8D975</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Vehicle_Identification_VIN_ConditionCheckRead</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Vehicle_Identification_VIN</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Vehicle_Identification_VIN/ConditionCheckRead</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="B716F5DA-72FC-4174-88E7-0180B62B424A">
+                  <SHORT-NAME>OIT_ServiceControl_DataServices_Vehicle_Identification_VIN_ReadData_DataServices_Vehicle_Identification_VIN_ReadData</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/ServiceControl_DataServices_Vehicle_Identification_VIN_ReadData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Vehicle_Identification_VIN</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Vehicle_Identification_VIN/ReadData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+                <OPERATION-INVOKED-EVENT UUID="73EF0374-E228-4A7F-822F-0A7F564A61A6">
+                  <SHORT-NAME>OIT_DataServices_Write_Inactive_SW_Fingerprint_CombinedSignal_WriteData_DataServices_Write_Inactive_SW_Fingerprint_Combi83182150</SHORT-NAME>
+                  <START-ON-EVENT-REF DEST="RUNNABLE-ENTITY">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior/DataServices_Write_Inactive_SW_Fingerprint_CombinedSignal_WriteData</START-ON-EVENT-REF>
+                  <OPERATION-IREF>
+                    <CONTEXT-P-PORT-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/DataServices_Write_Inactive_SW_Fingerprint_CombinedSignal</CONTEXT-P-PORT-REF>
+                    <TARGET-PROVIDED-OPERATION-REF DEST="CLIENT-SERVER-OPERATION">/MICROSAR/Dcm_swc/Interfaces/DataServices_Write_Inactive_SW_Fingerprint_CombinedSignal/WriteData</TARGET-PROVIDED-OPERATION-REF>
+                  </OPERATION-IREF>
+                </OPERATION-INVOKED-EVENT>
+              </EVENTS>
+              <RUNNABLES>
+                <RUNNABLE-ENTITY UUID="D0F1773F-1C84-4194-83F5-9E64B331683A">
+                  <SHORT-NAME>ServiceControl_Init</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG GID="edve:RunnableKind">
+                        <SD>InitRunnable</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <DATA-SEND-POINTS>
+                    <VARIABLE-ACCESS UUID="9DE231A0-5907-43CB-9001-775B3E6FFFDE">
+                      <SHORT-NAME>SEND_Request_SDC_C_CSI_Basics_0bfbbc03_requestedMode</SHORT-NAME>
+                      <ACCESSED-VARIABLE>
+                        <AUTOSAR-VARIABLE-IREF>
+                          <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Request_SDC_C_CSI_Basics_0bfbbc03</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdClientServiceRequest_BswM_MDGP_SDC_SdClientServiceRequest/requestedMode</TARGET-DATA-PROTOTYPE-REF>
+                        </AUTOSAR-VARIABLE-IREF>
+                      </ACCESSED-VARIABLE>
+                    </VARIABLE-ACCESS>
+                    <VARIABLE-ACCESS UUID="5A4E5941-AB86-4D9B-8C64-C24C1D38C3CF">
+                      <SHORT-NAME>SEND_Request_SDC_C_CSI_Basics_0bfbbc03_CEG_CEG_Basics_72dd3cbe_requestedMode</SHORT-NAME>
+                      <ACCESSED-VARIABLE>
+                        <AUTOSAR-VARIABLE-IREF>
+                          <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Request_SDC_C_CSI_Basics_0bfbbc03_CEG_CEG_Basics_72dd3cbe</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdConsumedEventGroupRequest_BswM_MDGP_SDC_SdConsumedEventGroupRequest/requestedMode</TARGET-DATA-PROTOTYPE-REF>
+                        </AUTOSAR-VARIABLE-IREF>
+                      </ACCESSED-VARIABLE>
+                    </VARIABLE-ACCESS>
+                    <VARIABLE-ACCESS UUID="DE9FA10B-FFFB-4D0E-BF3B-C60223E2D05A">
+                      <SHORT-NAME>SEND_Request_SDC_S_PSI_Maths_5547a58a_requestedMode</SHORT-NAME>
+                      <ACCESSED-VARIABLE>
+                        <AUTOSAR-VARIABLE-IREF>
+                          <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Request_SDC_S_PSI_Maths_5547a58a</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdServerServiceRequest_BswM_MDGP_SDC_SdServerServiceRequest/requestedMode</TARGET-DATA-PROTOTYPE-REF>
+                        </AUTOSAR-VARIABLE-IREF>
+                      </ACCESSED-VARIABLE>
+                    </VARIABLE-ACCESS>
+                  </DATA-SEND-POINTS>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="53D3A3A7-96CD-439B-927F-4F977472A03D">
+                  <SHORT-NAME>ServiceControl_Main</SHORT-NAME>
+                  <DATA-SEND-POINTS>
+                    <VARIABLE-ACCESS UUID="E04D8B9A-8B4A-4EA7-973B-A1AEF8A61EE5">
+                      <SHORT-NAME>SEND_Request_SDC_C_CSI_Basics_0bfbbc03_requestedMode</SHORT-NAME>
+                      <ACCESSED-VARIABLE>
+                        <AUTOSAR-VARIABLE-IREF>
+                          <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Request_SDC_C_CSI_Basics_0bfbbc03</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdClientServiceRequest_BswM_MDGP_SDC_SdClientServiceRequest/requestedMode</TARGET-DATA-PROTOTYPE-REF>
+                        </AUTOSAR-VARIABLE-IREF>
+                      </ACCESSED-VARIABLE>
+                    </VARIABLE-ACCESS>
+                    <VARIABLE-ACCESS UUID="8CB45A43-2959-475C-AE5E-BA67C65F16AC">
+                      <SHORT-NAME>SEND_Request_SDC_C_CSI_Basics_0bfbbc03_CEG_CEG_Basics_72dd3cbe_requestedMode</SHORT-NAME>
+                      <ACCESSED-VARIABLE>
+                        <AUTOSAR-VARIABLE-IREF>
+                          <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Request_SDC_C_CSI_Basics_0bfbbc03_CEG_CEG_Basics_72dd3cbe</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdConsumedEventGroupRequest_BswM_MDGP_SDC_SdConsumedEventGroupRequest/requestedMode</TARGET-DATA-PROTOTYPE-REF>
+                        </AUTOSAR-VARIABLE-IREF>
+                      </ACCESSED-VARIABLE>
+                    </VARIABLE-ACCESS>
+                    <VARIABLE-ACCESS UUID="9CF9ED85-67BC-4F39-B31D-96D9AD41A375">
+                      <SHORT-NAME>SEND_Request_SDC_S_PSI_Maths_5547a58a_requestedMode</SHORT-NAME>
+                      <ACCESSED-VARIABLE>
+                        <AUTOSAR-VARIABLE-IREF>
+                          <PORT-PROTOTYPE-REF DEST="P-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Request_SDC_S_PSI_Maths_5547a58a</PORT-PROTOTYPE-REF>
+                          <TARGET-DATA-PROTOTYPE-REF DEST="VARIABLE-DATA-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_SRI_BswM_MSI_SDC_SdServerServiceRequest_BswM_MDGP_SDC_SdServerServiceRequest/requestedMode</TARGET-DATA-PROTOTYPE-REF>
+                        </AUTOSAR-VARIABLE-IREF>
+                      </ACCESSED-VARIABLE>
+                    </VARIABLE-ACCESS>
+                  </DATA-SEND-POINTS>
+                  <MODE-ACCESS-POINTS>
+                    <MODE-ACCESS-POINT>
+                      <MODE-GROUP-IREF>
+                        <R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF>
+                          <CONTEXT-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Switch_SDC_Mode_C_CSI_Basics_0bfbbc03</CONTEXT-R-PORT-REF>
+                          <TARGET-MODE-GROUP-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdClientServiceState/BswM_MDGP_SDC_SdClientServiceState</TARGET-MODE-GROUP-REF>
+                        </R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF>
+                      </MODE-GROUP-IREF>
+                    </MODE-ACCESS-POINT>
+                    <MODE-ACCESS-POINT>
+                      <MODE-GROUP-IREF>
+                        <R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF>
+                          <CONTEXT-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Switch_SDC_Mode_C_CSI_Basics_0bfbbc03_CEG_CEG_Basics_72dd3cbe</CONTEXT-R-PORT-REF>
+                          <TARGET-MODE-GROUP-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdConsumedEventGroupState/BswM_MDGP_SDC_SdConsumedEventGroupState</TARGET-MODE-GROUP-REF>
+                        </R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF>
+                      </MODE-GROUP-IREF>
+                    </MODE-ACCESS-POINT>
+                    <MODE-ACCESS-POINT>
+                      <MODE-GROUP-IREF>
+                        <R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF>
+                          <CONTEXT-R-PORT-REF DEST="R-PORT-PROTOTYPE">/ComponentTypes/ServiceControl/Switch_SDC_Mode_S_PSI_Maths_5547a58a_EH_EH_Maths_8810a8d8</CONTEXT-R-PORT-REF>
+                          <TARGET-MODE-GROUP-REF DEST="MODE-DECLARATION-GROUP-PROTOTYPE">/MICROSAR/BswM_swc/Interfaces/BswM_MSI_SDC_SdEventHandlerState/BswM_MDGP_SDC_SdEventHandlerState</TARGET-MODE-GROUP-REF>
+                        </R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF>
+                      </MODE-GROUP-IREF>
+                    </MODE-ACCESS-POINT>
+                  </MODE-ACCESS-POINTS>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="CA27D65D-156E-47C0-85E4-E3DD16B94D0D">
+                  <SHORT-NAME>ServiceControl_SecurityAccess_Unlocked_L2_CompareKey</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="06D4DAD9-807E-4E67-A39B-45E4CD507B8D">
+                  <SHORT-NAME>ServiceControl_SecurityAccess_Unlocked_L2_GetSeed</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="08D608D6-140C-4F92-895F-D1EF39613188">
+                  <SHORT-NAME>ServiceControl_SecurityAccess_UnlockedL1_CompareKey</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="FDD09AFE-983C-4836-AC3C-655807E240F1">
+                  <SHORT-NAME>ServiceControl_SecurityAccess_UnlockedL1_GetSeed</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="D6E6D5C5-7509-4B47-866F-7DDE8AAE11CB">
+                  <SHORT-NAME>ServiceControl_DataServices_DID_0xF410_DID_Data_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="39B84A85-1AC0-41CC-A6CB-5577FF127CA1">
+                  <SHORT-NAME>ServiceControl_DataServices_DID_0xF410_DID_Data_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="9FB37B73-6002-47B8-838A-082FA7097369">
+                  <SHORT-NAME>ServiceControl_DataServices_DID_0xF412_DID_Data_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="C4F4EA62-414D-451D-98F6-8FBD2D7007F0">
+                  <SHORT-NAME>ServiceControl_DataServices_DID_0xF412_DID_Data_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="6BCC044F-A053-4D6C-BF97-E46A3747F3F0">
+                  <SHORT-NAME>ServiceControl_DataServices_DID_0xF413_DID_Data_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="CA5DE5DA-8935-4A19-B67C-D904447413B2">
+                  <SHORT-NAME>ServiceControl_DataServices_DID_0xF413_DID_Data_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="6F359813-2A3F-4FD8-89C9-2C850E84F5F4">
+                  <SHORT-NAME>ServiceControl_DataServices_EcuIdentification_Part_Number_WriteData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="357A5CD8-39B7-4141-83FD-E224CDD3765B">
+                  <SHORT-NAME>ServiceControl_DataServices_EcuIdentification_Part_Number_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="79C87695-C746-4BE6-91DD-7D679272E782">
+                  <SHORT-NAME>ServiceControl_DataServices_EcuIdentification_Part_Number_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="10F12830-40BA-43D9-8272-C2D804AF2D02">
+                  <SHORT-NAME>ServiceControl_DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="C1C59705-42C2-43E4-B6BA-9E4F46B3B9EB">
+                  <SHORT-NAME>ServiceControl_DataServices_Example_ReadOnlyDID_DID_Data_GlobalTime_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="7FE4113A-FABE-4FA3-BF22-2BE437A9A9A7">
+                  <SHORT-NAME>ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_WriteData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="B88C8BD1-22D3-4FF4-92A7-B445ADA0CB5D">
+                  <SHORT-NAME>ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="590BFB67-3333-4C84-8A7B-F3299FEC6A9D">
+                  <SHORT-NAME>ServiceControl_DataServices_Example_ReadWriteData_GlobalTime_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="BAD8AD94-F9E9-4069-AAC0-EBBF24A306AD">
+                  <SHORT-NAME>ServiceControl_DataServices_Example_WriteOnlyDID_DID_DataObject_WriteData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="B93B9BF9-5808-4F8B-8C67-41A696AF1FCB">
+                  <SHORT-NAME>ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_WriteData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="AEDA38E4-FD05-41B4-A150-FD5EC7FE8724">
+                  <SHORT-NAME>ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="7C4389DD-7609-4C8C-9ED5-C763499E69F0">
+                  <SHORT-NAME>ServiceControl_DataServices_Hardware_Version_Hardware_Version_Number_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="33B52290-7A3E-4719-9CD7-92A6AFDB6D1E">
+                  <SHORT-NAME>ServiceControl_DataServices_PeriodicDataSample_DataRecord_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="872428A2-7EA3-41BD-8343-39A73F855D8E">
+                  <SHORT-NAME>ServiceControl_DataServices_PeriodicDataSample_DataRecord_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="C2AA9EC8-20B7-46E6-8974-3797600F5CB9">
+                  <SHORT-NAME>ServiceControl_DataServices_SampleIoControl_DID_Data_ShortTermAdjustment</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="C25E1211-20DB-4F1C-AC0B-53E336777B6B">
+                  <SHORT-NAME>ServiceControl_DataServices_SampleIoControl_DID_Data_FreezeCurrentState</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="F854EA9C-41EF-4EE1-A2B7-FE57A7207FB4">
+                  <SHORT-NAME>ServiceControl_DataServices_SampleIoControl_DID_Data_ResetToDefault</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="9085B748-C8B6-4EE7-A9BD-076A982F4E1E">
+                  <SHORT-NAME>ServiceControl_DataServices_SampleIoControl_DID_Data_ReturnControlToECU</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="0398C868-5528-4F4B-A392-08B1DB0C59D0">
+                  <SHORT-NAME>ServiceControl_DataServices_SampleIoControl_DID_Data_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="BFE97F57-2A0A-4146-9E76-4660770385EF">
+                  <SHORT-NAME>ServiceControl_DataServices_SerialNumber_SerialNumber_WriteData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="516FEFD0-49E6-4D4D-8141-E959A2307ADC">
+                  <SHORT-NAME>ServiceControl_DataServices_SerialNumber_SerialNumber_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="F4495615-AB72-4952-B90F-CAB12602ED92">
+                  <SHORT-NAME>ServiceControl_DataServices_SerialNumber_SerialNumber_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="C1C15CD3-840E-4D38-932C-A9DA015B46CE">
+                  <SHORT-NAME>ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_WriteData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="0F368BBD-B684-4F48-BD44-EF701156CAE9">
+                  <SHORT-NAME>ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="C5B95A89-C395-40F7-B5CD-A74A6B87D6A8">
+                  <SHORT-NAME>ServiceControl_DataServices_Spare_Part_Number_Spare_Part_Number_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="AB8B3E5D-98FB-4A69-B80F-F21FB92FEB4E">
+                  <SHORT-NAME>ServiceControl_DataServices_Vehicle_Identification_VIN_WriteData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="4868545D-7446-432C-93BE-FCDB3D73D18D">
+                  <SHORT-NAME>ServiceControl_DataServices_Vehicle_Identification_VIN_ConditionCheckRead</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="73FEA264-9CB7-4EE4-A821-56F70C680325">
+                  <SHORT-NAME>ServiceControl_DataServices_Vehicle_Identification_VIN_ReadData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+                <RUNNABLE-ENTITY UUID="FF58EF86-EF29-4C2F-A2DB-C50FC0DC2AD6">
+                  <SHORT-NAME>DataServices_Write_Inactive_SW_Fingerprint_CombinedSignal_WriteData</SHORT-NAME>
+                </RUNNABLE-ENTITY>
+              </RUNNABLES>
+            </SWC-INTERNAL-BEHAVIOR>
+          </INTERNAL-BEHAVIORS>
+        </APPLICATION-SW-COMPONENT-TYPE>
+        <SWC-IMPLEMENTATION UUID="4EFCBBD4-534F-4862-ADE2-1FD3717F265D">
+          <SHORT-NAME>ServiceControl_Implementation</SHORT-NAME>
+          <BEHAVIOR-REF DEST="SWC-INTERNAL-BEHAVIOR">/ComponentTypes/ServiceControl/ServiceControl_InternalBehavior</BEHAVIOR-REF>
+        </SWC-IMPLEMENTATION>
+      </ELEMENTS>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<makesupport>
+<controller name='VTT' derivative='' />
+ <devtoolinfo>
+    <tool type='Microsoft Visual Studio Express' manufacturer='Microsoft'>
+      <entry type='Version'>2013 for Windows Desktop</entry>
+    </tool>
+ </devtoolinfo>
+</makesupport>

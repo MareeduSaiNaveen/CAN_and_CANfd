@@ -1,0 +1,84 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: MyECU
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ Sig8_0x202 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig7_0x202 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig6_0x202 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig5_0x202 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig8_0x201 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig7_0x201 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig6_0x201 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig5_0x201 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 819 TimeOut_0x301: 4 MyECU
+ SG_ Sig1_0x333 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 514 Msg_0x202: 4 MyECU
+ SG_ Sig4_0x202 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig3_0x202 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig2_0x202 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig1_0x202 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 513 Msg_0x201: 4 MyECU
+ SG_ Sig4_0x201 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig3_0x201 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig2_0x201 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig1_0x201 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 512 Msg_0x200: 8 MyECU
+ SG_ Sig8_0x200 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig7_0x200 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig6_0x200 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig5_0x200 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig4_0x200 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig3_0x200 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig2_0x200 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Sig1_0x200 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+BA_DEF_ SG_  "GenSigStartValue" INT 0 255;
+BA_DEF_  "MultiplexExtEnabled" ENUM  "No","Yes";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_DEF_  "GenSigStartValue" 255;
+BA_DEF_DEF_  "MultiplexExtEnabled" "No";
+BA_DEF_DEF_  "BusType" "CAN";
+BA_ "MultiplexExtEnabled" 0;
+

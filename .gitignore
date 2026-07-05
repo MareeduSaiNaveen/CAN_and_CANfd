@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+Solution/.vs/
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+Solution/**/Debug*/
+Solution/**/Release*/
+
+# Generated folders
+GenData/
+GenDataVtt/
+Log/
+
+# Archives
+*.zip
+
+# Temporary files
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ipch
+*.VC.db
+*.suo
+*.sarif
+*.tlog
+*.log

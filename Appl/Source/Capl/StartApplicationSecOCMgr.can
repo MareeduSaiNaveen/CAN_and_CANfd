@@ -1,0 +1,196 @@
+/**********************************************************************************************************************
+ *  COPYRIGHT
+ *  -------------------------------------------------------------------------------------------------------------------
+ *  \verbatim
+ *  Copyright (c) 2023 by Vector Informatik GmbH.                                                  All rights reserved.
+ *
+ *                 This software is copyright protected and proprietary to Vector Informatik GmbH.
+ *                 Vector Informatik GmbH grants to you only those rights as set out in the license conditions.
+ *                 All other rights remain with Vector Informatik GmbH.
+ *  \endverbatim
+ *  -------------------------------------------------------------------------------------------------------------------
+ *  FILE DESCRIPTION
+ *  -------------------------------------------------------------------------------------------------------------------
+ *              File: StartApplicationSecOCMgr.can
+ *       Description: Handles the SecOC specific part
+ *********************************************************************************************************************/
+
+variables
+{
+  const dword GLOBAL_MAX_INVALID_DWORD_VALUE = 4294967295;
+
+  struct SecOCData
+  {
+    byte freshnessLength; /* length for AuthInfo calculation/validation */
+    qword maxTruncFreshnessValue; /* max value for truncated freshness, only used for PDUs sent by tester */
+    qword freshnessCounter; /* only used for PDUs sent by tester */
+  };
+
+  const dword SECOC_TESTER_CONTEXT_TX = 0;
+  const dword SECOC_TESTER_CONTEXT_RX = 1;
+
+  const dword SECOC_MAX_NUMBER_OF_PDUS = 2;
+
+  const dword SECOC_FV_ID_CAN_MSG_SECOC_MYECU_RX_OCAN = 0;
+  const dword SECOC_FV_ID_CAN_MSG_SECOC_MYECU_TX_OCAN = 0;
+
+  const dword SECOC_CONFIG_DATA_ID_CAN_MSG_SECOC_MYECU_RX_OCAN = 0;
+  const dword SECOC_CONFIG_DATA_ID_CAN_MSG_SECOC_MYECU_TX_OCAN = 1;
+
+  struct SecOCData secOCData [SECOC_MAX_NUMBER_OF_PDUS] =
+  {
+    { /* CAN_msg_SecOC_MyECU_Rx_oCAN */
+      freshnessLength = 32,
+      maxTruncFreshnessValue = 0x000000000000FFFF,
+      freshnessCounter = 0
+    },
+    { /* CAN_msg_SecOC_MyECU_Tx_oCAN */
+      freshnessLength = 32,
+      maxTruncFreshnessValue = 0x000000000000FFFF,
+      freshnessCounter = 0
+    }
+  };
+
+}
+
+/*********************************************************
+ * SecOCData access API
+ *********************************************************/
+/**
+ * Freshness value id of a SecOC PDU is mapped to an unique internal mapping value to refer to internal data
+ * @param freshnessValueId: freshness value ID of the SecOC PDU from database
+ * @param context: 0: Transmit (AuthInfo creation); 1: Receive (Validation)
+ * @return value: local configuration data ID of the SecOC PDU
+ **/
+dword getSecOCConfigDataIdFromFreshnessValueId(dword freshnessValueId, dword context)
+{
+  dword configDataId;
+  if (SECOC_TESTER_CONTEXT_TX == context)
+  {
+    switch (freshnessValueId)
+    {
+      case SECOC_FV_ID_CAN_MSG_SECOC_MYECU_RX_OCAN:
+        configDataId = SECOC_CONFIG_DATA_ID_CAN_MSG_SECOC_MYECU_RX_OCAN;
+        break;
+      default:
+        configDataId = GLOBAL_MAX_INVALID_DWORD_VALUE;
+        break;
+    }
+  }
+  else if (SECOC_TESTER_CONTEXT_RX == context)
+  {
+    switch (freshnessValueId)
+    {
+      case SECOC_FV_ID_CAN_MSG_SECOC_MYECU_TX_OCAN:
+        configDataId = SECOC_CONFIG_DATA_ID_CAN_MSG_SECOC_MYECU_TX_OCAN;
+        break;
+      default:
+        configDataId = GLOBAL_MAX_INVALID_DWORD_VALUE;
+        break;
+    }
+  }
+  else
+  {
+    configDataId = GLOBAL_MAX_INVALID_DWORD_VALUE;
+  }
+  return configDataId;
+}
+
+/**
+ * Get the freshness value of provided 'secOCConfigDataId'.
+ * Side effect: freshness value of provided 'secOCConfigDataId' is updated
+ * @param secOCConfigDataId: local configuration data ID of the SecOC PDU
+ * @return value: current freshness value to be used for AuthInfo calculation
+ **/
+qword getFreshnessValue(dword secOCConfigDataId)
+{
+  qword freshness = 0;
+  if (secOCConfigDataId < SECOC_MAX_NUMBER_OF_PDUS)
+  {
+    /* increase freshness counter */
+    if (secOCData[secOCConfigDataId].freshnessCounter < secOCData[secOCConfigDataId].maxTruncFreshnessValue)
+    {
+      secOCData[secOCConfigDataId].freshnessCounter++;
+    }
+    else
+    {
+      secOCData[secOCConfigDataId].freshnessCounter = 0;
+    }
+    /* assign freshness counter */
+    freshness = secOCData[secOCConfigDataId].freshnessCounter;
+  }
+  return freshness;
+}
+
+/**
+ * Get the freshness value length of provided 'secOCConfigDataId'.
+ * @param secOCConfigDataId: local configuration data ID of the SecOC PDU
+ * @return value: freshness value length
+ **/
+byte getFreshnessLength(dword secOCConfigDataId)
+{
+  byte freshnessLength = 0;
+  if (secOCConfigDataId < SECOC_MAX_NUMBER_OF_PDUS)
+  {
+    freshnessLength = secOCData[secOCConfigDataId].freshnessLength;
+  }
+  return freshnessLength;
+}
+
+on preStart
+{
+  byte i;
+  /* Initialize freshness counters */
+  for (i = 0; i < SECOC_MAX_NUMBER_OF_PDUS; i++)
+  {
+    secOCData[i].freshnessCounter = 0;
+  }
+
+  /* Initialize SecOC manager */
+  LocalSecuritySetVerbosity(0);
+}
+
+/**
+ * Callback is called when a secured PDU is received or when a secured PDU is transmitted.
+ * It provides the possibility to set the freshness value for AuthInfo calculation.
+ * @param context: 0: Transmit (AuthInfo creation); 1: Receive (Validation)
+ * @param pduName: PDU name
+ * @param dataId: Used DataID
+ * @param freshnessValueId: Autosar Freshness Value ID
+ * @param attemptNr: Number of validation attempt
+ * @param payload: Byte array with the payload to be transmitted
+ * @param payloadLength: Length of the payload array in byte
+ * @param freshness: Freshness to be used
+ * @param freshnessLength: Length of the Freshness arrays in byte
+ * @param truncatedRxFreshness: Truncated RX freshness value
+ * @param truncatedRxFreshnessBitLength: Truncated RX Length of the truncated RX freshness
+ * @return value: <=0: The query call is not successful and the value of the freshness
+ *                     manager is used.
+ *                 >0: The query call is successful and the arguments 'Freshness' and 'FreshnessLength'
+ *                     are used for the AuthInfo calculation/validation.
+ **/
+dword OnLocalSecurityQueryLocalFreshness(dword context, char pduName[], dword dataId, dword freshnessValueId, dword attemptNr, byte payload[], dword payloadLength, qword& freshness, dword& freshnessLength, qword truncatedRxFreshness, dword truncatedRxFreshnessBitLength)
+{
+  dword returnValue;
+  dword secOCConfigDataId;
+
+  returnValue = 0;
+  secOCConfigDataId = getSecOCConfigDataIdFromFreshnessValueId(freshnessValueId, context);
+
+  if (secOCConfigDataId != GLOBAL_MAX_INVALID_DWORD_VALUE)
+  {
+    freshnessLength = getFreshnessLength(secOCConfigDataId);
+    switch (context)
+    {
+      case SECOC_TESTER_CONTEXT_TX: //AuthInfo creation
+        freshness = getFreshnessValue(secOCConfigDataId); //use counter based freshness value for AuthInfo creation
+        break;
+      case SECOC_TESTER_CONTEXT_RX: //Validation
+        freshness = truncatedRxFreshness; //always use truncated freshness as freshness for validation
+        break;
+    }
+    returnValue = 1;
+  }
+  return returnValue;
+}
+

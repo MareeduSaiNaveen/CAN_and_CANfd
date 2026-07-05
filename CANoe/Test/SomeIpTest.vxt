@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="yes"?>
+<!-- edited with XMLSpy v2017 rel. 3 sp1 (x64) (http://www.altova.com) by Vector employee (Vector Informatik GmbH) -->
+<testmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.vector-informatik.de/CANoe/TestModule/1.27" title="SOME/IP Test" version="1.00.00">
+	<description>Short Test of Service Discovery and SOME/IP</description>
+	<testgroup ident="SD_SOMEIP" title="SD and SOME/IP Tests">
+		<testcase ident="TCASE-1593086" title="Set up Service Communication via SD and exchange data via SOME/IP events">
+			<description>Offer Services to and Subscribe to Services provided by MyECU. Send and receive SOME/IP events</description>
+			<capltestfunction name="TestSdEvents" title="Offer Service Basics and Subscribe to Event Group of Service Maths. Receive Triangle signal and echo inverted value."/>
+		</testcase>
+		<testcase ident="TCASE-1593087" title="Exchange data via SOME/IP method calls">
+			<description>Exchange data via SOME/IP method calls</description>
+			<capltestfunction name="TestSdMethods" title="Execute Maths operations by SOME/IP method calls."/>
+		</testcase>
+	</testgroup>
+</testmodule>

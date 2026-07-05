@@ -1,0 +1,33 @@
+[*]	Start of measurement 07:52:20.027 pm
+[W]	Node '<< default >>' (NodeLayer) LIN channel 1: LIN API call LINStopScheduler() ignored! This command can only be used when LIN-Master node is simulated!
+[*]	Mode Changed: -1 to 1
+[*]	Control: RESUME ALL CAN1
+[*]	PASS: Messages resumed
+[*]	Check complete for mode 1
+[*]	Mode Changed: 1 to 2
+[*]	Control: STOP ALL CAN1
+[*]	PASS: All CAN1 messages stopped
+[*]	Check complete for mode 2
+[*]	Mode Changed: 2 to 1
+[*]	Control: RESUME ALL CAN1
+[*]	PASS: Messages resumed
+[*]	Check complete for mode 1
+[*]	Mode Changed: 1 to 4
+[*]	Control: STOP EXCEPT 0x123
+[*]	PASS: Msg123 allowed
+[*]	PASS: Only Msg123 is transmitting
+[*]	Check complete for mode 4
+[*]	PASS: Msg123 allowed
+[*]	PASS: Msg123 allowed
+[*]	PASS: Msg123 allowed
+[*]	PASS: Msg123 allowed
+[*]	PASS: Msg123 allowed
+[*]	PASS: Msg123 allowed
+[*]	PASS: Msg123 allowed
+[*]	PASS: Msg123 allowed
+[*]	PASS: Msg123 allowed
+[*]	Mode Changed: 4 to 2
+[*]	Control: STOP ALL CAN1
+[*]	PASS: All CAN1 messages stopped
+[*]	Check complete for mode 2
+[*]	End of measurement 07:52:42.861 pm

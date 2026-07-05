@@ -1,0 +1,440 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ProjectModel xmlns:i="http://www.w3.org/2001/XMLSchema-instance" z:Id="1" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/" xmlns="http://schemas.datacontract.org/2004/07/Vector.VTT.Configuration">
+  <FileFormatVersion xmlns="http://schemas.datacontract.org/2004/07/Vector.Reusable.ModelFramework">3</FileFormatVersion>
+  <Project z:Id="2">
+    <_p z:Ref="1" i:nil="true" xmlns="http://schemas.datacontract.org/2004/07/Vector.Reusable.ModelFramework" />
+    <CMakeRootPath z:Id="3">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\CMake" /&gt;</CMakeRootPath>
+    <EcuInstanceSet z:Id="4">
+      <Content z:Id="5" z:Size="1">
+        <EcuInstance z:Id="6">
+          <A2lFilePath z:Id="7"></A2lFilePath>
+          <AdditionalCompileFlags xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="8" z:Size="0" />
+          <AdditionalCompileFlagsDebug xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="9" z:Size="0" />
+          <AdditionalCompileFlagsRelease xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="10" z:Size="0" />
+          <AdditionalLinkFlags xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="11" z:Size="0" />
+          <AdditionalLinkFlagsDebug xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="12" z:Size="0" />
+          <AdditionalLinkFlagsRelease xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="13" z:Size="0" />
+          <ApplicationLibaries z:Id="14" z:Size="0" />
+          <ApplicationLibariesBuildConfiguration z:Id="15" z:Size="0" />
+          <AutoSyncSourceFiles>true</AutoSyncSourceFiles>
+          <BasicTimingParameters z:Id="16">
+            <IsrPreAndPostExecTimeNs>1000</IsrPreAndPostExecTimeNs>
+            <TaskInitAndSwitchTimeNs>1000</TaskInitAndSwitchTimeNs>
+            <TickGranularityNs>1000</TickGranularityNs>
+          </BasicTimingParameters>
+          <BuildEvents z:Id="17" z:Size="6">
+            <BuildEvent z:Id="18">
+              <CommandLines z:Id="19"></CommandLines>
+              <Description z:Id="20"></Description>
+              <EventName z:Id="21">PreBuild</EventName>
+              <UsedInBuild z:Id="22">True</UsedInBuild>
+              <Variant z:Id="23">Debug</Variant>
+            </BuildEvent>
+            <BuildEvent z:Id="24">
+              <CommandLines z:Id="25"></CommandLines>
+              <Description z:Id="26"></Description>
+              <EventName z:Id="27">PreLink</EventName>
+              <UsedInBuild z:Id="28">True</UsedInBuild>
+              <Variant z:Id="29">Debug</Variant>
+            </BuildEvent>
+            <BuildEvent z:Id="30">
+              <CommandLines z:Id="31">"$(CIPLUS_CANOE_15_INSTALL_PATH)\..\ASAP2Updater\Exec\ASAP2Updater.exe" -I $(SolutionDir)..\Config\McData\McData.a2l -A $(OutDir)\$(ProjectName).pdb -O $(SolutionDir)..\Canoe\$(ProjectName).a2l -T $(SolutionDir)..\Config\McData\A2lUpdate.ini -L $(SolutionDir)..\Log\AsapUpdater.log</CommandLines>
+              <Description z:Id="32"></Description>
+              <EventName z:Id="33">PostBuild</EventName>
+              <UsedInBuild z:Id="34">True</UsedInBuild>
+              <Variant z:Id="35">Debug</Variant>
+            </BuildEvent>
+            <BuildEvent z:Id="36">
+              <CommandLines z:Id="37"></CommandLines>
+              <Description z:Id="38"></Description>
+              <EventName z:Id="39">PreBuild</EventName>
+              <UsedInBuild z:Id="40">True</UsedInBuild>
+              <Variant z:Id="41">Release</Variant>
+            </BuildEvent>
+            <BuildEvent z:Id="42">
+              <CommandLines z:Id="43"></CommandLines>
+              <Description z:Id="44"></Description>
+              <EventName z:Id="45">PreLink</EventName>
+              <UsedInBuild z:Id="46">True</UsedInBuild>
+              <Variant z:Id="47">Release</Variant>
+            </BuildEvent>
+            <BuildEvent z:Id="48">
+              <CommandLines z:Id="49">"$(CIPLUS_CANOE_15_INSTALL_PATH)\..\ASAP2Updater\Exec\ASAP2Updater.exe" -I $(SolutionDir)..\Config\McData\McData.a2l -A $(OutDir)\$(ProjectName).pdb -O $(SolutionDir)..\Canoe\$(ProjectName).a2l -T $(SolutionDir)..\Config\McData\A2lUpdate.ini -L $(SolutionDir)..\Log\AsapUpdater.log</CommandLines>
+              <Description z:Id="50"></Description>
+              <EventName z:Id="51">PostBuild</EventName>
+              <UsedInBuild z:Id="52">True</UsedInBuild>
+              <Variant z:Id="53">Release</Variant>
+            </BuildEvent>
+          </BuildEvents>
+          <CpuSpeedFactor>1</CpuSpeedFactor>
+          <DiagnosticVariant i:nil="true" />
+          <EcuFolder z:Id="54"></EcuFolder>
+          <EcuGenerationParameters z:Id="55">
+            <GenerateBsw>true</GenerateBsw>
+            <GenerateEcuc>true</GenerateEcuc>
+            <GenerateRte>true</GenerateRte>
+          </EcuGenerationParameters>
+          <EcuSpecificPcTargetSettings i:nil="true" />
+          <EmptySourceFolders z:Id="56" z:Size="0" />
+          <FileMetadataHeader z:Id="57"></FileMetadataHeader>
+          <GenerateSwcStubs>true</GenerateSwcStubs>
+          <IsConsideredForTest>true</IsConsideredForTest>
+          <IsDummyEcu>false</IsDummyEcu>
+          <IsUserDefined>false</IsUserDefined>
+          <Name z:Id="58">MyECU</Name>
+          <PowerSupplyInitValue>1</PowerSupplyInitValue>
+          <ProjectGuid z:Id="59">EA8546BF-001B-405C-8140-C3352D5A690E</ProjectGuid>
+          <SourceFiles z:Id="60" z:Size="13">
+            <BasedFileName z:Id="61">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Appl\Source\StartApplicationCanIf.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="62">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Appl\Source\StartApplication.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="63">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Appl\Source\ServiceControl.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="64">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Appl\Source\P_Maths.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="65">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Appl\Source\C_Basics.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="66">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="$(SIPDIR)\Demo\Appl\Source\vFotaH_Appl.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="67">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="$(SIPDIR)\Demo\Appl\Source\vMemAccM_Stubs.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="68">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="$(SIPDIR)\Demo\Appl\Source\vSwUpdM_Appl.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="69">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="$(SIPDIR)\Demo\Appl\Source\XcpAppl.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="70">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="$(SIPDIR)\Demo\Appl\Source\Demo.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="71">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="$(SIPDIR)\Demo\Appl\Source\Demo_Dcm_Callout_Stubs.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="72">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="$(SIPDIR)\Demo\Appl\Source\BrsAsrMain.c" /&gt;</BasedFileName>
+            <BasedFileName z:Id="73">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="$(SIPDIR)\Demo\Appl\Source\BswInit.c" /&gt;</BasedFileName>
+          </SourceFiles>
+          <SourceFolders z:Id="74" z:Size="13">
+            <PersistentString z:Id="75">SWC</PersistentString>
+            <PersistentString z:Id="76">SWC</PersistentString>
+            <PersistentString z:Id="77">SWC</PersistentString>
+            <PersistentString z:Id="78">SWC</PersistentString>
+            <PersistentString z:Id="79">SWC</PersistentString>
+            <PersistentString z:Id="80">SWC</PersistentString>
+            <PersistentString z:Id="81">SWC</PersistentString>
+            <PersistentString z:Id="82">SWC</PersistentString>
+            <PersistentString z:Id="83">SWC</PersistentString>
+            <PersistentString z:Id="84">SWC</PersistentString>
+            <PersistentString z:Id="85">SWC</PersistentString>
+            <PersistentString z:Id="86">SWC\Brs</PersistentString>
+            <PersistentString z:Id="87">SWC\Brs</PersistentString>
+          </SourceFolders>
+          <TaskMappingData z:Id="88" />
+          <TaskSet z:Id="89">
+            <Content z:Id="90" z:Size="12">
+              <Task z:Id="91">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="92">IdleTask_OsCore0</Name>
+              </Task>
+              <Task z:Id="93">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="94">Default_BSW_Sync_Task</Name>
+              </Task>
+              <Task z:Id="95">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="96">Default_RTE_Mode_switch_Task</Name>
+              </Task>
+              <Task z:Id="97">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="98">Default_Init_Task</Name>
+              </Task>
+              <Task z:Id="99">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="100">Default_BSW_Async_Task</Name>
+              </Task>
+              <Task z:Id="101">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="102">Default_Appl_Task</Name>
+              </Task>
+              <Task z:Id="103">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="104">Default_Appl_Init_Task</Name>
+              </Task>
+              <Task z:Id="105">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="106">StartApplication_Appl_Init_Task</Name>
+              </Task>
+              <Task z:Id="107">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="108">StartApplication_Appl_Task</Name>
+              </Task>
+              <Task z:Id="109">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="110">StartApplication_NoSwc_Init_Task</Name>
+              </Task>
+              <Task z:Id="111">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="112">StartApplication_NoSwc_Appl_Task</Name>
+              </Task>
+              <Task z:Id="113">
+                <ComputationTime>100</ComputationTime>
+                <Name z:Id="114">BswBackgroundTask</Name>
+              </Task>
+            </Content>
+          </TaskSet>
+          <UserDefinedIncludeFolders z:Id="115" z:Size="1">
+            <BasedFileName z:Id="116">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Appl\Include" /&gt;</BasedFileName>
+          </UserDefinedIncludeFolders>
+          <UserDefinedIncludeFoldersBuildConfiguration z:Id="117" z:Size="1">
+            <BuildConfigurations>All</BuildConfigurations>
+          </UserDefinedIncludeFoldersBuildConfiguration>
+          <UserPreprocessorDefinitions xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="118" z:Size="0" />
+          <UserPreprocessorDefinitionsDebug xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="119" z:Size="0" />
+          <UserPreprocessorDefinitionsRelease xmlns:d6p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" z:Id="120" z:Size="0" />
+        </EcuInstance>
+      </Content>
+    </EcuInstanceSet>
+    <ExecutionEnvironmentSettings z:Id="121">
+      <CommunicationDefinition>ClassicComStyle</CommunicationDefinition>
+      <EnableStandaloneSut>false</EnableStandaloneSut>
+    </ExecutionEnvironmentSettings>
+    <ExtraDllSet z:Id="122">
+      <Content z:Id="123" z:Size="0" />
+    </ExtraDllSet>
+    <GeneralPcTargetSettings z:Id="124">
+      <AutoCompiler>true</AutoCompiler>
+      <BuildConfiguration>Debug</BuildConfiguration>
+      <BuildSolution>false</BuildSolution>
+      <CanoeConfigPath z:Id="125">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\CANoe\MyECU\MyECU.cfg" /&gt;</CanoeConfigPath>
+      <CanoeEmuPathOption>0</CanoeEmuPathOption>
+      <CompilerId>VS2017</CompilerId>
+      <CompilerVersion z:Id="126">VS2019</CompilerVersion>
+      <CopyBswFiles>false</CopyBswFiles>
+      <CreateDebugVersion>true</CreateDebugVersion>
+      <GenerateCsvFile>false</GenerateCsvFile>
+      <GenerateSolution>true</GenerateSolution>
+      <LibraryType z:Id="127">Shared</LibraryType>
+      <Platform z:Id="128">Windows-x86</Platform>
+      <ValidateSourceFiles>false</ValidateSourceFiles>
+      <VerboseLevel>1</VerboseLevel>
+    </GeneralPcTargetSettings>
+    <IdeSolutionFile z:Id="129">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Solution\Demo.sln" /&gt;</IdeSolutionFile>
+    <NetworkSet z:Id="130">
+      <Content z:Id="131" z:Size="6">
+        <Network z:Id="132">
+          <AdditionalDatabaseFiles z:Id="133" z:Size="0" />
+          <BusType>kEthernet</BusType>
+          <ChannelNumber>1</ChannelNumber>
+          <EcuInstanceSet z:Id="134">
+            <Content z:Id="135" z:Size="1">
+              <EcuInstance z:Ref="6" i:nil="true" />
+            </Content>
+          </EcuInstanceSet>
+          <Name z:Id="136">ETHCluster</Name>
+          <PhysicalChannelSet i:nil="true" />
+          <SimulationChannelName z:Id="137">ETHCluster</SimulationChannelName>
+          <VariationPoint i:nil="true" />
+        </Network>
+        <Network z:Id="138">
+          <AdditionalDatabaseFiles z:Id="139" z:Size="0" />
+          <BusType>kCan</BusType>
+          <ChannelNumber>1</ChannelNumber>
+          <EcuInstanceSet z:Id="140">
+            <Content z:Id="141" z:Size="1">
+              <EcuInstance z:Ref="6" i:nil="true" />
+            </Content>
+          </EcuInstanceSet>
+          <Name z:Id="142">CAN</Name>
+          <PhysicalChannelSet i:nil="true" />
+          <SimulationChannelName z:Id="143">CAN</SimulationChannelName>
+          <VariationPoint i:nil="true" />
+        </Network>
+        <Network z:Id="144">
+          <AdditionalDatabaseFiles z:Id="145" z:Size="0" />
+          <BusType>kCan</BusType>
+          <ChannelNumber>1</ChannelNumber>
+          <EcuInstanceSet z:Id="146">
+            <Content z:Id="147" z:Size="1">
+              <EcuInstance z:Ref="6" i:nil="true" />
+            </Content>
+          </EcuInstanceSet>
+          <Name z:Id="148">CAN02</Name>
+          <PhysicalChannelSet i:nil="true" />
+          <SimulationChannelName z:Id="149">CAN02</SimulationChannelName>
+          <VariationPoint i:nil="true" />
+        </Network>
+        <Network z:Id="150">
+          <AdditionalDatabaseFiles z:Id="151" z:Size="0" />
+          <BusType>kCan</BusType>
+          <ChannelNumber>1</ChannelNumber>
+          <EcuInstanceSet z:Id="152">
+            <Content z:Id="153" z:Size="1">
+              <EcuInstance z:Ref="6" i:nil="true" />
+            </Content>
+          </EcuInstanceSet>
+          <Name z:Id="154">CANFD</Name>
+          <PhysicalChannelSet i:nil="true" />
+          <SimulationChannelName z:Id="155">CANFD</SimulationChannelName>
+          <VariationPoint i:nil="true" />
+        </Network>
+        <Network z:Id="156">
+          <AdditionalDatabaseFiles z:Id="157" z:Size="0" />
+          <BusType>kLin</BusType>
+          <ChannelNumber>1</ChannelNumber>
+          <EcuInstanceSet z:Id="158">
+            <Content z:Id="159" z:Size="1">
+              <EcuInstance z:Ref="6" i:nil="true" />
+            </Content>
+          </EcuInstanceSet>
+          <Name z:Id="160">LIN00</Name>
+          <PhysicalChannelSet i:nil="true" />
+          <SimulationChannelName z:Id="161">LIN</SimulationChannelName>
+          <VariationPoint i:nil="true" />
+        </Network>
+        <Network z:Id="162">
+          <AdditionalDatabaseFiles z:Id="163" z:Size="0" />
+          <BusType>kFlexRay</BusType>
+          <ChannelNumber>1</ChannelNumber>
+          <EcuInstanceSet z:Id="164">
+            <Content z:Id="165" z:Size="1">
+              <EcuInstance z:Ref="6" i:nil="true" />
+            </Content>
+          </EcuInstanceSet>
+          <Name z:Id="166">FlexRay</Name>
+          <PhysicalChannelSet i:nil="true" />
+          <SimulationChannelName z:Id="167">FlexRay</SimulationChannelName>
+          <VariationPoint i:nil="true" />
+        </Network>
+      </Content>
+    </NetworkSet>
+    <OutputFolder z:Id="168">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\" /&gt;</OutputFolder>
+    <RemoteSystemSet z:Id="169">
+      <Content z:Id="170" z:Size="0" />
+    </RemoteSystemSet>
+    <SimulationSetups z:Id="171">
+      <Content z:Id="172" z:Size="1">
+        <SimulationSetup z:Id="173">
+          <CanoeConfigPath z:Ref="125" i:nil="true" />
+          <DataObjectsNamespace z:Id="174">DataObjects</DataObjectsNamespace>
+          <DataTypesNamespace z:Id="175">DataTypes</DataTypesNamespace>
+          <ExtraDllSet z:Ref="122" i:nil="true" />
+          <Name z:Id="176">MyECU</Name>
+          <NetworkSet z:Ref="130" i:nil="true" />
+          <ParticipantsNamespace i:nil="true" />
+          <SimulationInstanceSet z:Id="177">
+            <Content z:Id="178" z:Size="1">
+              <SimulationInstance z:Id="179">
+                <EcuProjectName z:Id="180">MyECU</EcuProjectName>
+                <FileName z:Id="181">MyECU</FileName>
+                <Name z:Id="182">MyECU</Name>
+                <SimulationChannelMappingSet z:Id="183">
+                  <Content z:Id="184" z:Size="6">
+                    <SimulationChannelMapping z:Id="185">
+                      <ControllerIndex>0</ControllerIndex>
+                      <ControllerType>kEthernet</ControllerType>
+                      <SimulationChannelName z:Id="186">ETHCluster</SimulationChannelName>
+                    </SimulationChannelMapping>
+                    <SimulationChannelMapping z:Id="187">
+                      <ControllerIndex>2</ControllerIndex>
+                      <ControllerType>kCan</ControllerType>
+                      <SimulationChannelName z:Id="188">CAN</SimulationChannelName>
+                    </SimulationChannelMapping>
+                    <SimulationChannelMapping z:Id="189">
+                      <ControllerIndex>0</ControllerIndex>
+                      <ControllerType>kCan</ControllerType>
+                      <SimulationChannelName z:Id="190">CAN02</SimulationChannelName>
+                    </SimulationChannelMapping>
+                    <SimulationChannelMapping z:Id="191">
+                      <ControllerIndex>1</ControllerIndex>
+                      <ControllerType>kCan</ControllerType>
+                      <SimulationChannelName z:Id="192">CANFD</SimulationChannelName>
+                    </SimulationChannelMapping>
+                    <SimulationChannelMapping z:Id="193">
+                      <ControllerIndex>0</ControllerIndex>
+                      <ControllerType>kLin</ControllerType>
+                      <SimulationChannelName z:Id="194">LIN</SimulationChannelName>
+                    </SimulationChannelMapping>
+                    <SimulationChannelMapping z:Id="195">
+                      <ControllerIndex>0</ControllerIndex>
+                      <ControllerType>kFlexRay</ControllerType>
+                      <SimulationChannelName z:Id="196">FlexRay</SimulationChannelName>
+                    </SimulationChannelMapping>
+                  </Content>
+                </SimulationChannelMappingSet>
+                <SimulationName z:Id="197">MyECU</SimulationName>
+                <VariantName z:Id="198"></VariantName>
+              </SimulationInstance>
+            </Content>
+          </SimulationInstanceSet>
+          <SutFolder z:Id="199">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\SUT" /&gt;</SutFolder>
+        </SimulationSetup>
+      </Content>
+      <AutoDeriveSimulationSetup>True</AutoDeriveSimulationSetup>
+    </SimulationSetups>
+    <SipData z:Id="200">
+      <CBD z:Id="201">CBD1500710</CBD>
+      <DeliveryNumber>15</DeliveryNumber>
+      <Path z:Id="202">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\..\..\CBD1500710_D15" /&gt;</Path>
+      <SipVersion z:Id="203">29.6.6</SipVersion>
+      <VttGeneratorVersion z:Id="204"></VttGeneratorVersion>
+    </SipData>
+    <SolutionGuid z:Id="205">32D98D1B-26F8-4BEE-AF2C-58202A0FD6E2</SolutionGuid>
+    <SutFolder z:Id="206">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\SUT" /&gt;</SutFolder>
+    <SwcInstanceSet z:Id="207">
+      <Content z:Id="208" z:Size="5">
+        <SwcInstance z:Id="209">
+          <AsrPathToRootComponentType z:Id="210">/SoftwareTypes/ComponentTypes/VectorEthernetDemo</AsrPathToRootComponentType>
+          <ContainingFileGroups z:Id="211" z:Size="1">
+            <FileGroup z:Id="212">
+              <Name z:Id="213">MyECU</Name>
+              <NameIsEducatedGuess>false</NameIsEducatedGuess>
+              <SystemDescriptionFiles z:Id="214" z:Size="1">
+                <BasedFileName z:Id="215">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Demo.dpa" /&gt;</BasedFileName>
+              </SystemDescriptionFiles>
+            </FileGroup>
+          </ContainingFileGroups>
+          <DefiningExtract z:Id="216">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Demo.dpa" /&gt;</DefiningExtract>
+          <DefiningExtracts z:Id="217" z:Size="1">
+            <BasedFileName z:Id="218">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\System\SystemExtract.arxml" /&gt;</BasedFileName>
+          </DefiningExtracts>
+          <Name z:Id="219">ServiceImpl::P_Maths_MyECU</Name>
+          <UserDefinedEcuInstance i:nil="true" />
+        </SwcInstance>
+        <SwcInstance z:Id="220">
+          <AsrPathToRootComponentType z:Id="221">/SoftwareTypes/ComponentTypes/VectorEthernetDemo</AsrPathToRootComponentType>
+          <ContainingFileGroups z:Id="222" z:Size="1">
+            <FileGroup z:Ref="212" i:nil="true" />
+          </ContainingFileGroups>
+          <DefiningExtract z:Id="223">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Demo.dpa" /&gt;</DefiningExtract>
+          <DefiningExtracts z:Id="224" z:Size="1">
+            <BasedFileName z:Id="225">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\System\SystemExtract.arxml" /&gt;</BasedFileName>
+          </DefiningExtracts>
+          <Name z:Id="226">ServiceImpl::C_Basics_MyECU</Name>
+          <UserDefinedEcuInstance i:nil="true" />
+        </SwcInstance>
+        <SwcInstance z:Id="227">
+          <AsrPathToRootComponentType z:Id="228">/SoftwareTypes/ComponentTypes/VectorEthernetDemo</AsrPathToRootComponentType>
+          <ContainingFileGroups z:Id="229" z:Size="1">
+            <FileGroup z:Ref="212" i:nil="true" />
+          </ContainingFileGroups>
+          <DefiningExtract z:Id="230"></DefiningExtract>
+          <DefiningExtracts z:Id="231" z:Size="0" />
+          <Name z:Id="232">StartApplicationCanIf</Name>
+          <UserDefinedEcuInstance i:nil="true" />
+        </SwcInstance>
+        <SwcInstance z:Id="233">
+          <AsrPathToRootComponentType z:Id="234">/SoftwareTypes/ComponentTypes/VectorEthernetDemo</AsrPathToRootComponentType>
+          <ContainingFileGroups z:Id="235" z:Size="1">
+            <FileGroup z:Ref="212" i:nil="true" />
+          </ContainingFileGroups>
+          <DefiningExtract z:Id="236"></DefiningExtract>
+          <DefiningExtracts z:Id="237" z:Size="0" />
+          <Name z:Id="238">ServiceControl</Name>
+          <UserDefinedEcuInstance i:nil="true" />
+        </SwcInstance>
+        <SwcInstance z:Id="239">
+          <AsrPathToRootComponentType z:Id="240">/SoftwareTypes/ComponentTypes/VectorEthernetDemo</AsrPathToRootComponentType>
+          <ContainingFileGroups z:Id="241" z:Size="1">
+            <FileGroup z:Ref="212" i:nil="true" />
+          </ContainingFileGroups>
+          <DefiningExtract z:Id="242"></DefiningExtract>
+          <DefiningExtracts z:Id="243" z:Size="0" />
+          <Name z:Id="244">StartApplication</Name>
+          <UserDefinedEcuInstance i:nil="true" />
+        </SwcInstance>
+      </Content>
+    </SwcInstanceSet>
+    <SystemDescriptionFileGroups z:Id="245" z:Size="1">
+      <FileGroup z:Ref="212" i:nil="true" />
+    </SystemDescriptionFileGroups>
+    <SystemDescriptionFiles z:Id="246" z:Size="1">
+      <BasedFileName z:Id="247">&lt;VFileName v="V5" f="BQL" init="1" base="cfg" name="..\..\Demo.dpa" /&gt;</BasedFileName>
+    </SystemDescriptionFiles>
+    <VttVersionSavedWith z:Id="248">8.5.2</VttVersionSavedWith>
+  </Project>
+</ProjectModel>

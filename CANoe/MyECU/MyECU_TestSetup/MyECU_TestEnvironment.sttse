@@ -1,0 +1,5 @@
+[NStatePersistence]
+Signature=VectorStatePersistence
+[VTestExecutable]
+TestNode0_LastReportTmpFile=MyECU_TestSetup
+TestNode1_LastReportTmpFile=rpt350b.vtestreport

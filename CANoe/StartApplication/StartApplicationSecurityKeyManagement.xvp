@@ -1,0 +1,209 @@
+<?xml version="1.0"?>
+<Panel Type="Vector.CANalyzer.Panels.PanelSerializer, Vector.CANalyzer.Panels.Serializer, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null">
+  <Object Type="Vector.CANalyzer.Panels.Runtime.Panel, Vector.CANalyzer.Panels.Common, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="Panel" Children="Controls" ControlName="StartApplication.SecurityKeyManagement">
+    <Object Type="Vector.CANalyzer.Panels.Design.ComboBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="ComboBoxControl1" Children="Controls" ControlName="securityKeySelector">
+      <Property Name="Name">ComboBoxControl1</Property>
+      <Property Name="Size">170, 24</Property>
+      <Property Name="Location">34, 123</Property>
+      <Property Name="DropDownWidth">188</Property>
+      <Property Name="BackColor">Window</Property>
+      <Property Name="ForeColor">WindowText</Property>
+      <Property Name="TextBackColor">228, 228, 228</Property>
+      <Property Name="DisplayLabel">Left</Property>
+      <Property Name="DescriptionText">Key Selector  </Property>
+      <Property Name="UsedValueTable">PhysicalValue</Property>
+      <Property Name="DescriptionSize">65, 19</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityKeySelector;1;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">101</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="StaticTextControl10" Children="Controls" ControlName="Static Text 10">
+      <Property Name="Name">StaticTextControl10</Property>
+      <Property Name="Size">125, 13</Property>
+      <Property Name="Location">595, 133</Property>
+      <Property Name="BackColor">221, 224, 221</Property>
+      <Property Name="Text">Successful</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.SwitchControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="SwitchControl1" ControlName="securityKeySetValidResultFailed">
+      <Property Name="Name">SwitchControl1</Property>
+      <Property Name="Size">21, 25</Property>
+      <Property Name="Location">566, 174</Property>
+      <Property Name="StateCnt">2</Property>
+      <Property Name="SwitchValues">1;2;0;1</Property>
+      <Property Name="SwitchValuesRx">1;2;0;1</Property>
+      <Property Name="SwitchValuesVT">1;2;0/Lower/0;1/Lower/1</Property>
+      <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;</Property>
+      <Property Name="ImageFile">Bitmap\mLedyellow_2.bmp</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityKeySetValidFail;1;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">73</Property>
+      <Property Name="TabStopActive">False</Property>
+      <Property Name="ReadOnlyControl">True</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="StaticTextControl11" Children="Controls" ControlName="Static Text 11">
+      <Property Name="Name">StaticTextControl11</Property>
+      <Property Name="Size">125, 13</Property>
+      <Property Name="Location">595, 181</Property>
+      <Property Name="BackColor">221, 224, 221</Property>
+      <Property Name="Text">Failed</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.SwitchControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="SwitchControl2" ControlName="securityKeySetValidResultSuccessful">
+      <Property Name="Name">SwitchControl2</Property>
+      <Property Name="Size">21, 25</Property>
+      <Property Name="Location">566, 127</Property>
+      <Property Name="StateCnt">2</Property>
+      <Property Name="SwitchValues">1;2;0;1</Property>
+      <Property Name="SwitchValuesRx">1;2;0;1</Property>
+      <Property Name="SwitchValuesVT">1;2;0/Lower/0;1/Lower/1</Property>
+      <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;</Property>
+      <Property Name="ImageFile">Bitmap\mLedyellow_2.bmp</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityKeySetValidSuccess;1;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">74</Property>
+      <Property Name="TabStopActive">False</Property>
+      <Property Name="ReadOnlyControl">True</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.HexEditorControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="HexEditorControl8" Children="Controls" ControlName="securityTesterDecKey">
+      <Property Name="Name">HexEditorControl8</Property>
+      <Property Name="Size">170, 30</Property>
+      <Property Name="Location">34, 460</Property>
+      <Property Name="FixedLength">16</Property>
+      <Property Name="ViewLayout">OnlyHexfield</Property>
+      <Property Name="TextFieldInterpretation">Decimal</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityCryptoCanoeDecKey;4;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">60</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="StaticTextControl8" Children="Controls" ControlName="Static Text 8">
+      <Property Name="Name">StaticTextControl8</Property>
+      <Property Name="Size">104, 13</Property>
+      <Property Name="Location">34, 363</Property>
+      <Property Name="BackColor">224, 224, 224</Property>
+      <Property Name="Text">Tester Enc Key (hex)</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="StaticTextControl9" Children="Controls" ControlName="Static Text 9">
+      <Property Name="Name">StaticTextControl9</Property>
+      <Property Name="Size">106, 13</Property>
+      <Property Name="Location">34, 443</Property>
+      <Property Name="BackColor">224, 224, 224</Property>
+      <Property Name="Text">Tester Dec Key (hex)</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.HexEditorControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="HexEditorControl9" Children="Controls" ControlName="securityTesterEncKey">
+      <Property Name="Name">HexEditorControl9</Property>
+      <Property Name="Size">170, 30</Property>
+      <Property Name="Location">34, 382</Property>
+      <Property Name="FixedLength">16</Property>
+      <Property Name="ViewLayout">OnlyHexfield</Property>
+      <Property Name="TextFieldInterpretation">Decimal</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityCryptoCanoeEncKey;4;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">61</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.PictureBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="PictureBoxControl1" ControlName="Picture Box 1">
+      <Property Name="Name">PictureBoxControl1</Property>
+      <Property Name="Size">175, 40</Property>
+      <Property Name="Location">560, 20</Property>
+      <Property Name="ImageFile">Bitmap\logo.png</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="StaticTextControl7" Children="Controls" ControlName="Static Text 7">
+      <Property Name="Name">StaticTextControl7</Property>
+      <Property Name="Size">95, 13</Property>
+      <Property Name="Location">550, 444</Property>
+      <Property Name="BackColor">221, 221, 221</Property>
+      <Property Name="Text">ECU Enc Key (hex)</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.HexEditorControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="HexEditorControl6" Children="Controls" ControlName="securityEcuEncKey">
+      <Property Name="Name">HexEditorControl6</Property>
+      <Property Name="Size">170, 30</Property>
+      <Property Name="Location">550, 460</Property>
+      <Property Name="FixedLength">16</Property>
+      <Property Name="ViewLayout">OnlyHexfield</Property>
+      <Property Name="TextFieldInterpretation">Decimal</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityCryptoEcuEncKeyOutput;8;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">47</Property>
+      <Property Name="TabStopActive">False</Property>
+      <Property Name="ReadOnlyControl">True</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.HexEditorControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="HexEditorControl4" Children="Controls" ControlName="securityEcuDecKey">
+      <Property Name="Name">HexEditorControl4</Property>
+      <Property Name="Size">170, 30</Property>
+      <Property Name="Location">550, 381</Property>
+      <Property Name="FixedLength">16</Property>
+      <Property Name="ViewLayout">OnlyHexfield</Property>
+      <Property Name="TextFieldInterpretation">Decimal</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityCryptoEcuDecKeyOutput;8;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">39</Property>
+      <Property Name="TabStopActive">False</Property>
+      <Property Name="ReadOnlyControl">True</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="StaticTextControl5" Children="Controls" ControlName="Static Text 5">
+      <Property Name="Name">StaticTextControl5</Property>
+      <Property Name="Size">97, 13</Property>
+      <Property Name="Location">550, 363</Property>
+      <Property Name="BackColor">221, 221, 221</Property>
+      <Property Name="Text">ECU Dec Key (hex)</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.HexEditorControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="HexEditorControl3" Children="Controls" ControlName="securityEcuMacKey">
+      <Property Name="Name">HexEditorControl3</Property>
+      <Property Name="Size">170, 30</Property>
+      <Property Name="Location">550, 305</Property>
+      <Property Name="FixedLength">16</Property>
+      <Property Name="ViewLayout">OnlyHexfield</Property>
+      <Property Name="TextFieldInterpretation">Decimal</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityMacEcuMacKeyOutput;8;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">28</Property>
+      <Property Name="TabStopActive">False</Property>
+      <Property Name="ReadOnlyControl">True</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="StaticTextControl3" Children="Controls" ControlName="Static Text 3">
+      <Property Name="Name">StaticTextControl3</Property>
+      <Property Name="Size">95, 13</Property>
+      <Property Name="Location">550, 286</Property>
+      <Property Name="BackColor">221, 221, 221</Property>
+      <Property Name="Text">ECU MAC Key (hex)</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="StaticTextControl2" Children="Controls" ControlName="Static Text 2">
+      <Property Name="Name">StaticTextControl2</Property>
+      <Property Name="Size">109, 13</Property>
+      <Property Name="Location">34, 286</Property>
+      <Property Name="BackColor">224, 224, 224</Property>
+      <Property Name="Text">Tester MAC Key (hex)</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.HexEditorControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="HexEditorControl2" Children="Controls" ControlName="securityTesterMacKey">
+      <Property Name="Name">HexEditorControl2</Property>
+      <Property Name="Size">170, 30</Property>
+      <Property Name="Location">34, 304</Property>
+      <Property Name="FixedLength">16</Property>
+      <Property Name="ViewLayout">OnlyHexfield</Property>
+      <Property Name="TextFieldInterpretation">Decimal</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityMacCanoeMacKey;8;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">25</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.ButtonControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="ButtonControl1" Children="Controls" ControlName="securitySetKeyButton">
+      <Property Name="Name">ButtonControl1</Property>
+      <Property Name="Size">170, 22</Property>
+      <Property Name="Location">34, 182</Property>
+      <Property Name="Text">Set Key</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecuritySetKey;1;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">23</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.ButtonControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="ButtonControl2" Children="Controls" ControlName="securityGetKeyButton">
+      <Property Name="Name">ButtonControl2</Property>
+      <Property Name="Size">170, 22</Property>
+      <Property Name="Location">34, 209</Property>
+      <Property Name="Text">Get Key</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityGetKey;1;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">22</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.HexEditorControl, Vector.CANalyzer.Panels.CommonControls, Version=15.2.41.0, Culture=neutral, PublicKeyToken=null" Name="HexEditorControl1" Children="Controls" ControlName="securityKeyInput">
+      <Property Name="Name">HexEditorControl1</Property>
+      <Property Name="Size">170, 29</Property>
+      <Property Name="Location">34, 147</Property>
+      <Property Name="FixedLength">16</Property>
+      <Property Name="ViewLayout">OnlyHexfield</Property>
+      <Property Name="TextFieldInterpretation">Decimal</Property>
+      <Property Name="SymbolConfiguration">8;16;StartApplication;;;SecurityKeyInput;8;;;-1;;;;;;0</Property>
+      <Property Name="TabIndex">21</Property>
+    </Object>
+    <Property Name="Name">Panel</Property>
+    <Property Name="Size">749, 626</Property>
+    <Property Name="BackColor">228, 228, 228</Property>
+    <Property Name="ImageFileName">Bitmap\securityKeyManagementBackground.png</Property>
+    <Property Name="IsProportional">True</Property>
+  </Object>
+</Panel>

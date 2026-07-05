@@ -1,0 +1,2 @@
+#define ETH_30_VTT_CBK_ACCEPT_EMPTY_IMPLEMENTATION
+#include "_Eth_30_Vtt_Cbk.h"

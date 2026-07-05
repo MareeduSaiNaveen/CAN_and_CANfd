@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EcuFlashProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ToolVersion="5.0.100.0">
+  <TemplateInfo>
+    <AllowSeveralDriver>true</AllowSeveralDriver>
+    <PotentialUseCase>Native Flash</PotentialUseCase>
+    <DefaultLengthOfMemorySize>4</DefaultLengthOfMemorySize>
+    <DefaultLengthOfMemoryAddress>4</DefaultLengthOfMemoryAddress>
+    <LogicalBlockSupport>
+      <DefaultLengthOfLogBlockIndex>0</DefaultLengthOfLogBlockIndex>
+      <UseLogicalBlockIndexForWrite>false</UseLogicalBlockIndexForWrite>
+      <UseLogicalBlockIndexForErase>false</UseLogicalBlockIndexForErase>
+      <IgnoreSegmentAddressesFromHexFiles>false</IgnoreSegmentAddressesFromHexFiles>
+    </LogicalBlockSupport>
+    <VersionInfo>
+      <TemplateName>Vector MSR SLP4</TemplateName>
+      <Version>1.2</Version>
+      <ModificationDate>2021-03-01</ModificationDate>
+      <BaseToolVersion>5.0</BaseToolVersion>
+      <CompatibilityToolVersion>5.0</CompatibilityToolVersion>
+      <Protocol>UDS</Protocol>
+      <SpecificationVersion>Vector FOTA Protocol Specification for Target ECUs V1.0</SpecificationVersion>
+      <Description />
+      <OEM>Vector</OEM>
+    </VersionInfo>
+    <UseSeedExtension>false</UseSeedExtension>
+    <AvailableDatablockTypes>
+      <Type>Data</Type>
+    </AvailableDatablockTypes>
+    <FlashProcessControl>
+      <SupportBaudrateSwitch>false</SupportBaudrateSwitch>
+      <SupportSecondaryFlexRayConnection>false</SupportSecondaryFlexRayConnection>
+    </FlashProcessControl>
+    <Communication>
+      <SupportSecondaryTargetAddress>false</SupportSecondaryTargetAddress>
+      <SupportDifferentCanIdTypes>true</SupportDifferentCanIdTypes>
+      <SupportDifferentFlexRayTesterAddresses>false</SupportDifferentFlexRayTesterAddresses>
+      <SupportColdstartNode1Payload>false</SupportColdstartNode1Payload>
+      <SupportTesterTCPPortOverride>false</SupportTesterTCPPortOverride>
+    </Communication>
+    <DatablockAttributes>
+      <DatablockAttribute>
+        <Qualifier>Logical_Module_Number</Qualifier>
+        <UseCaseContext>
+          <UseCase>Native Flash</UseCase>
+          <Value>0</Value>
+        </UseCaseContext>
+      </DatablockAttribute>
+      <DatablockAttribute>
+        <Qualifier>Major_Version</Qualifier>
+        <UseCaseContext>
+          <UseCase>Native Flash</UseCase>
+          <Value>0</Value>
+        </UseCaseContext>
+      </DatablockAttribute>
+      <DatablockAttribute>
+        <Qualifier>Minor_Version</Qualifier>
+        <UseCaseContext>
+          <UseCase>Native Flash</UseCase>
+          <Value>0</Value>
+        </UseCaseContext>
+      </DatablockAttribute>
+      <DatablockAttribute>
+        <Qualifier>Bugfix_Version</Qualifier>
+        <UseCaseContext>
+          <UseCase>Native Flash</UseCase>
+          <Value>0</Value>
+        </UseCaseContext>
+      </DatablockAttribute>
+    </DatablockAttributes>
+    <SupportedChecksumMethods>
+      <ChecksumMethod>CRC32StandardLEout</ChecksumMethod>
+    </SupportedChecksumMethods>
+  </TemplateInfo>
+  <TemplateVersionCodes>
+    <TemplateVersionCode>
+      <Type>DD</Type>
+      <Value>70C3AFFF74AE5D4A4E1742A2DBCD33E4</Value>
+    </TemplateVersionCode>
+    <TemplateVersionCode>
+      <Type>S</Type>
+      <Value>57159E82CF4A13673E5367A984ABF04F</Value>
+    </TemplateVersionCode>
+  </TemplateVersionCodes>
+  <FlashAttributes>
+    <FlashAttribute>
+      <Qualifier>Send_DTCControlOptionRecord</Qualifier>
+      <Value>yes</Value>
+      <DefaultValue>yes</DefaultValue>
+    </FlashAttribute>
+    <FlashAttribute>
+      <Qualifier>Timeout_Routine_Results_s</Qualifier>
+      <Value>100</Value>
+      <DefaultValue>100</DefaultValue>
+    </FlashAttribute>
+    <FlashAttribute>
+      <Qualifier>Time_Tolerate_No_Routine_Result_s</Qualifier>
+      <Value>10</Value>
+      <DefaultValue>5</DefaultValue>
+    </FlashAttribute>
+  </FlashAttributes>
+  <FaultInjectionAttributes />
+  <FileReferences>
+    <FileReference>
+      <FileType>TemplateGuide</FileType>
+      <FilePath AbsolutePath="D:\tmp\Baselines\R26_Vector_SLP4_Vtt\external\Demo\Ota\OtaDemo\Template Guide_Vector_MSR_SLP4.htm" RelativePath="OtaDemo\Template Guide_Vector_MSR_SLP4.htm" />
+    </FileReference>
+  </FileReferences>
+  <Use-Case>Native Flash</Use-Case>
+  <Scripting>
+    <FlashDB>
+      <FilePath AbsolutePath="D:\tmp\Baselines\R26_Vector_SLP4_Vtt\external\Demo\Ota\OtaDemo\Vector_MSR_SLP4.cdd" RelativePath="OtaDemo\Vector_MSR_SLP4.cdd" />
+    </FlashDB>
+    <ScriptPackage Name="0">
+      <ScriptFile AbsolutePath="D:\tmp\Baselines\R26_Vector_SLP4_Vtt\external\Demo\Ota\OtaDemo\Script.dll" RelativePath="OtaDemo\Script.dll" />
+    </ScriptPackage>
+  </Scripting>
+  <Communication>
+    <Ecu>
+      <EcuQualifier>Vector_MSR_SLP4</EcuQualifier>
+      <Name>Vector MSR SLP4</Name>
+      <LogicalLink>CAN</LogicalLink>
+      <CommunicationParam>
+        <Name>Request CAN Id Phys</Name>
+        <Value>0x610</Value>
+        <Unit />
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>Response CAN Id</Name>
+        <Value>0x612</Value>
+        <Unit />
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>Req CAN Id Func</Name>
+        <Value>0x614</Value>
+        <Unit />
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>Baudrate</Name>
+        <Value>500000</Value>
+        <Unit>Baud</Unit>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>Secondary Baudrate</Name>
+        <Value>0</Value>
+        <Unit>Baud</Unit>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>Secondary Target Address</Name>
+        <Value>0x0</Value>
+        <Unit />
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>CAN Id Type Phys</Name>
+        <Value>11</Value>
+        <Unit>Bit</Unit>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>CAN Id Type Func</Name>
+        <Value>11</Value>
+        <Unit>Bit</Unit>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>Tseg1</Name>
+        <Value>8</Value>
+        <Unit />
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>Tseg2</Name>
+        <Value>7</Value>
+        <Unit />
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>SJW</Name>
+        <Value>1</Value>
+        <Unit />
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>SAM</Name>
+        <Value>0</Value>
+        <Unit />
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>P2Handling</Name>
+        <Value>Override</Value>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>P2</Name>
+        <Value>150</Value>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>P2Star</Name>
+        <Value>5500</Value>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>StMinHandling</Name>
+        <Value>ECU Challenge</Value>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>StMinOverride</Name>
+        <Value>0xFFFF</Value>
+      </CommunicationParam>
+      <CommunicationParam>
+        <Name>Max TP Message Length</Name>
+        <Value>4095</Value>
+        <Unit />
+      </CommunicationParam>
+    </Ecu>
+  </Communication>
+  <Configuration>
+    <FlashData>
+      <NativeFlashData>
+        <Datablock>
+          <FilePath AbsolutePath="D:\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\Ota\DownloadContainer\RandomPattern_LB0.hex" RelativePath="..\..\..\..\..\..\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\Ota\DownloadContainer\RandomPattern_LB0.hex" />
+          <UseForReprogramming>true</UseForReprogramming>
+          <Type>Data</Type>
+          <LengthOfLogicalBlockIndex>1</LengthOfLogicalBlockIndex>
+          <LogicalBlockIndex>0</LogicalBlockIndex>
+          <Checksum>
+            <ChecksumPath AbsolutePath="D:\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\Ota\DownloadContainer\RandomPattern_LB0.crc" RelativePath="..\..\..\..\..\..\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\Ota\DownloadContainer\RandomPattern_LB0.crc" />
+          </Checksum>
+          <DatablockAttributes>
+            <DatablockAttribute>
+              <Qualifier>Logical_Module_Number</Qualifier>
+              <Value>0</Value>
+            </DatablockAttribute>
+            <DatablockAttribute>
+              <Qualifier>Major_Version</Qualifier>
+              <Value>1</Value>
+            </DatablockAttribute>
+            <DatablockAttribute>
+              <Qualifier>Minor_Version</Qualifier>
+              <Value>0</Value>
+            </DatablockAttribute>
+            <DatablockAttribute>
+              <Qualifier>Bugfix_Version</Qualifier>
+              <Value>0</Value>
+            </DatablockAttribute>
+          </DatablockAttributes>
+          <Signature />
+          <Segment>
+            <LengthOfMemorySize>4</LengthOfMemorySize>
+            <LengthOfMemoryAddress>4</LengthOfMemoryAddress>
+            <MemoryAddress>0</MemoryAddress>
+          </Segment>
+          <CompressionEncryption>
+            <DataFormatdentifier>0</DataFormatdentifier>
+            <CompressionType>Undefined</CompressionType>
+          </CompressionEncryption>
+        </Datablock>
+        <Datablock>
+          <FilePath AbsolutePath="D:\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\Ota\DownloadContainer\RandomPattern_LB1.hex" RelativePath="..\..\..\..\..\..\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\Ota\DownloadContainer\RandomPattern_LB1.hex" />
+          <UseForReprogramming>true</UseForReprogramming>
+          <Type>Data</Type>
+          <LengthOfLogicalBlockIndex>1</LengthOfLogicalBlockIndex>
+          <LogicalBlockIndex>0</LogicalBlockIndex>
+          <Checksum>
+            <ChecksumPath AbsolutePath="D:\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\Ota\DownloadContainer\RandomPattern_LB1.crc" RelativePath="..\..\..\..\..\..\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\Ota\DownloadContainer\RandomPattern_LB1.crc" />
+          </Checksum>
+          <DatablockAttributes>
+            <DatablockAttribute>
+              <Qualifier>Logical_Module_Number</Qualifier>
+              <Value>1</Value>
+            </DatablockAttribute>
+            <DatablockAttribute>
+              <Qualifier>Major_Version</Qualifier>
+              <Value>1</Value>
+            </DatablockAttribute>
+            <DatablockAttribute>
+              <Qualifier>Minor_Version</Qualifier>
+              <Value>0</Value>
+            </DatablockAttribute>
+            <DatablockAttribute>
+              <Qualifier>Bugfix_Version</Qualifier>
+              <Value>0</Value>
+            </DatablockAttribute>
+          </DatablockAttributes>
+          <Signature />
+          <Segment>
+            <LengthOfMemorySize>4</LengthOfMemorySize>
+            <LengthOfMemoryAddress>4</LengthOfMemoryAddress>
+            <MemoryAddress>0</MemoryAddress>
+          </Segment>
+          <CompressionEncryption>
+            <DataFormatdentifier>0</DataFormatdentifier>
+            <CompressionType>Undefined</CompressionType>
+          </CompressionEncryption>
+        </Datablock>
+      </NativeFlashData>
+    </FlashData>
+    <Procedure>
+      <SecurityAccess>
+        <SecurityLevel>3</SecurityLevel>
+        <KeyProxy>
+          <SeedKeyDLL AbsolutePath="D:\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\CANoe\Exec32\seedkey.dll" RelativePath="..\..\..\..\..\..\usr\usage\Delivery\CBD15x\CBD1500710\D11\external\Demo\CANoe\Exec32\seedkey.dll" />
+        </KeyProxy>
+        <Activated>true</Activated>
+      </SecurityAccess>
+      <Param>
+        <Name>TesterSerialNbr</Name>
+        <Unit />
+      </Param>
+    </Procedure>
+    <FlashProcessControl>
+      <BaudrateSwitchActivated>false</BaudrateSwitchActivated>
+      <StayInBoot>
+        <ForceBootMode>false</ForceBootMode>
+      </StayInBoot>
+      <SecondaryFlexRayConnectionActivated>false</SecondaryFlexRayConnectionActivated>
+      <AllowIncompatibilityFlashware>false</AllowIncompatibilityFlashware>
+    </FlashProcessControl>
+    <CustomActions>
+      <Ecus>
+        <Ecu>
+          <EcuQualifier />
+          <VariantQualifier />
+          <AutomaticVariantIdentificationActivated>false</AutomaticVariantIdentificationActivated>
+        </Ecu>
+      </Ecus>
+      <Assemblies />
+      <Activated>false</Activated>
+      <ForcePostCustomAction>false</ForcePostCustomAction>
+    </CustomActions>
+  </Configuration>
+</EcuFlashProject>

@@ -1,0 +1,1 @@
+start ..\..\..\external\DaVinciConfigurator\Core\DaVinciCFG.exe

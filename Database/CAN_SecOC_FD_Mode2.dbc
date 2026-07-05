@@ -1,0 +1,733 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: OtherECU Tester RearECU MyECU
+
+
+BO_ 277 Msg_0x115: 8 Vector__XXX
+ SG_ Msg115_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 276 Msg_0x114: 8 Vector__XXX
+ SG_ Msg114_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 275 Msg_0x113: 8 Vector__XXX
+ SG_ Msg113_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 274 Msg_0x112: 8 Vector__XXX
+ SG_ Msg112_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 515 Msg_0x203: 8 Vector__XXX
+ SG_ Msg203_Sig8 : 56|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg203_Sig7 : 48|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg203_Sig6 : 40|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg203_Sig5 : 32|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg203_Sig4 : 24|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg203_Sig3 : 16|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg203_Sig2 : 8|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg203_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 514 Msg_0x202: 8 Vector__XXX
+ SG_ Msg202_Sig8 : 56|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg202_Sig7 : 48|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg202_Sig6 : 40|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg202_Sig5 : 32|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg202_Sig4 : 24|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg202_Sig3 : 16|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg202_Sig2 : 8|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg202_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 513 Msg_0x201: 8 Vector__XXX
+ SG_ Msg201_Sig8 : 56|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg201_Sig7 : 48|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg201_Sig6 : 40|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg201_Sig5 : 32|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg201_Sig4 : 24|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg201_Sig3 : 16|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg201_Sig2 : 8|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg201_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 512 Msg_0x200: 8 Vector__XXX
+ SG_ Msg200_Sig8 : 56|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg200_Sig7 : 48|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg200_Sig6 : 40|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg200_Sig5 : 32|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg200_Sig4 : 24|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg200_Sig3 : 16|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg200_Sig2 : 8|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg200_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 295 Msg_0x127: 8 MyECU
+ SG_ Msg127_Sig1 : 7|32@0+ (1,0) [0|4294967295] ""  Tester
+
+BO_ 771 Msg_0x303: 8 Tester
+ SG_ Msg303_Sig1 : 7|32@0+ (1,0) [0|4294967295] ""  MyECU
+
+BO_ 770 Msg_0x302: 8 Tester
+ SG_ Msg302_Sig2 : 39|32@0+ (1,0) [0|4294967295] ""  MyECU
+ SG_ Msg302_Sig1 : 7|32@0+ (1,0) [0|4294967295] ""  MyECU
+
+BO_ 769 Msg_0x301: 8 Tester
+ SG_ Msg301_Sig8 : 63|8@0+ (1,0) [0|255] ""  MyECU
+ SG_ Msg301_Sig7 : 55|8@0+ (1,0) [0|255] ""  MyECU
+ SG_ Msg301_Sig6 : 47|8@0+ (1,0) [0|255] ""  MyECU
+ SG_ Msg301_Sig5 : 39|8@0+ (1,0) [0|255] ""  MyECU
+ SG_ Msg301_Sig4 : 31|8@0+ (1,0) [0|255] ""  MyECU
+ SG_ Msg301_Sig3 : 23|8@0+ (1,0) [0|255] ""  MyECU
+ SG_ Msg301_Sig2 : 15|8@0+ (1,0) [0|255] ""  MyECU
+ SG_ Msg301_Sig1 : 7|8@0+ (1,0) [0|255] ""  MyECU
+
+BO_ 768 Msg_0x300: 4 Tester
+ SG_ Msg300_Sig4 : 24|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg300_Sig3 : 16|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg300_Sig2 : 8|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Msg300_Sig1 : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 294 Msg_0x126: 8 MyECU
+ SG_ Msg126_Sig1 : 7|32@0+ (1,0) [0|4294967295] ""  Tester
+
+BO_ 293 Msg_0x125: 8 MyECU
+ SG_ Msg125_Sig2 : 39|32@0+ (1,0) [0|4294967295] ""  Tester
+ SG_ Msg125_Sig1 : 7|32@0+ (1,0) [0|4294967295] ""  Tester
+
+BO_ 292 Msg_0x124: 8 MyECU
+ SG_ Msg124_Sig8 : 63|8@0+ (1,0) [0|255] ""  Tester
+ SG_ Msg124_Sig7 : 55|8@0+ (1,0) [0|255] ""  Tester
+ SG_ Msg124_Sig6 : 47|8@0+ (1,0) [0|255] ""  Tester
+ SG_ Msg124_Sig5 : 39|8@0+ (1,0) [0|255] ""  Tester
+ SG_ Msg124_Sig4 : 31|8@0+ (1,0) [0|255] ""  Tester
+ SG_ Msg124_Sig3 : 23|8@0+ (1,0) [0|255] ""  Tester
+ SG_ Msg124_Sig2 : 15|8@0+ (1,0) [0|255] ""  Tester
+ SG_ Msg124_Sig1 : 7|8@0+ (1,0) [0|255] ""  Tester
+
+BO_ 291 Msg_0x123: 4 MyECU
+ SG_ Msg123_Sig4 : 24|8@1+ (1,0) [0|255] ""  Tester
+ SG_ Msg123_Sig3 : 16|8@1+ (1,0) [0|255] ""  Tester
+ SG_ Msg123_Sig2 : 8|8@1+ (1,0) [0|255] ""  Tester
+ SG_ Msg123_Sig1 : 0|8@1+ (1,0) [0|255] ""  Tester
+
+BO_ 1560 msg_diag_Response_MyECU_Slave1: 8 MyECU
+ SG_ Signal_DiagResponse_MyECU_Slave1 : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  Tester
+
+BO_ 1557 msg_diag_Request_MyECU_Slave1: 8 Tester
+ SG_ Signal_DiagRequest_MyECU_Slave1 : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  MyECU
+
+BO_ 1336 msg_SecOC_OtherECU_Rx: 8 RearECU
+ SG_ Signal_OtherECU_SecOC_Rx2 : 8|8@1+ (1,0) [0|0] ""  OtherECU
+ SG_ Signal_OtherECU_SecOC_Rx1 : 0|8@1+ (1,0) [0|0] ""  OtherECU
+
+BO_ 1328 msg_SecOC_OtherECU_Tx: 8 OtherECU
+ SG_ Signal_OtherECU_SecOC_Tx2 : 8|8@1+ (1,0) [0|0] ""  RearECU
+ SG_ Signal_OtherECU_SecOC_Tx1 : 0|8@1+ (1,0) [0|0] ""  RearECU
+
+BO_ 1320 msg_SecOC_MyECU_Rx: 8 RearECU
+ SG_ Signal_MyECU_SecOC_Rx2 : 8|8@1+ (1,0) [0|0] ""  MyECU
+ SG_ Signal_MyECU_SecOC_Rx1 : 0|8@1+ (1,0) [0|0] ""  MyECU
+
+BO_ 1312 msg_SecOC_MyECU_Tx: 8 MyECU
+ SG_ Signal_MyECU_SecOC_Tx2 : 8|8@1+ (1,0) [0|0] ""  RearECU
+ SG_ Signal_MyECU_SecOC_Tx1 : 0|8@1+ (1,0) [0|0] ""  RearECU
+
+BO_ 1296 msg_StartAppl_Tx_OtherECU: 64 OtherECU
+ SG_ Signal_StartAppl_TxData_OtherECU : 8|8@1+ (1,0) [0|255] ""  RearECU
+ SG_ Signal_StartAppl_TxCtrl_OtherECU : 0|8@1+ (1,0) [0|255] ""  RearECU
+
+BO_ 1297 msg_StartAppl_Rx_OtherECU: 64 RearECU
+ SG_ Signal_StartAppl_RxData_OtherECU : 8|8@1+ (1,0) [0|255] ""  OtherECU
+ SG_ Signal_StartAppl_RxCtrl_OtherECU : 0|8@1+ (1,0) [0|255] ""  OtherECU
+
+BO_ 1026 msg_nm_OtherECU: 8 OtherECU
+ SG_ NmUd_OtherECU_32bit : 32|32@1+ (1,0) [0|4294967295] ""  RearECU,MyECU
+ SG_ NmUd_OtherECU_16bit : 16|16@1+ (1,0) [0|65535] ""  RearECU,MyECU
+ SG_ Nm_OtherECU_SNI : 8|8@1+ (1,0) [0|255] ""  RearECU,MyECU
+ SG_ Nm_OtherECU_CBV : 0|8@1+ (1,0) [0|255] ""  RearECU,MyECU
+
+BO_ 1574 msg_diag_Uudt_Response_OtherECU: 8 OtherECU
+ SG_ Signal_DiagPeriodicResp_OtherECU : 0|64@1+ (1,0) [0|0] ""  Tester
+
+BO_ 1570 msg_diag_Response_OtherECU: 8 OtherECU
+ SG_ Signal_DiagResponse_OtherECU : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  Tester
+
+BO_ 1568 msg_diag_Request_OtherECU: 8 Tester
+ SG_ Signal_DiagRequest_OtherECU : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  OtherECU
+
+BO_ 1798 msg_XCP_Response_OtherECU: 8 OtherECU
+ SG_ Signal_XCP_Response_OtherECU : 0|64@1+ (1,0) [0|1.844674407371E+019] ""  Tester
+
+BO_ 1797 msg_XCP_Request_OtherECU: 8 Tester
+ SG_ Signal_XCP_Request_OtherECU : 0|64@1+ (1,0) [0|1.844674407371E+019] ""  OtherECU
+
+BO_ 1281 msg_StartAppl_Rx_MyECU: 64 RearECU
+ SG_ Signal_StartAppl_RxData_MyECU : 504|8@1+ (1,0) [0|255] ""  MyECU
+ SG_ Signal_StartAppl_RxCtrl_MyECU : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 1360 msg_StartAppl_Tx_MyECU: 64 MyECU
+ SG_ Signal_StartAppl_TxData_MyECU : 504|8@1+ (1,0) [0|255] ""  RearECU
+ SG_ Signal_StartAppl_TxCtrl_MyECU : 0|8@1+ (1,0) [0|255] ""  RearECU
+
+BO_ 888 msg_TxCycle_E2eProf1C_500_30: 8 MyECU
+ SG_ SigTx_Prof1C_SQ : 8|4@1+ (1,0) [0|15] ""  RearECU
+ SG_ SigTx_Prof1C_Sig8Bit : 48|8@1+ (1,0) [0|255] ""  RearECU
+ SG_ SigTx_Prof1C_Sig4Bit : 16|4@1+ (1,0) [0|15] ""  RearECU
+ SG_ SigTx_Prof1C_Sig2Bit : 30|2@1+ (1,0) [0|3] ""  RearECU
+ SG_ SigTx_Prof1C_Sig16Bit : 32|16@1+ (1,0) [0|65535] ""  RearECU
+ SG_ SigTx_Prof1C_DataId_HiByte_LoNib : 12|4@1+ (1,0) [0|15] ""  RearECU
+ SG_ SigTx_Prof1C_CRC : 0|8@1+ (1,0) [0|255] ""  RearECU
+
+BO_ 288 msg_RxCycle_E2eProf1C_500_10: 8 RearECU
+ SG_ SigRx_Prof1C_SQ : 8|4@1+ (1,0) [0|15] ""  MyECU
+ SG_ SigRx_Prof1C_Sig4Bit : 16|4@1+ (1,0) [0|15] ""  MyECU
+ SG_ SigRx_Prof1C_Sig3Bit : 21|3@1+ (1,0) [0|7] ""  MyECU
+ SG_ SigRx_Prof1C_Sig32Bit : 24|32@1+ (1,0) [0|4294967295] ""  MyECU
+ SG_ SigRx_Prof1C_DataId_HiByte_LoNib : 12|4@1+ (1,0) [0|15] ""  MyECU
+ SG_ SigRx_Prof1C_CRC : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 896 GlobalTimeMaster: 8 RearECU
+ SG_ GlobalTimeMaster_B7 : 56|8@1+ (1,0) [0|0] ""  OtherECU,MyECU
+ SG_ GlobalTimeMaster_B6 : 48|8@1+ (1,0) [0|0] ""  OtherECU,MyECU
+ SG_ GlobalTimeMaster_B5 : 40|8@1+ (1,0) [0|0] ""  OtherECU,MyECU
+ SG_ GlobalTimeMaster_B4 : 32|8@1+ (1,0) [0|0] ""  OtherECU,MyECU
+ SG_ GlobalTimeMaster_B3 : 24|8@1+ (1,0) [0|0] ""  OtherECU,MyECU
+ SG_ GlobalTimeMaster_B2 : 16|8@1+ (1,0) [0|0] ""  OtherECU,MyECU
+ SG_ GlobalTimeMaster_B1 : 8|8@1+ (1,0) [0|0] ""  OtherECU,MyECU
+ SG_ GlobalTimeMaster_B0 : 0|8@1+ (1,0) [0|0] ""  OtherECU,MyECU
+
+BO_ 1555 msg_diag_Response_MyECU_Slave3: 8 MyECU
+ SG_ Signal_DiagResponse_MyECU_Slave3 : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  Tester
+
+BO_ 1553 msg_diag_Request_MyECU_Slave3: 8 Tester
+ SG_ Signal_DiagRequest_MyECU_Slave3 : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  MyECU
+
+BO_ 360 msg_TxEvent_10: 7 MyECU
+ SG_ Signal_Tx24bit_OnWrite : 32|24@1+ (1,0) [0|16777215] ""  RearECU
+ SG_ Signal_Tx32bit_OnWrite : 0|32@1+ (1,0) [0|4294967295] ""  RearECU
+
+BO_ 784 msg_RxEvent_20: 4 RearECU
+ SG_ Signal_Rx15bit_OnWrite : 12|15@1+ (1,0) [0|32767] ""  MyECU
+ SG_ Signal_Rx11bit_OnWrite : 0|11@1+ (1,0) [0|2047] ""  MyECU
+
+BO_ 872 msg_TxCycle1000_10: 2 MyECU
+ SG_ Signal_Tx4bit_Cyclic : 10|4@1+ (1,0) [0|15] ""  RearECU
+ SG_ Signal_Tx10bit_Cyclic : 0|10@1+ (1,0) [0|1023] ""  RearECU
+
+BO_ 272 msg_RxCycle500_20: 6 RearECU
+ SG_ Signal_Rx20bit_Cyclic : 8|20@1+ (1,0) [0|1048575] ""  MyECU
+ SG_ Signal_Rx16bit_Cyclic : 32|16@1+ (1,0) [0|65535] ""  MyECU
+ SG_ Signal_Rx8bit_Cyclic : 0|8@1+ (1,0) [0|255] ""  MyECU
+
+BO_ 1796 msg_XCP_Response_MyECU: 8 MyECU
+ SG_ Signal_XCP_Response_MyECU : 0|64@1+ (1,0) [0|1.844674407371E+019] ""  Tester
+
+BO_ 1795 msg_XCP_Request_MyECU: 8 Tester
+ SG_ Signal_XCP_Request_MyECU : 0|64@1+ (1,0) [0|1.844674407371E+019] ""  MyECU
+
+BO_ 616 msg_TxCycle10_0: 7 MyECU
+ SG_ Signal_Tx24bit_Cyclic : 32|24@1+ (1,0) [0|16777215] ""  RearECU
+ SG_ Signal_Tx32bit_Cyclic : 0|32@1+ (1,0) [0|4294967295] ""  RearECU
+
+BO_ 1558 msg_diag_Uudt_Response_MyECU: 8 MyECU
+ SG_ Signal_DiagPeriodicResp_MyECU : 0|64@1+ (1,0) [0|0] ""  Tester
+
+BO_ 1025 msg_nm_RearECU: 8 RearECU
+ SG_ NmUd_RearECU_32bit : 32|32@1+ (1,0) [0|4294967295] ""  OtherECU,MyECU
+ SG_ NmUd_RearECU_16bit : 16|16@1+ (1,0) [0|65535] ""  OtherECU,MyECU
+ SG_ Nm_RearECU_SNI : 8|8@1+ (1,0) [0|255] ""  OtherECU,MyECU
+ SG_ Nm_RearECU_CBV : 0|8@1+ (1,0) [0|255] ""  OtherECU,MyECU
+
+BO_ 1024 msg_nm_MyECU: 8 MyECU
+ SG_ NmUd_MyECU_32bit : 32|32@1+ (1,0) [0|4294967295] ""  OtherECU,RearECU
+ SG_ NmUd_MyECU_16bit : 16|16@1+ (1,0) [0|65535] ""  OtherECU,RearECU
+ SG_ Nm_MyECU_SNI : 8|8@1+ (1,0) [0|255] ""  OtherECU,RearECU
+ SG_ Nm_MyECU_CBV : 0|8@1+ (1,0) [0|255] ""  OtherECU,RearECU
+
+BO_ 1554 msg_diag_Response_MyECU: 8 MyECU
+ SG_ Signal_DiagResponse_MyECU : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  Tester
+
+BO_ 1552 msg_diag_Request_MyECU: 8 Tester
+ SG_ Signal_DiagRequest_MyECU : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  MyECU
+
+BO_ 1556 msg_diag_RequestGlobal: 8 Tester
+ SG_ Signal_DiagRequestGlobal : 0|64@1+ (1,0) [0|1.8446744074E+019] ""  OtherECU,MyECU
+
+BO_ 528 msg_RxCycle100_0: 1 RearECU
+ SG_ Signal_RearInteriorLight : 0|1@1+ (1,0) [0|1] ""  MyECU
+ SG_ Signal_RearLeftDoor : 1|1@1+ (1,0) [0|1] ""  MyECU
+ SG_ Signal_RearRightDoor : 2|1@1+ (1,0) [0|1] ""  MyECU
+
+
+
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_ BO_  "SCP_AuthInfoTxLength" INT 0 512;
+BA_DEF_ BO_  "SCP_DataId" INT 0 65535;
+BA_DEF_ BO_  "SCP_FreshnessValueLength" INT 0 512;
+BA_DEF_ BO_  "SCP_FreshnessValueTxLength" INT 0 512;
+BA_DEF_ BO_  "SC_Message" ENUM  "No","Yes";
+BA_DEF_  "DBName" STRING ;
+BA_DEF_ BO_  "DiagConnection" INT 0 65535;
+BA_DEF_ BO_  "DiagUUDTResponse" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgStartDelayTime" INT 0 0;
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 0;
+BA_DEF_ BO_  "GenMsgNrOfRepetition" INT 0 0;
+BA_DEF_ BO_  "GenMsgCycleTimeFast" INT 0 0;
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 0;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cyclic","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","NoMsgSendType";
+BA_DEF_ SG_  "GenSigStartValue" INT 0 255;
+BA_DEF_ SG_  "GenSigInactiveValue" INT 0 0;
+BA_DEF_ SG_  "GenSigCycleTimeActive" INT 0 0;
+BA_DEF_ SG_  "GenSigCycleTime" INT 0 0;
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cyclic","OnWrite","NotUsed","OnChange","NotUsed","NotUsed","NotUsed","NoSigSendType";
+BA_DEF_  "Baudrate" INT 0 1000000;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "NmType" STRING ;
+BA_DEF_  "Manufacturer" STRING ;
+BA_DEF_  "NmAsrWaitBusSleepTime" INT 0 65535;
+BA_DEF_  "NmAsrTimeoutTime" INT 0 65535;
+BA_DEF_  "NmAsrRepeatMessageTime" INT 0 65535;
+BA_DEF_ BU_  "NmAsrNodeIdentifier" INT 0 255;
+BA_DEF_ BU_  "NmAsrNode" ENUM  "no","yes";
+BA_DEF_  "NmAsrMessageCount" INT 0 256;
+BA_DEF_ BO_  "NmAsrMessage" ENUM  "no","yes";
+BA_DEF_ BU_  "NmAsrCanMsgReducedTime" INT 0 65535;
+BA_DEF_  "NmAsrCanMsgCycleTime" INT 0 65535;
+BA_DEF_ BU_  "NmAsrCanMsgCycleOffset" INT 0 65535;
+BA_DEF_  "NmAsrBaseAddress" HEX 0 65535;
+BA_DEF_  "IlTxTimeout" INT 0 65535;
+BA_DEF_ BU_  "ILUsed" ENUM  "no","yes";
+BA_DEF_ BO_  "GenMsgILSupport" ENUM  "no","yes";
+BA_DEF_ BO_  "DiagState" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagResponse" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagRequest" ENUM  "No","Yes";
+BA_DEF_REL_ BU_SG_REL_  "SC_Verification" ENUM  "No","Yes";
+BA_DEF_REL_ BU_SG_REL_  "GenSigTimeoutTime" INT 0 65535;
+BA_DEF_DEF_  "VFrameFormat" "ExtendedCAN_FD";
+BA_DEF_DEF_  "SCP_AuthInfoTxLength" 0;
+BA_DEF_DEF_  "SCP_DataId" 0;
+BA_DEF_DEF_  "SCP_FreshnessValueLength" 0;
+BA_DEF_DEF_  "SCP_FreshnessValueTxLength" 0;
+BA_DEF_DEF_  "SC_Message" "";
+BA_DEF_DEF_  "DBName" "CAN";
+BA_DEF_DEF_  "DiagConnection" 0;
+BA_DEF_DEF_  "DiagUUDTResponse" "No";
+BA_DEF_DEF_  "GenMsgStartDelayTime" 0;
+BA_DEF_DEF_  "GenMsgDelayTime" 0;
+BA_DEF_DEF_  "GenMsgNrOfRepetition" 0;
+BA_DEF_DEF_  "GenMsgCycleTimeFast" 0;
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "GenMsgSendType" "NoMsgSendType";
+BA_DEF_DEF_  "GenSigStartValue" 255;
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenSigCycleTimeActive" 0;
+BA_DEF_DEF_  "GenSigCycleTime" 0;
+BA_DEF_DEF_  "GenSigSendType" "Cyclic";
+BA_DEF_DEF_  "Baudrate" 500000;
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NmType" "";
+BA_DEF_DEF_  "Manufacturer" "Vector";
+BA_DEF_DEF_  "NmAsrWaitBusSleepTime" 750;
+BA_DEF_DEF_  "NmAsrTimeoutTime" 1000;
+BA_DEF_DEF_  "NmAsrRepeatMessageTime" 400;
+BA_DEF_DEF_  "NmAsrNodeIdentifier" 0;
+BA_DEF_DEF_  "NmAsrNode" "yes";
+BA_DEF_DEF_  "NmAsrMessageCount" 64;
+BA_DEF_DEF_  "NmAsrMessage" "no";
+BA_DEF_DEF_  "NmAsrCanMsgReducedTime" 50;
+BA_DEF_DEF_  "NmAsrCanMsgCycleTime" 100;
+BA_DEF_DEF_  "NmAsrCanMsgCycleOffset" 0;
+BA_DEF_DEF_  "NmAsrBaseAddress" 1024;
+BA_DEF_DEF_  "IlTxTimeout" 0;
+BA_DEF_DEF_  "ILUsed" "yes";
+BA_DEF_DEF_  "GenMsgILSupport" "yes";
+BA_DEF_DEF_  "DiagState" "No";
+BA_DEF_DEF_  "DiagResponse" "No";
+BA_DEF_DEF_  "DiagRequest" "No";
+BA_DEF_DEF_REL_ "SC_Verification" "";
+BA_DEF_DEF_REL_ "GenSigTimeoutTime" 0;
+BA_ "Manufacturer" "Vector";
+BA_ "NmType" "NmAsr";
+BA_ "BusType" "CAN FD";
+BA_ "Baudrate" 500000;
+BA_ "DBName" "CAN";
+BA_ "NmAsrNode" BU_ Tester 0;
+BA_ "NmAsrNodeIdentifier" BU_ RearECU 1;
+BA_ "VFrameFormat" BO_ 277 0;
+BA_ "VFrameFormat" BO_ 276 0;
+BA_ "VFrameFormat" BO_ 275 0;
+BA_ "VFrameFormat" BO_ 274 0;
+BA_ "VFrameFormat" BO_ 515 0;
+BA_ "VFrameFormat" BO_ 514 0;
+BA_ "VFrameFormat" BO_ 513 0;
+BA_ "VFrameFormat" BO_ 512 0;
+BA_ "VFrameFormat" BO_ 295 0;
+BA_ "VFrameFormat" BO_ 771 0;
+BA_ "VFrameFormat" BO_ 770 0;
+BA_ "GenMsgCycleTime" BO_ 769 500;
+BA_ "VFrameFormat" BO_ 769 0;
+BA_ "GenMsgCycleTime" BO_ 768 1000;
+BA_ "VFrameFormat" BO_ 768 0;
+BA_ "VFrameFormat" BO_ 294 0;
+BA_ "VFrameFormat" BO_ 293 0;
+BA_ "GenMsgCycleTime" BO_ 292 500;
+BA_ "VFrameFormat" BO_ 292 0;
+BA_ "GenMsgCycleTime" BO_ 291 1000;
+BA_ "VFrameFormat" BO_ 291 0;
+BA_ "VFrameFormat" BO_ 1560 0;
+BA_ "DiagConnection" BO_ 1560 57348;
+BA_ "GenMsgCycleTime" BO_ 1560 100;
+BA_ "GenMsgSendType" BO_ 1560 0;
+BA_ "GenMsgILSupport" BO_ 1560 0;
+BA_ "DiagResponse" BO_ 1560 1;
+BA_ "VFrameFormat" BO_ 1557 0;
+BA_ "DiagConnection" BO_ 1557 57348;
+BA_ "GenMsgCycleTime" BO_ 1557 100;
+BA_ "GenMsgILSupport" BO_ 1557 0;
+BA_ "DiagRequest" BO_ 1557 1;
+BA_ "VFrameFormat" BO_ 1336 0;
+BA_ "GenMsgCycleTime" BO_ 1336 100;
+BA_ "GenMsgSendType" BO_ 1336 0;
+BA_ "SCP_FreshnessValueTxLength" BO_ 1336 16;
+BA_ "SCP_FreshnessValueLength" BO_ 1336 32;
+BA_ "SCP_AuthInfoTxLength" BO_ 1336 32;
+BA_ "SC_Message" BO_ 1336 1;
+BA_ "SCP_DataId" BO_ 1336 21;
+BA_ "VFrameFormat" BO_ 1328 0;
+BA_ "GenMsgCycleTime" BO_ 1328 100;
+BA_ "GenMsgSendType" BO_ 1328 0;
+BA_ "SC_Message" BO_ 1328 1;
+BA_ "SCP_FreshnessValueTxLength" BO_ 1328 16;
+BA_ "SCP_FreshnessValueLength" BO_ 1328 32;
+BA_ "SCP_AuthInfoTxLength" BO_ 1328 32;
+BA_ "SCP_DataId" BO_ 1328 20;
+BA_ "VFrameFormat" BO_ 1320 0;
+BA_ "GenMsgCycleTime" BO_ 1320 100;
+BA_ "GenMsgSendType" BO_ 1320 0;
+BA_ "SC_Message" BO_ 1320 1;
+BA_ "SCP_FreshnessValueTxLength" BO_ 1320 16;
+BA_ "SCP_FreshnessValueLength" BO_ 1320 32;
+BA_ "SCP_AuthInfoTxLength" BO_ 1320 32;
+BA_ "SCP_DataId" BO_ 1320 11;
+BA_ "VFrameFormat" BO_ 1312 0;
+BA_ "GenMsgCycleTime" BO_ 1312 100;
+BA_ "GenMsgSendType" BO_ 1312 0;
+BA_ "SC_Message" BO_ 1312 1;
+BA_ "SCP_FreshnessValueTxLength" BO_ 1312 16;
+BA_ "SCP_FreshnessValueLength" BO_ 1312 32;
+BA_ "SCP_AuthInfoTxLength" BO_ 1312 32;
+BA_ "SCP_DataId" BO_ 1312 10;
+BA_ "GenMsgCycleTime" BO_ 1296 50;
+BA_ "GenMsgSendType" BO_ 1296 0;
+BA_ "VFrameFormat" BO_ 1296 14;
+BA_ "GenMsgCycleTime" BO_ 1297 50;
+BA_ "GenMsgSendType" BO_ 1297 0;
+BA_ "VFrameFormat" BO_ 1297 14;
+BA_ "VFrameFormat" BO_ 1026 0;
+BA_ "GenMsgCycleTime" BO_ 1026 100;
+BA_ "GenMsgSendType" BO_ 1026 0;
+BA_ "NmAsrMessage" BO_ 1026 1;
+BA_ "GenMsgILSupport" BO_ 1026 0;
+BA_ "DiagConnection" BO_ 1574 57347;
+BA_ "VFrameFormat" BO_ 1574 0;
+BA_ "DiagUUDTResponse" BO_ 1574 1;
+BA_ "GenMsgILSupport" BO_ 1574 0;
+BA_ "VFrameFormat" BO_ 1570 0;
+BA_ "DiagConnection" BO_ 1570 57347;
+BA_ "GenMsgCycleTime" BO_ 1570 100;
+BA_ "GenMsgSendType" BO_ 1570 0;
+BA_ "GenMsgILSupport" BO_ 1570 0;
+BA_ "DiagResponse" BO_ 1570 1;
+BA_ "VFrameFormat" BO_ 1568 0;
+BA_ "DiagConnection" BO_ 1568 57347;
+BA_ "GenMsgCycleTime" BO_ 1568 100;
+BA_ "GenMsgSendType" BO_ 1568 0;
+BA_ "GenMsgILSupport" BO_ 1568 0;
+BA_ "DiagRequest" BO_ 1568 1;
+BA_ "VFrameFormat" BO_ 1798 0;
+BA_ "GenMsgSendType" BO_ 1798 8;
+BA_ "GenMsgILSupport" BO_ 1798 0;
+BA_ "VFrameFormat" BO_ 1797 0;
+BA_ "GenMsgSendType" BO_ 1797 8;
+BA_ "GenMsgILSupport" BO_ 1797 0;
+BA_ "GenMsgCycleTime" BO_ 1281 50;
+BA_ "GenMsgSendType" BO_ 1281 0;
+BA_ "VFrameFormat" BO_ 1281 14;
+BA_ "GenMsgCycleTime" BO_ 1360 50;
+BA_ "GenMsgSendType" BO_ 1360 0;
+BA_ "VFrameFormat" BO_ 1360 14;
+BA_ "GenMsgSendType" BO_ 888 0;
+BA_ "GenMsgCycleTime" BO_ 888 500;
+BA_ "GenMsgStartDelayTime" BO_ 888 30;
+BA_ "VFrameFormat" BO_ 888 14;
+BA_ "GenMsgSendType" BO_ 288 0;
+BA_ "GenMsgCycleTime" BO_ 288 500;
+BA_ "GenMsgStartDelayTime" BO_ 288 10;
+BA_ "VFrameFormat" BO_ 288 14;
+BA_ "VFrameFormat" BO_ 896 0;
+BA_ "GenMsgILSupport" BO_ 896 0;
+BA_ "GenMsgCycleTime" BO_ 896 0;
+BA_ "GenMsgCycleTimeFast" BO_ 896 0;
+BA_ "GenMsgNrOfRepetition" BO_ 896 0;
+BA_ "GenMsgDelayTime" BO_ 896 0;
+BA_ "GenMsgStartDelayTime" BO_ 896 0;
+BA_ "DiagConnection" BO_ 896 0;
+BA_ "VFrameFormat" BO_ 1555 0;
+BA_ "GenMsgILSupport" BO_ 1555 0;
+BA_ "GenMsgSendType" BO_ 1555 0;
+BA_ "GenMsgCycleTime" BO_ 1555 100;
+BA_ "DiagConnection" BO_ 1555 57346;
+BA_ "DiagResponse" BO_ 1555 1;
+BA_ "VFrameFormat" BO_ 1553 0;
+BA_ "GenMsgILSupport" BO_ 1553 0;
+BA_ "GenMsgSendType" BO_ 1553 0;
+BA_ "GenMsgCycleTime" BO_ 1553 100;
+BA_ "DiagConnection" BO_ 1553 57346;
+BA_ "DiagRequest" BO_ 1553 1;
+BA_ "GenMsgStartDelayTime" BO_ 360 10;
+BA_ "GenMsgSendType" BO_ 360 8;
+BA_ "VFrameFormat" BO_ 360 14;
+BA_ "GenMsgStartDelayTime" BO_ 784 20;
+BA_ "GenMsgSendType" BO_ 784 8;
+BA_ "VFrameFormat" BO_ 784 14;
+BA_ "GenMsgCycleTime" BO_ 872 1000;
+BA_ "GenMsgSendType" BO_ 872 0;
+BA_ "GenMsgStartDelayTime" BO_ 872 10;
+BA_ "VFrameFormat" BO_ 872 14;
+BA_ "GenMsgCycleTime" BO_ 272 500;
+BA_ "GenMsgSendType" BO_ 272 0;
+BA_ "GenMsgStartDelayTime" BO_ 272 20;
+BA_ "VFrameFormat" BO_ 272 14;
+BA_ "VFrameFormat" BO_ 1796 0;
+BA_ "GenMsgSendType" BO_ 1796 8;
+BA_ "GenMsgILSupport" BO_ 1796 0;
+BA_ "VFrameFormat" BO_ 1795 0;
+BA_ "GenMsgSendType" BO_ 1795 8;
+BA_ "GenMsgILSupport" BO_ 1795 0;
+BA_ "GenMsgSendType" BO_ 616 0;
+BA_ "GenMsgCycleTime" BO_ 616 10;
+BA_ "VFrameFormat" BO_ 616 14;
+BA_ "DiagConnection" BO_ 1558 57345;
+BA_ "VFrameFormat" BO_ 1558 0;
+BA_ "DiagUUDTResponse" BO_ 1558 1;
+BA_ "GenMsgILSupport" BO_ 1558 0;
+BA_ "VFrameFormat" BO_ 1025 0;
+BA_ "GenMsgILSupport" BO_ 1025 0;
+BA_ "NmAsrMessage" BO_ 1025 1;
+BA_ "GenMsgSendType" BO_ 1025 0;
+BA_ "GenMsgCycleTime" BO_ 1025 100;
+BA_ "VFrameFormat" BO_ 1024 0;
+BA_ "GenMsgILSupport" BO_ 1024 0;
+BA_ "NmAsrMessage" BO_ 1024 1;
+BA_ "GenMsgSendType" BO_ 1024 0;
+BA_ "GenMsgCycleTime" BO_ 1024 100;
+BA_ "VFrameFormat" BO_ 1554 0;
+BA_ "DiagConnection" BO_ 1554 57345;
+BA_ "DiagResponse" BO_ 1554 1;
+BA_ "GenMsgILSupport" BO_ 1554 0;
+BA_ "GenMsgSendType" BO_ 1554 0;
+BA_ "GenMsgCycleTime" BO_ 1554 100;
+BA_ "VFrameFormat" BO_ 1552 0;
+BA_ "DiagConnection" BO_ 1552 57345;
+BA_ "DiagRequest" BO_ 1552 1;
+BA_ "GenMsgILSupport" BO_ 1552 0;
+BA_ "GenMsgSendType" BO_ 1552 0;
+BA_ "GenMsgCycleTime" BO_ 1552 100;
+BA_ "VFrameFormat" BO_ 1556 0;
+BA_ "DiagConnection" BO_ 1556 57344;
+BA_ "DiagState" BO_ 1556 1;
+BA_ "GenMsgILSupport" BO_ 1556 0;
+BA_ "GenMsgSendType" BO_ 1556 0;
+BA_ "GenMsgCycleTime" BO_ 1556 100;
+BA_ "GenMsgSendType" BO_ 528 0;
+BA_ "GenMsgCycleTime" BO_ 528 100;
+BA_ "VFrameFormat" BO_ 528 14;
+BA_ "GenSigStartValue" SG_ 277 Msg115_Sig1 255;
+BA_ "GenSigStartValue" SG_ 276 Msg114_Sig1 255;
+BA_ "GenSigSendType" SG_ 274 Msg112_Sig1 1;
+BA_ "GenSigStartValue" SG_ 515 Msg203_Sig8 255;
+BA_ "GenSigStartValue" SG_ 515 Msg203_Sig7 255;
+BA_ "GenSigStartValue" SG_ 515 Msg203_Sig6 255;
+BA_ "GenSigStartValue" SG_ 515 Msg203_Sig5 255;
+BA_ "GenSigStartValue" SG_ 515 Msg203_Sig4 255;
+BA_ "GenSigStartValue" SG_ 515 Msg203_Sig3 255;
+BA_ "GenSigStartValue" SG_ 515 Msg203_Sig2 255;
+BA_ "GenSigStartValue" SG_ 515 Msg203_Sig1 255;
+BA_ "GenSigStartValue" SG_ 514 Msg202_Sig8 255;
+BA_ "GenSigStartValue" SG_ 514 Msg202_Sig7 255;
+BA_ "GenSigStartValue" SG_ 514 Msg202_Sig6 255;
+BA_ "GenSigStartValue" SG_ 514 Msg202_Sig5 255;
+BA_ "GenSigStartValue" SG_ 514 Msg202_Sig4 255;
+BA_ "GenSigStartValue" SG_ 514 Msg202_Sig3 255;
+BA_ "GenSigStartValue" SG_ 514 Msg202_Sig2 255;
+BA_ "GenSigStartValue" SG_ 514 Msg202_Sig1 255;
+BA_ "GenSigStartValue" SG_ 513 Msg201_Sig8 255;
+BA_ "GenSigStartValue" SG_ 513 Msg201_Sig7 255;
+BA_ "GenSigStartValue" SG_ 513 Msg201_Sig6 255;
+BA_ "GenSigStartValue" SG_ 513 Msg201_Sig5 255;
+BA_ "GenSigStartValue" SG_ 513 Msg201_Sig4 255;
+BA_ "GenSigStartValue" SG_ 513 Msg201_Sig3 255;
+BA_ "GenSigStartValue" SG_ 513 Msg201_Sig2 255;
+BA_ "GenSigStartValue" SG_ 513 Msg201_Sig1 255;
+BA_ "GenSigStartValue" SG_ 512 Msg200_Sig8 255;
+BA_ "GenSigStartValue" SG_ 512 Msg200_Sig7 255;
+BA_ "GenSigStartValue" SG_ 512 Msg200_Sig6 255;
+BA_ "GenSigStartValue" SG_ 512 Msg200_Sig5 255;
+BA_ "GenSigStartValue" SG_ 512 Msg200_Sig4 255;
+BA_ "GenSigStartValue" SG_ 512 Msg200_Sig3 255;
+BA_ "GenSigStartValue" SG_ 512 Msg200_Sig2 255;
+BA_ "GenSigStartValue" SG_ 512 Msg200_Sig1 255;
+BA_ "GenSigStartValue" SG_ 295 Msg127_Sig1 255;
+BA_ "GenSigStartValue" SG_ 771 Msg303_Sig1 255;
+BA_ "GenSigStartValue" SG_ 770 Msg302_Sig2 255;
+BA_ "GenSigStartValue" SG_ 770 Msg302_Sig1 255;
+BA_ "GenSigStartValue" SG_ 769 Msg301_Sig8 255;
+BA_ "GenSigStartValue" SG_ 769 Msg301_Sig7 255;
+BA_ "GenSigStartValue" SG_ 769 Msg301_Sig6 255;
+BA_ "GenSigStartValue" SG_ 769 Msg301_Sig5 255;
+BA_ "GenSigStartValue" SG_ 769 Msg301_Sig4 255;
+BA_ "GenSigStartValue" SG_ 769 Msg301_Sig3 255;
+BA_ "GenSigStartValue" SG_ 769 Msg301_Sig2 255;
+BA_ "GenSigStartValue" SG_ 769 Msg301_Sig1 255;
+BA_ "GenSigStartValue" SG_ 768 Msg300_Sig4 255;
+BA_ "GenSigStartValue" SG_ 768 Msg300_Sig3 255;
+BA_ "GenSigStartValue" SG_ 768 Msg300_Sig2 255;
+BA_ "GenSigStartValue" SG_ 768 Msg300_Sig1 255;
+BA_ "GenSigStartValue" SG_ 294 Msg126_Sig1 255;
+BA_ "GenSigStartValue" SG_ 293 Msg125_Sig2 255;
+BA_ "GenSigStartValue" SG_ 293 Msg125_Sig1 255;
+BA_ "GenSigStartValue" SG_ 292 Msg124_Sig8 255;
+BA_ "GenSigStartValue" SG_ 292 Msg124_Sig7 255;
+BA_ "GenSigStartValue" SG_ 292 Msg124_Sig6 255;
+BA_ "GenSigStartValue" SG_ 292 Msg124_Sig5 255;
+BA_ "GenSigStartValue" SG_ 292 Msg124_Sig4 255;
+BA_ "GenSigStartValue" SG_ 292 Msg124_Sig3 255;
+BA_ "GenSigStartValue" SG_ 292 Msg124_Sig2 255;
+BA_ "GenSigStartValue" SG_ 292 Msg124_Sig1 255;
+BA_ "GenSigStartValue" SG_ 291 Msg123_Sig4 255;
+BA_ "GenSigStartValue" SG_ 291 Msg123_Sig3 255;
+BA_ "GenSigStartValue" SG_ 291 Msg123_Sig2 255;
+BA_ "GenSigStartValue" SG_ 291 Msg123_Sig1 255;
+BA_ "GenSigCycleTimeActive" SG_ 1560 Signal_DiagResponse_MyECU_Slave1 0;
+BA_ "GenSigCycleTime" SG_ 1560 Signal_DiagResponse_MyECU_Slave1 0;
+BA_ "GenSigSendType" SG_ 1560 Signal_DiagResponse_MyECU_Slave1 7;
+BA_ "GenSigCycleTimeActive" SG_ 1557 Signal_DiagRequest_MyECU_Slave1 0;
+BA_ "GenSigCycleTime" SG_ 1557 Signal_DiagRequest_MyECU_Slave1 0;
+BA_ "GenSigSendType" SG_ 1557 Signal_DiagRequest_MyECU_Slave1 7;
+BA_ "GenSigCycleTimeActive" SG_ 1026 NmUd_OtherECU_32bit 100;
+BA_ "GenSigCycleTime" SG_ 1026 NmUd_OtherECU_32bit 100;
+BA_ "GenSigSendType" SG_ 1026 NmUd_OtherECU_32bit 0;
+BA_ "GenSigCycleTimeActive" SG_ 1026 NmUd_OtherECU_16bit 100;
+BA_ "GenSigCycleTime" SG_ 1026 NmUd_OtherECU_16bit 100;
+BA_ "GenSigSendType" SG_ 1026 NmUd_OtherECU_16bit 0;
+BA_ "GenSigCycleTimeActive" SG_ 1026 Nm_OtherECU_SNI 100;
+BA_ "GenSigCycleTime" SG_ 1026 Nm_OtherECU_SNI 100;
+BA_ "GenSigSendType" SG_ 1026 Nm_OtherECU_SNI 0;
+BA_ "GenSigCycleTimeActive" SG_ 1026 Nm_OtherECU_CBV 100;
+BA_ "GenSigCycleTime" SG_ 1026 Nm_OtherECU_CBV 100;
+BA_ "GenSigSendType" SG_ 1026 Nm_OtherECU_CBV 0;
+BA_ "GenSigSendType" SG_ 1574 Signal_DiagPeriodicResp_OtherECU 7;
+BA_ "GenSigCycleTimeActive" SG_ 1570 Signal_DiagResponse_OtherECU 0;
+BA_ "GenSigCycleTime" SG_ 1570 Signal_DiagResponse_OtherECU 0;
+BA_ "GenSigSendType" SG_ 1570 Signal_DiagResponse_OtherECU 7;
+BA_ "GenSigCycleTimeActive" SG_ 1568 Signal_DiagRequest_OtherECU 0;
+BA_ "GenSigCycleTime" SG_ 1568 Signal_DiagRequest_OtherECU 0;
+BA_ "GenSigSendType" SG_ 1568 Signal_DiagRequest_OtherECU 7;
+BA_ "GenSigSendType" SG_ 1798 Signal_XCP_Response_OtherECU 7;
+BA_ "GenSigSendType" SG_ 1797 Signal_XCP_Request_OtherECU 7;
+BA_ "GenSigSendType" SG_ 1555 Signal_DiagResponse_MyECU_Slave3 7;
+BA_ "GenSigCycleTime" SG_ 1555 Signal_DiagResponse_MyECU_Slave3 0;
+BA_ "GenSigCycleTimeActive" SG_ 1555 Signal_DiagResponse_MyECU_Slave3 0;
+BA_ "GenSigSendType" SG_ 1553 Signal_DiagRequest_MyECU_Slave3 7;
+BA_ "GenSigCycleTime" SG_ 1553 Signal_DiagRequest_MyECU_Slave3 0;
+BA_ "GenSigCycleTimeActive" SG_ 1553 Signal_DiagRequest_MyECU_Slave3 0;
+BA_ "GenSigSendType" SG_ 360 Signal_Tx24bit_OnWrite 1;
+BA_ "GenSigStartValue" SG_ 360 Signal_Tx24bit_OnWrite 63;
+BA_ "GenSigSendType" SG_ 360 Signal_Tx32bit_OnWrite 1;
+BA_ "GenSigStartValue" SG_ 360 Signal_Tx32bit_OnWrite 31;
+BA_ "GenSigSendType" SG_ 784 Signal_Rx15bit_OnWrite 1;
+BA_ "GenSigStartValue" SG_ 784 Signal_Rx15bit_OnWrite 25;
+BA_ "GenSigSendType" SG_ 784 Signal_Rx11bit_OnWrite 1;
+BA_ "GenSigStartValue" SG_ 784 Signal_Rx11bit_OnWrite 50;
+BA_ "GenSigCycleTime" SG_ 872 Signal_Tx4bit_Cyclic 1000;
+BA_ "GenSigCycleTime" SG_ 872 Signal_Tx10bit_Cyclic 1000;
+BA_ "GenSigStartValue" SG_ 272 Signal_Rx20bit_Cyclic 1;
+BA_ "GenSigStartValue" SG_ 272 Signal_Rx16bit_Cyclic 32768;
+BA_ "GenSigStartValue" SG_ 272 Signal_Rx8bit_Cyclic 15;
+BA_ "GenSigSendType" SG_ 1796 Signal_XCP_Response_MyECU 7;
+BA_ "GenSigSendType" SG_ 1795 Signal_XCP_Request_MyECU 7;
+BA_ "GenSigCycleTime" SG_ 616 Signal_Tx24bit_Cyclic 10;
+BA_ "GenSigCycleTime" SG_ 616 Signal_Tx32bit_Cyclic 10;
+BA_ "GenSigSendType" SG_ 1558 Signal_DiagPeriodicResp_MyECU 7;
+BA_ "GenSigCycleTimeActive" SG_ 1025 NmUd_RearECU_32bit 100;
+BA_ "GenSigCycleTime" SG_ 1025 NmUd_RearECU_32bit 100;
+BA_ "GenSigSendType" SG_ 1025 NmUd_RearECU_32bit 0;
+BA_ "GenSigCycleTimeActive" SG_ 1025 NmUd_RearECU_16bit 100;
+BA_ "GenSigCycleTime" SG_ 1025 NmUd_RearECU_16bit 100;
+BA_ "GenSigSendType" SG_ 1025 NmUd_RearECU_16bit 0;
+BA_ "GenSigCycleTimeActive" SG_ 1025 Nm_RearECU_SNI 100;
+BA_ "GenSigCycleTime" SG_ 1025 Nm_RearECU_SNI 100;
+BA_ "GenSigSendType" SG_ 1025 Nm_RearECU_SNI 0;
+BA_ "GenSigCycleTimeActive" SG_ 1025 Nm_RearECU_CBV 100;
+BA_ "GenSigCycleTime" SG_ 1025 Nm_RearECU_CBV 100;
+BA_ "GenSigSendType" SG_ 1025 Nm_RearECU_CBV 0;
+BA_ "GenSigCycleTimeActive" SG_ 1024 NmUd_MyECU_32bit 100;
+BA_ "GenSigCycleTime" SG_ 1024 NmUd_MyECU_32bit 100;
+BA_ "GenSigSendType" SG_ 1024 NmUd_MyECU_32bit 0;
+BA_ "GenSigCycleTimeActive" SG_ 1024 NmUd_MyECU_16bit 100;
+BA_ "GenSigCycleTime" SG_ 1024 NmUd_MyECU_16bit 100;
+BA_ "GenSigSendType" SG_ 1024 NmUd_MyECU_16bit 0;
+BA_ "GenSigCycleTimeActive" SG_ 1024 Nm_MyECU_SNI 100;
+BA_ "GenSigCycleTime" SG_ 1024 Nm_MyECU_SNI 100;
+BA_ "GenSigSendType" SG_ 1024 Nm_MyECU_SNI 0;
+BA_ "GenSigSendType" SG_ 1024 Nm_MyECU_CBV 0;
+BA_ "GenSigCycleTime" SG_ 1024 Nm_MyECU_CBV 100;
+BA_ "GenSigCycleTimeActive" SG_ 1024 Nm_MyECU_CBV 100;
+BA_ "GenSigSendType" SG_ 1554 Signal_DiagResponse_MyECU 7;
+BA_ "GenSigCycleTime" SG_ 1554 Signal_DiagResponse_MyECU 0;
+BA_ "GenSigCycleTimeActive" SG_ 1554 Signal_DiagResponse_MyECU 0;
+BA_ "GenSigSendType" SG_ 1552 Signal_DiagRequest_MyECU 7;
+BA_ "GenSigCycleTime" SG_ 1552 Signal_DiagRequest_MyECU 0;
+BA_ "GenSigCycleTimeActive" SG_ 1552 Signal_DiagRequest_MyECU 0;
+BA_ "GenSigSendType" SG_ 1556 Signal_DiagRequestGlobal 7;
+BA_ "GenSigCycleTime" SG_ 1556 Signal_DiagRequestGlobal 0;
+BA_ "GenSigCycleTimeActive" SG_ 1556 Signal_DiagRequestGlobal 0;
+BA_ "GenSigSendType" SG_ 528 Signal_RearInteriorLight 0;
+BA_ "GenSigCycleTime" SG_ 528 Signal_RearInteriorLight 100;
+BA_ "GenSigCycleTimeActive" SG_ 528 Signal_RearInteriorLight 100;
+BA_ "GenSigSendType" SG_ 528 Signal_RearLeftDoor 0;
+BA_ "GenSigCycleTime" SG_ 528 Signal_RearLeftDoor 100;
+BA_ "GenSigCycleTimeActive" SG_ 528 Signal_RearLeftDoor 100;
+BA_ "GenSigSendType" SG_ 528 Signal_RearRightDoor 0;
+BA_ "GenSigCycleTime" SG_ 528 Signal_RearRightDoor 100;
+BA_ "GenSigCycleTimeActive" SG_ 528 Signal_RearRightDoor 100;
+SIG_GROUP_ 888 SgTx_Prof1C_TxCycle 1 : SigTx_Prof1C_CRC SigTx_Prof1C_Sig8Bit SigTx_Prof1C_Sig16Bit SigTx_Prof1C_Sig2Bit SigTx_Prof1C_Sig4Bit SigTx_Prof1C_DataId_HiByte_LoNib SigTx_Prof1C_SQ;
+SIG_GROUP_ 288 RgRx_Prof1C_RxCycle 1 : SigRx_Prof1C_Sig32Bit SigRx_Prof1C_Sig3Bit SigRx_Prof1C_Sig4Bit SigRx_Prof1C_DataId_HiByte_LoNib SigRx_Prof1C_SQ SigRx_Prof1C_CRC;
+

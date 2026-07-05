@@ -1,0 +1,2944 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="ff55d029-386d-43a2-b3c2-dfef4c7a5e36">
+      <SHORT-NAME>MICROSAR</SHORT-NAME>
+      <ELEMENTS>
+        <BSW-IMPLEMENTATION UUID="8cbb61b5-1e82-4754-827d-46a0b8b7e599">
+          <SHORT-NAME>NvM_Impl</SHORT-NAME>
+          <MC-SUPPORT>
+            <MC-VARIABLE-INSTANCES>
+              <MC-DATA-INSTANCE UUID="e1a601eb-6056-4332-ae9c-431652cf4632">
+                <SHORT-NAME>NvMConfigBlock_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[0].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="2c41e02d-469a-4304-8baa-7c4ddb50f4f5">
+                <SHORT-NAME>DemAdminDataBlock_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[1].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="7151bdcc-faaf-4ccf-8f2b-ffe5215b4d52">
+                <SHORT-NAME>DemStatusDataBlock_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[2].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="c19c5455-370e-4d8b-b48f-d876451a8938">
+                <SHORT-NAME>DemPrimaryDataBlock0_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[3].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="0892296a-5594-455f-9f83-19504bb69a04">
+                <SHORT-NAME>DemPrimaryDataBlock1_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[4].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="08d16df5-468a-454e-9254-ff9ce0497d2b">
+                <SHORT-NAME>DemPrimaryDataBlock2_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[5].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="bc6eeb7f-0452-4805-b238-33a8ab8e2a40">
+                <SHORT-NAME>DemPrimaryDataBlock3_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[6].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="216dae41-f456-4696-a49e-89fab6705413">
+                <SHORT-NAME>DemPrimaryDataBlock4_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[7].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="8062e153-4bce-4e5f-b8ac-2aff0bf2f0a6">
+                <SHORT-NAME>DemPrimaryDataBlock5_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[8].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="3917e4f4-8c70-4d3c-ac7b-9bc6104c1fd3">
+                <SHORT-NAME>DemPrimaryDataBlock6_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[9].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="2f7a6f2e-2f75-4cf7-a5fb-b7298d2c7e01">
+                <SHORT-NAME>DemPrimaryDataBlock7_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[10].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b37d3f45-a11e-456c-95fe-4cc66819906c">
+                <SHORT-NAME>StartApplication_NvMBlock1_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[11].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="d2febf6b-8b6f-463f-827a-b04d69dd6f46">
+                <SHORT-NAME>StartApplication_NvMBlock2_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[12].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="8206daa8-4ff8-44fb-96a2-2157ffb208bb">
+                <SHORT-NAME>vFotaH_NvMModuleInfo_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[13].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="524b42ba-5b50-4a9a-ba13-b5d1df1e67ec">
+                <SHORT-NAME>vSwUpdM_Appl_NvModuleInfo_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[14].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ac50cd30-8ac4-4829-b122-16dc2639d807">
+                <SHORT-NAME>vSwUpdM_Appl_NvPartitionInfo_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[15].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="e7702292-b2a6-4bf1-a2dc-361217010824">
+                <SHORT-NAME>vSwUpdM_Appl_NvRegionInfo_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[16].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="28d45789-9300-494e-8798-33385d903c4b">
+                <SHORT-NAME>vSwUpdM_Appl_NvResumeInfo_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[17].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b6185562-fdfc-4c87-b348-ccc9822d6e95">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentAttributes_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[18].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="2fea8152-30f3-4036-9ad2-87d282f063df">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentCount_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[19].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="f6b8d2dd-314b-46c8-86c8-5657f999c2cd">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentWriteAddress_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[20].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="15a09b5c-75e6-4f12-b752-3ad364e6c347">
+                <SHORT-NAME>vSwUpdM_Appl_NvUpdateState_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[21].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ce5f69e1-06f7-4028-851e-fa63c005da92">
+                <SHORT-NAME>CryptoKeyStorage_NvRam_ErrorStatus</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's error status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <COMPU-METHOD-REF DEST="COMPU-METHOD">/MICROSAR/NvM_ib_bswmd/DataTypes/CompuMethods/NvMErrorStatusValues</COMPU-METHOD-REF>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvMErrorStatus</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[22].NvRamErrorStatus_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="90d3e43a-6309-43c1-94da-fb7a20a8753c">
+                <SHORT-NAME>NvMConfigBlock_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[0].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="cc5438c1-8382-45b1-a43f-0dbb1591c476">
+                <SHORT-NAME>DemAdminDataBlock_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[1].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="99f38d63-1f91-46cb-9ccd-4c4acc951356">
+                <SHORT-NAME>DemStatusDataBlock_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[2].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="0d343b78-24e3-4836-bff9-150c277526b8">
+                <SHORT-NAME>DemPrimaryDataBlock0_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[3].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="7a234cd3-30df-457f-a62d-3bda736dd808">
+                <SHORT-NAME>DemPrimaryDataBlock1_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[4].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="c52bd769-d624-4581-987b-462b64aa809b">
+                <SHORT-NAME>DemPrimaryDataBlock2_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[5].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="be59d18a-a4de-4bfb-a45a-9c3861ee2d47">
+                <SHORT-NAME>DemPrimaryDataBlock3_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[6].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="53e84b64-ce79-408a-a807-9e796ecfc4dd">
+                <SHORT-NAME>DemPrimaryDataBlock4_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[7].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="be37943c-149c-4674-96e4-703a1bc1ac59">
+                <SHORT-NAME>DemPrimaryDataBlock5_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[8].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="87e7a5bb-501b-40ed-967e-b23e2c7bfdd0">
+                <SHORT-NAME>DemPrimaryDataBlock6_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[9].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="83dd8fe6-1e7d-4b3b-8e16-bf5f7a730843">
+                <SHORT-NAME>DemPrimaryDataBlock7_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[10].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="d3ea1ad3-60d8-4a84-af03-441699f4b35c">
+                <SHORT-NAME>StartApplication_NvMBlock1_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[11].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="1c10eb69-b394-4038-abf3-1b52c693a272">
+                <SHORT-NAME>StartApplication_NvMBlock2_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[12].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="7344193e-407f-4503-8184-0fe165bc7a87">
+                <SHORT-NAME>vFotaH_NvMModuleInfo_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[13].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="18b951f0-55f6-4be3-94cf-7b3c5153beb8">
+                <SHORT-NAME>vSwUpdM_Appl_NvModuleInfo_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[14].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="c333e9d1-7a10-4d9d-83f6-71542d2f2da0">
+                <SHORT-NAME>vSwUpdM_Appl_NvPartitionInfo_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[15].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="eaa04c61-f803-40e8-8c5c-31e0a43dbc0a">
+                <SHORT-NAME>vSwUpdM_Appl_NvRegionInfo_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[16].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="0bba9655-c524-44c0-8b45-cfeeef873f60">
+                <SHORT-NAME>vSwUpdM_Appl_NvResumeInfo_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[17].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ef871f13-0fb4-43de-893b-8ff2abb9320f">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentAttributes_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[18].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="3c6630e4-c27e-4b41-ad15-74b61c4a937f">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentCount_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[19].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="6bbd7943-c829-419c-a8e7-aca8884e0979">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentWriteAddress_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[20].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="169286e7-ce67-4018-a95f-bae93ee98740">
+                <SHORT-NAME>vSwUpdM_Appl_NvUpdateState_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[21].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="577a4755-20d2-47f7-bfc2-9d3bc2fdac14">
+                <SHORT-NAME>CryptoKeyStorage_NvDataIndex</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's dataset index</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/uint8</BASE-TYPE-REF>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvDataIndex</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[22].NvDataIndex_t</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="784bed10-fdb1-4170-af73-31ff5d33694a">
+                <SHORT-NAME>NvMConfigBlock_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[0].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="66190f46-f341-4bfa-9f66-c5bb9b5f9ce0">
+                <SHORT-NAME>NvMConfigBlock_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[0].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="cd3afce7-030e-40fb-8de4-4bf9d4d79f87">
+                <SHORT-NAME>NvMConfigBlock_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[0].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b9c73c2e-17ec-4071-814c-524c8f204691">
+                <SHORT-NAME>NvMConfigBlock_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[0].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="cf5f3597-ea4b-402d-b601-a4584026759f">
+                <SHORT-NAME>DemAdminDataBlock_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[1].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="2b81dc89-e77b-4d4e-a12b-f3647c98a648">
+                <SHORT-NAME>DemAdminDataBlock_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[1].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="9ba2c526-b0bc-4a00-ab76-505488bb17c8">
+                <SHORT-NAME>DemAdminDataBlock_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[1].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="98443848-92c5-4151-8e50-20671642b33a">
+                <SHORT-NAME>DemAdminDataBlock_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[1].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="33e4601d-81a8-414c-9758-6de008909a55">
+                <SHORT-NAME>DemStatusDataBlock_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[2].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="15b16c09-568b-49de-8a34-d87a4743f1a6">
+                <SHORT-NAME>DemStatusDataBlock_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[2].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="0e1c1086-b0dd-4193-b518-5666c62bf270">
+                <SHORT-NAME>DemStatusDataBlock_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[2].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="c9fdbeb6-b734-43f1-8667-e40b5165a416">
+                <SHORT-NAME>DemStatusDataBlock_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[2].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="f42b1457-6df8-4203-9c4e-e303ee5a15ab">
+                <SHORT-NAME>DemPrimaryDataBlock0_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[3].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="7fba1355-0030-4f4b-832a-0999d63f8291">
+                <SHORT-NAME>DemPrimaryDataBlock0_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[3].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="64c9fdf4-d59c-4172-8267-707c66609185">
+                <SHORT-NAME>DemPrimaryDataBlock0_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[3].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="e121e18b-fb36-4742-ab67-1bfa95bf6d54">
+                <SHORT-NAME>DemPrimaryDataBlock0_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[3].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="6c0b677d-6d2e-4477-bf71-2309ef95af47">
+                <SHORT-NAME>DemPrimaryDataBlock1_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[4].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="f95026d7-7b8e-41df-a2b9-20263846ba52">
+                <SHORT-NAME>DemPrimaryDataBlock1_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[4].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="330d5705-3d77-4af3-96ed-5715874c219f">
+                <SHORT-NAME>DemPrimaryDataBlock1_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[4].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="241541a7-0682-4b91-98e7-fee0a86beeed">
+                <SHORT-NAME>DemPrimaryDataBlock1_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[4].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ee398e24-63a9-4f4d-824f-c4378540cecc">
+                <SHORT-NAME>DemPrimaryDataBlock2_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[5].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b3842dce-d98e-4bbc-9701-a04294d283fa">
+                <SHORT-NAME>DemPrimaryDataBlock2_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[5].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="e59c2fda-7965-4744-a5f6-c31a549346b8">
+                <SHORT-NAME>DemPrimaryDataBlock2_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[5].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="15050906-b8d6-4f3e-bc08-0d0998b72fb8">
+                <SHORT-NAME>DemPrimaryDataBlock2_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[5].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="266174d6-38e9-4221-8618-d6cb3964c530">
+                <SHORT-NAME>DemPrimaryDataBlock3_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[6].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="541d073b-263d-4ab1-9e3e-086bbd8e919b">
+                <SHORT-NAME>DemPrimaryDataBlock3_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[6].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="8751b32a-f28d-490c-a8d6-11d5c829bfa0">
+                <SHORT-NAME>DemPrimaryDataBlock3_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[6].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ffd042b3-e901-4799-87f8-0275386358bd">
+                <SHORT-NAME>DemPrimaryDataBlock3_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[6].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="c9ec4d2a-c2fb-4768-948e-b01ef62e4fc2">
+                <SHORT-NAME>DemPrimaryDataBlock4_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[7].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="31946418-2d25-4421-9241-a561b5c517c9">
+                <SHORT-NAME>DemPrimaryDataBlock4_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[7].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="68219fb0-9cd8-4cc4-955d-c05a18903ee8">
+                <SHORT-NAME>DemPrimaryDataBlock4_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[7].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="625fe776-e372-4e19-97f7-b85c381baf49">
+                <SHORT-NAME>DemPrimaryDataBlock4_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[7].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="4663b7d9-d8fc-4315-8a2f-e11a315e5f47">
+                <SHORT-NAME>DemPrimaryDataBlock5_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[8].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="1c1c382d-c662-4002-b819-dd1434b5af0b">
+                <SHORT-NAME>DemPrimaryDataBlock5_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[8].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="d73dc4ed-ba4e-4d5c-8976-3c0f471856a7">
+                <SHORT-NAME>DemPrimaryDataBlock5_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[8].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="8851f063-980a-4f45-ac46-d3fd43fb66d8">
+                <SHORT-NAME>DemPrimaryDataBlock5_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[8].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b9cd96c3-3f48-486a-abf2-4aec478cd750">
+                <SHORT-NAME>DemPrimaryDataBlock6_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[9].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="10c1ee36-46b3-4dfc-a263-3021414317de">
+                <SHORT-NAME>DemPrimaryDataBlock6_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[9].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="53b33537-c57c-4fec-9703-99604da58b93">
+                <SHORT-NAME>DemPrimaryDataBlock6_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[9].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="deeac0bf-06ba-41ae-bd3e-5b2a3ef041ca">
+                <SHORT-NAME>DemPrimaryDataBlock6_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[9].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="79b8b377-316e-4cc5-b419-db7a1294e019">
+                <SHORT-NAME>DemPrimaryDataBlock7_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[10].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="e083a42d-d7be-4a26-b329-b48d0d1b6b08">
+                <SHORT-NAME>DemPrimaryDataBlock7_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[10].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="555c6053-f337-4661-a4f6-295057daa9fd">
+                <SHORT-NAME>DemPrimaryDataBlock7_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[10].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b277b41f-7cba-4f8d-8153-d4c9ba12f683">
+                <SHORT-NAME>DemPrimaryDataBlock7_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[10].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b0fef84d-fe2f-4c43-af6d-ce20302bc65b">
+                <SHORT-NAME>StartApplication_NvMBlock1_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[11].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="204579f4-7007-415b-8852-35f2beec8d97">
+                <SHORT-NAME>StartApplication_NvMBlock1_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[11].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="82bbc9b2-1f08-46ba-ace8-ba0e20dab061">
+                <SHORT-NAME>StartApplication_NvMBlock1_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[11].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="495d7a0d-513b-462c-83d3-396f2412d68b">
+                <SHORT-NAME>StartApplication_NvMBlock1_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[11].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="33164d19-d191-429c-9a53-871699d8e6cd">
+                <SHORT-NAME>StartApplication_NvMBlock2_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[12].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="5041c9ef-e8f6-4012-9d8c-8fd70e0e206a">
+                <SHORT-NAME>StartApplication_NvMBlock2_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[12].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="d32a63ea-775e-4aa1-a626-f1a7baba324b">
+                <SHORT-NAME>StartApplication_NvMBlock2_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[12].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="84b0867e-71b3-46fa-af0d-c9f97caa4468">
+                <SHORT-NAME>StartApplication_NvMBlock2_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[12].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="df36dd63-426c-4814-abba-02d98aa7c2d2">
+                <SHORT-NAME>vFotaH_NvMModuleInfo_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[13].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="f81ebb97-5ae9-44df-8277-04c8ec291d56">
+                <SHORT-NAME>vFotaH_NvMModuleInfo_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[13].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ab134ede-9b53-45b2-b073-b3656a3d8f7e">
+                <SHORT-NAME>vFotaH_NvMModuleInfo_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[13].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="dfc860a2-17b2-479e-944a-22864923e58b">
+                <SHORT-NAME>vFotaH_NvMModuleInfo_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[13].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="163fa820-04a1-4c01-a818-a895f4d94aff">
+                <SHORT-NAME>vSwUpdM_Appl_NvModuleInfo_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[14].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="d105f12d-84ad-4935-bdbc-381f41a2229a">
+                <SHORT-NAME>vSwUpdM_Appl_NvModuleInfo_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[14].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="c20cbf71-7278-4dd1-af09-3c74a7bb7a47">
+                <SHORT-NAME>vSwUpdM_Appl_NvModuleInfo_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[14].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="42d915ad-5718-49ac-96e6-01cd057707b1">
+                <SHORT-NAME>vSwUpdM_Appl_NvModuleInfo_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[14].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="59a42c6f-cb9c-4102-8568-c6212856ae73">
+                <SHORT-NAME>vSwUpdM_Appl_NvPartitionInfo_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[15].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="112af702-b829-4804-8382-b36811763e86">
+                <SHORT-NAME>vSwUpdM_Appl_NvPartitionInfo_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[15].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="58440515-1e79-4cb0-b84b-1997cdc6131a">
+                <SHORT-NAME>vSwUpdM_Appl_NvPartitionInfo_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[15].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="9499ef62-b92a-4033-a57b-26f43f9e9a42">
+                <SHORT-NAME>vSwUpdM_Appl_NvPartitionInfo_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[15].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="8adc28f1-98a0-4f30-b568-82ffa9b878cb">
+                <SHORT-NAME>vSwUpdM_Appl_NvRegionInfo_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[16].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="46c1e328-716e-4cd1-a580-303ad2425991">
+                <SHORT-NAME>vSwUpdM_Appl_NvRegionInfo_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[16].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="72207c88-d006-481a-b2ed-6d19a1f281e1">
+                <SHORT-NAME>vSwUpdM_Appl_NvRegionInfo_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[16].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="d4b2597e-6d13-4b5d-b3ed-26157b33d709">
+                <SHORT-NAME>vSwUpdM_Appl_NvRegionInfo_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[16].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="8800b345-2584-43ad-a58e-25c3bd308b0a">
+                <SHORT-NAME>vSwUpdM_Appl_NvResumeInfo_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[17].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ef649255-dbf5-456a-9d2a-907c50badd1c">
+                <SHORT-NAME>vSwUpdM_Appl_NvResumeInfo_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[17].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="3b10f776-116c-4a09-979f-5ed9ce89528e">
+                <SHORT-NAME>vSwUpdM_Appl_NvResumeInfo_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[17].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b8332a82-0dcf-47a0-9b10-ca0ae6263d8d">
+                <SHORT-NAME>vSwUpdM_Appl_NvResumeInfo_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[17].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="3f2f4ae8-eb83-400d-979c-c67ebf690df6">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentAttributes_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[18].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="746fe8c6-7d64-4d7d-ac24-111eff0052e0">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentAttributes_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[18].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="a8681180-4712-4c5e-bec2-db7fa80d2538">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentAttributes_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[18].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="04b7d905-88f0-44f4-abc5-4b980763f597">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentAttributes_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[18].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="587601ac-ebcb-4084-a317-c1bbeab65ff4">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentCount_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[19].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="b34b88c6-c60a-4b56-9027-cb02a6b00c01">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentCount_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[19].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="d1e6c7c8-bedc-463b-9ed8-90ec6aa2c5ac">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentCount_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[19].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="0752c821-4f71-429c-883d-00be7d42af76">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentCount_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[19].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="33af045b-00f1-4484-aa89-1b8f4bcaf560">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentWriteAddress_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[20].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="400299d9-b7a0-436a-a5a8-a9c634817d94">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentWriteAddress_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[20].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ddb842e8-5068-49a4-9c3c-fd20e1ada5eb">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentWriteAddress_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[20].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="c24c3ace-4038-47bf-816d-23368555644d">
+                <SHORT-NAME>vSwUpdM_Appl_NvSegmentWriteAddress_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[20].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="7628dc20-fbf2-4fd2-b1a9-cf116d186d2a">
+                <SHORT-NAME>vSwUpdM_Appl_NvUpdateState_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[21].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="e5076683-9e59-47fd-98ef-812030221c0a">
+                <SHORT-NAME>vSwUpdM_Appl_NvUpdateState_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[21].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="76096b0f-ab15-4064-a470-cfd0641692a0">
+                <SHORT-NAME>vSwUpdM_Appl_NvUpdateState_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[21].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="ae9eb091-0106-4311-95f6-0b07e6bcb3d8">
+                <SHORT-NAME>vSwUpdM_Appl_NvUpdateState_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[21].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="cfa3aaef-bcdb-48c6-87f2-604f93dc3617">
+                <SHORT-NAME>CryptoKeyStorage_NVM_STATE_VALID_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's valid status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>0</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[22].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="31e0e813-8803-46a8-8aa7-2607c379eb58">
+                <SHORT-NAME>CryptoKeyStorage_NVM_STATE_CHANGED_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's changed status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>1</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[22].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="2559c2fd-ee5b-45ec-a4ba-3ff7f9c8f6ad">
+                <SHORT-NAME>CryptoKeyStorage_NVM_WR_PROT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's write protection status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>7</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[22].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+              <MC-DATA-INSTANCE UUID="05dfb75b-eb43-4d7d-a6d2-6beeefcd25f4">
+                <SHORT-NAME>CryptoKeyStorage_NVM_LOCK_STAT_SET</SHORT-NAME>
+                <LONG-NAME>
+                  <L-4 L="FOR-ALL">Block's lock status</L-4>
+                </LONG-NAME>
+                <CATEGORY>VALUE</CATEGORY>
+                <RESULTING-PROPERTIES>
+                  <SW-DATA-DEF-PROPS-VARIANTS>
+                    <SW-DATA-DEF-PROPS-CONDITIONAL>
+                      <BASE-TYPE-REF DEST="SW-BASE-TYPE">/MICROSAR/NvM_ib_bswmd/DataTypes/BaseTypes/NvRamAttributes</BASE-TYPE-REF>
+                      <SW-BIT-REPRESENTATION>
+                        <BIT-POSITION>6</BIT-POSITION>
+                        <NUMBER-OF-BITS>1</NUMBER-OF-BITS>
+                      </SW-BIT-REPRESENTATION>
+                      <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+                      <DATA-CONSTR-REF DEST="DATA-CONSTR">/MICROSAR/NvM_ib_bswmd/DataTypes/DataConstrs/NvRamAttributes</DATA-CONSTR-REF>
+                    </SW-DATA-DEF-PROPS-CONDITIONAL>
+                  </SW-DATA-DEF-PROPS-VARIANTS>
+                </RESULTING-PROPERTIES>
+                <SYMBOL>NvM_BlockMngmtArea_at[22].NvRamAttributes_u8</SYMBOL>
+              </MC-DATA-INSTANCE>
+            </MC-VARIABLE-INSTANCES>
+          </MC-SUPPORT>
+          <PROGRAMMING-LANGUAGE>C</PROGRAMMING-LANGUAGE>
+          <SW-VERSION>10.02.00</SW-VERSION>
+          <USED-CODE-GENERATOR>DaVinci Configurator</USED-CODE-GENERATOR>
+          <VENDOR-ID>30</VENDOR-ID>
+          <AR-RELEASE-VERSION>4.00.03</AR-RELEASE-VERSION>
+        </BSW-IMPLEMENTATION>
+      </ELEMENTS>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="9eafc1bd-78dc-4709-8815-ca847ed92a45">
+          <SHORT-NAME>NvM_ib_bswmd</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="eefa0390-b12c-47cc-85eb-9c39c5c4248f">
+              <SHORT-NAME>BswModuleDescriptions</SHORT-NAME>
+              <ELEMENTS>
+                <BSW-MODULE-DESCRIPTION UUID="af7ae96c-75f3-48e3-9e16-90e788c6966a">
+                  <SHORT-NAME>NvM</SHORT-NAME>
+                  <PROVIDED-ENTRYS>
+                    <BSW-MODULE-ENTRY-REF-CONDITIONAL>
+                      <BSW-MODULE-ENTRY-REF DEST="BSW-MODULE-ENTRY">/MICROSAR/NvM_ib_bswmd/BswModuleDescriptions/NvM_MainFunction</BSW-MODULE-ENTRY-REF>
+                    </BSW-MODULE-ENTRY-REF-CONDITIONAL>
+                  </PROVIDED-ENTRYS>
+                  <INTERNAL-BEHAVIORS>
+                    <BSW-INTERNAL-BEHAVIOR UUID="d3808fa5-148f-448a-b632-d2c999abde72">
+                      <SHORT-NAME>NvMBehavior</SHORT-NAME>
+                      <EXCLUSIVE-AREAS>
+                        <EXCLUSIVE-AREA UUID="a551565a-d4ee-469d-8c34-2c552ed2203a">
+                          <SHORT-NAME>NVM_EXCLUSIVE_AREA_0</SHORT-NAME>
+                        </EXCLUSIVE-AREA>
+                      </EXCLUSIVE-AREAS>
+                      <ENTITYS>
+                        <BSW-SCHEDULABLE-ENTITY UUID="495bb7f1-6017-4405-9ffe-41ed0a4d59cf">
+                          <SHORT-NAME>NvM_MainFunction</SHORT-NAME>
+                          <CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                            <CAN-ENTER-EXCLUSIVE-AREA-REF DEST="EXCLUSIVE-AREA">/MICROSAR/NvM_ib_bswmd/BswModuleDescriptions/NvM/NvMBehavior/NVM_EXCLUSIVE_AREA_0</CAN-ENTER-EXCLUSIVE-AREA-REF>
+                          </CAN-ENTER-EXCLUSIVE-AREA-REFS>
+                          <IMPLEMENTED-ENTRY-REF DEST="BSW-MODULE-ENTRY">/MICROSAR/NvM_ib_bswmd/BswModuleDescriptions/NvM_MainFunction</IMPLEMENTED-ENTRY-REF>
+                        </BSW-SCHEDULABLE-ENTITY>
+                      </ENTITYS>
+                      <EVENTS>
+                        <BSW-TIMING-EVENT UUID="df258e2b-5efd-48c8-bfcb-76ec22631429">
+                          <SHORT-NAME>NvM_MainFunctionTimingEvent0</SHORT-NAME>
+                          <STARTS-ON-EVENT-REF DEST="BSW-SCHEDULABLE-ENTITY">/MICROSAR/NvM_ib_bswmd/BswModuleDescriptions/NvM/NvMBehavior/NvM_MainFunction</STARTS-ON-EVENT-REF>
+                          <PERIOD>0.01</PERIOD>
+                        </BSW-TIMING-EVENT>
+                      </EVENTS>
+                    </BSW-INTERNAL-BEHAVIOR>
+                  </INTERNAL-BEHAVIORS>
+                </BSW-MODULE-DESCRIPTION>
+                <BSW-MODULE-ENTRY UUID="0f0da371-4e8c-4a6e-85a4-b5010d191065">
+                  <SHORT-NAME>NvM_MainFunction</SHORT-NAME>
+                  <CALL-TYPE>SCHEDULED</CALL-TYPE>
+                  <EXECUTION-CONTEXT>TASK</EXECUTION-CONTEXT>
+                </BSW-MODULE-ENTRY>
+              </ELEMENTS>
+            </AR-PACKAGE>
+            <AR-PACKAGE UUID="9f2add8f-1124-4827-9a51-124727756def">
+              <SHORT-NAME>XcpEvents</SHORT-NAME>
+            </AR-PACKAGE>
+            <AR-PACKAGE UUID="ef0a9e9f-75ab-4f38-9ec3-8475133c5b64">
+              <SHORT-NAME>DataTypes</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="8ef27bf7-10f7-4b67-a6b8-0f61e4c94568">
+                  <SHORT-NAME>BaseTypes</SHORT-NAME>
+                  <ELEMENTS>
+                    <SW-BASE-TYPE UUID="5dc805f8-f07e-4475-8be3-beef02aa8856">
+                      <SHORT-NAME>NvRamAttributes</SHORT-NAME>
+                      <CATEGORY>FIXED_LENGTH</CATEGORY>
+                      <BASE-TYPE-SIZE>1</BASE-TYPE-SIZE>
+                      <BASE-TYPE-ENCODING>NONE</BASE-TYPE-ENCODING>
+                    </SW-BASE-TYPE>
+                    <SW-BASE-TYPE UUID="f96f5b32-0c01-4c58-84ed-0a5cc7efe1fd">
+                      <SHORT-NAME>uint8</SHORT-NAME>
+                      <CATEGORY>FIXED_LENGTH</CATEGORY>
+                      <BASE-TYPE-SIZE>8</BASE-TYPE-SIZE>
+                      <BASE-TYPE-ENCODING>NONE</BASE-TYPE-ENCODING>
+                    </SW-BASE-TYPE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+                <AR-PACKAGE UUID="990c815a-d005-43c1-9f06-deab69fe2f3b">
+                  <SHORT-NAME>CompuMethods</SHORT-NAME>
+                  <ELEMENTS>
+                    <COMPU-METHOD UUID="8ab96809-fb36-40c8-83f9-ff6ff0c42968">
+                      <SHORT-NAME>NvMErrorStatusValues</SHORT-NAME>
+                      <CATEGORY>TEXTTABLE</CATEGORY>
+                      <COMPU-INTERNAL-TO-PHYS>
+                        <COMPU-SCALES>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">0</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_OK</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">1</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">1</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_NOT_OK</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">2</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">2</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_PENDING</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">3</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">3</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_INTEGRITY_FAILED</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">4</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">4</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_BLOCK_SKIPPED</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">5</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">5</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_NV_INVALIDATED</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">6</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">6</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_CANCELED</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">7</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">7</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_REDUNDANCY_FAILED</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                          <COMPU-SCALE>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">8</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">8</UPPER-LIMIT>
+                            <COMPU-CONST>
+                              <VT>NVM_REQ_RESTORED_FROM_ROM</VT>
+                            </COMPU-CONST>
+                          </COMPU-SCALE>
+                        </COMPU-SCALES>
+                      </COMPU-INTERNAL-TO-PHYS>
+                    </COMPU-METHOD>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+                <AR-PACKAGE UUID="3f18a04f-4e54-4ae7-b19f-a3afd7f6bdcc">
+                  <SHORT-NAME>DataConstrs</SHORT-NAME>
+                  <ELEMENTS>
+                    <DATA-CONSTR UUID="3733955c-f1a9-4ad2-ac78-0072ee7409a2">
+                      <SHORT-NAME>NvDataIndex</SHORT-NAME>
+                      <DATA-CONSTR-RULES>
+                        <DATA-CONSTR-RULE>
+                          <INTERNAL-CONSTRS>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">255</UPPER-LIMIT>
+                          </INTERNAL-CONSTRS>
+                        </DATA-CONSTR-RULE>
+                      </DATA-CONSTR-RULES>
+                    </DATA-CONSTR>
+                    <DATA-CONSTR UUID="9c80ff8f-ef7e-4dd9-82ef-9b88b733366c">
+                      <SHORT-NAME>NvMErrorStatus</SHORT-NAME>
+                      <DATA-CONSTR-RULES>
+                        <DATA-CONSTR-RULE>
+                          <INTERNAL-CONSTRS>
+                            <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
+                            <UPPER-LIMIT INTERVAL-TYPE="CLOSED">255</UPPER-LIMIT>
+                          </INTERNAL-CONSTRS>
+                        </DATA-CONSTR-RULE>
+                      </DATA-CONSTR-RULES>
+                    </DATA-CONSTR>
+                    <DATA-CONSTR UUID="fb1ff7bf-42c7-4d7b-8e5b-4e78d2c629e1">
+                      <SHORT-NAME>NvRamAttributes</SHORT-NAME>
+                      <DATA-CONSTR-RULES>
+                        <DATA-CONSTR-RULE/>
+                      </DATA-CONSTR-RULES>
+                    </DATA-CONSTR>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

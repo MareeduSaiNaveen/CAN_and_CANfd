@@ -1,0 +1,22 @@
+/**********************************************************************************************************************
+ *  COPYRIGHT
+ *  -------------------------------------------------------------------------------------------------------------------
+ *  \verbatim
+ *  Copyright (c) 2023 by Vector Informatik GmbH.                                                  All rights reserved.
+ *
+ *                 This software is copyright protected and proprietary to Vector Informatik GmbH.
+ *                 Vector Informatik GmbH grants to you only those rights as set out in the license conditions.
+ *                 All other rights remain with Vector Informatik GmbH.
+ *  \endverbatim
+ *  -------------------------------------------------------------------------------------------------------------------
+ *  FILE DESCRIPTION
+ *  -------------------------------------------------------------------------------------------------------------------
+ *              File: EthernetPacketHandling.cin
+ *       Description: Handles ethernet packets
+ *********************************************************************************************************************/
+on ethernetPacket Ethernet.*
+{
+  CAL_OnFrameIndication(3);
+  CAL_OnEthernetMessageIndication(3);
+}
+

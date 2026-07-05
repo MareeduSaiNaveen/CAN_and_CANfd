@@ -1,0 +1,1920 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="yes"?>
+<testmodule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.vector-informatik.de/CANoe/TestModule/1.8" xsi:schemaLocation="http://www.vector-informatik.de/CANoe/TestModule/1.8 testmodule.xsd" title="StartApplication" version="1.0">
+    <miscinfo title="Please note">
+        <info>
+            <description>EXAMPLE CODE ONLY
+
+                This Example Code is only intended for illustrating an example of a possible BSW integration and BSW
+                configuration. The Example Code has not passed any quality control measures and may be incomplete. The
+                Example Code is neither intended nor qualified for use in series production. The Example Code as well
+                as any of its modifications and/or implementations must be tested with diligent care and must comply
+                with all quality requirements which are necessary according to the state of the art before their use.
+            </description>
+        </info>
+    </miscinfo>
+    <templates>
+        <!-- ************************************************************************* -->
+        <!-- ***                    COM Use Case Templates                         *** -->
+        <!-- ************************************************************************* -->
+        <testcasetemplate name="DataTransmission template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parComSignalPairSelector" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate COM Tx Only Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">3</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">3</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::ComSignalPairSelector">$parComSignalPairSelector$</sysvar>
+                    <sysvar name="StartApplication::ComSendCtrl">2</sysvar>
+                </set>
+                <set title="Initialize ComInput">
+                    <sysvar name="StartApplication::ComInput">0</sysvar>
+                </set>
+                <awaitvaluematch title="Wait for rx data processing on ECU side." timeout="10000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                        <eq>0</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="ComActualOutput">
+                        <eq>0</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="ComExpectedOutput">
+                        <eq>0</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </preparation>
+            <set title="Set sensor value to 254, this will be scaled to the maximum value of the Rx signal">
+                <sysvar namespace="StartApplication" name="ComInput">254</sysvar>
+            </set>
+            <awaitvaluematch title="Wait until there is a difference between actual and expected output because the Rx signal has been transmitted on the bus but the ECU has not updated the Tx signal yet." timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <ne>0</ne>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Wait until there is no difference between actual and expected output because the ECU has updated the Tx signal" timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <eq>0</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <set title="Set sensor value to 128, this will be scaled to the median value of the Rx signal">
+                <sysvar namespace="StartApplication" name="ComInput">128</sysvar>
+            </set>
+            <awaitvaluematch title="Wait until there is a difference between actual and expected output because the Rx signal has been transmitted on the bus but the ECU has not updated the Tx signal yet." timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <ne>0</ne>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Wait until there is no difference between actual and expected output because the ECU has updated the Tx signal" timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <eq>0</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <set title="Set sensor value to 0, this will be scaled to the minimum value of the Rx signal">
+                <sysvar namespace="StartApplication" name="ComInput">0</sysvar>
+            </set>
+            <awaitvaluematch title="Wait until there is a difference between actual and expected output because the Rx signal has been transmitted on the bus but the ECU has not updated the Tx signal yet." timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <ne>0</ne>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Wait until there is no difference between actual and expected output because the ECU has updated the Tx signal" timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <eq>0</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <set title="Switch back to Com Rx/Tx use case">
+                    <sysvar name="StartApplication::UseCaseActivator">0</sysvar>
+                </set>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <testcasetemplate name="DataReception template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parComSignalPairSelector" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate COM Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">0</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">0</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::ComSignalPairSelector">$parComSignalPairSelector$</sysvar>
+                    <sysvar name="StartApplication::ComSendCtrl">2</sysvar>
+                </set>
+                <set title="Initialize ComInput">
+                    <sysvar name="StartApplication::ComInput">0</sysvar>
+                </set>
+                <awaitvaluematch title="Wait for rx data processing on ECU side." timeout="10000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                        <eq>0</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="ComActualOutput">
+                        <eq>0</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="ComExpectedOutput">
+                        <eq>0</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </preparation>
+            <set title="Set sensor value to 254, this will be scaled to the maximum value of the Rx signal">
+                <sysvar namespace="StartApplication" name="ComInput">254</sysvar>
+            </set>
+            <awaitvaluematch title="Wait until there is a difference between actual and expected output because the Rx signal has been transmitted on the bus but the ECU has not updated the Tx signal yet." timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <ne>0</ne>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Wait until there is no difference between actual and expected output because the ECU has updated the Tx signal" timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <eq>0</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <set title="Set sensor value to 128, this will be scaled to the median value of the Rx signal">
+                <sysvar namespace="StartApplication" name="ComInput">128</sysvar>
+            </set>
+            <awaitvaluematch title="Wait until there is a difference between actual and expected output because the Rx signal has been transmitted on the bus but the ECU has not updated the Tx signal yet." timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <ne>0</ne>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Wait until there is no difference between actual and expected output because the ECU has updated the Tx signal" timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <eq>0</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <set title="Set sensor value to 0, this will be scaled to the minimum value of the Rx signal">
+                <sysvar namespace="StartApplication" name="ComInput">0</sysvar>
+            </set>
+            <awaitvaluematch title="Wait until there is a difference between actual and expected output because the Rx signal has been transmitted on the bus but the ECU has not updated the Tx signal yet." timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <ne>0</ne>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Wait until there is no difference between actual and expected output because the ECU has updated the Tx signal" timeout="10000" joincondition="all">
+                <sysvar namespace="StartApplication" name="ComCmpOutputs">
+                    <eq>0</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+        <!-- ************************************************************************* -->
+        <!-- ***                    DIAG Use Case Templates                        *** -->
+        <!-- ************************************************************************* -->
+        <testcasetemplate name="BasicRequestResponseViaUDS template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parDiagChannel" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate DIAG Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">2</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">2</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::DiagChannel">$parDiagChannel$</sysvar>
+                    <sysvar name="StartApplication::DiagActivateDefaultSession">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <awaitvaluematch title="Wait until there is no diagnostic request active and no further requests are queued." timeout="30000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="DiagRequestState">
+                        <eq>0</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <statechange title="Reset response code" wait="10">
+                    <in>
+                        <sysvar name="StartApplication::DiagResponseCode">0</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::DiagResponseCode">0</sysvar>
+                    </expected>
+                </statechange>
+            </preparation>
+            <statechange title="Try to activate default session via DSC" wait="1000">
+                <in>
+                    <sysvar name="StartApplication::DiagActivateDefaultSession">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagActivateDefaultSession">1</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Verify that a response can be received: either positive response (0x50) or negative response (0x7F)" timeout="5000" joincondition="any">
+                <sysvar name="StartApplication::DiagResponseCode">
+                    <eq>0x50</eq>
+                </sysvar>
+                <sysvar name="StartApplication::DiagResponseCode">
+                    <eq>0x7F</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <testcasetemplate name="ReadDiagnosticDataViaUDS template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parDiagChannel" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate DIAG Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">2</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">2</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::DiagChannel">$parDiagChannel$</sysvar>
+                    <sysvar name="StartApplication::DiagSetEventStatusPassed">0</sysvar>
+                    <sysvar name="StartApplication::DiagGetCounter">0</sysvar>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">0</sysvar>
+                    <sysvar name="StartApplication::DiagCounterValue">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <awaitvaluematch title="Wait until there is no diagnostic request active and no further requests are queued." timeout="30000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="DiagRequestState">
+                        <eq>0</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <statechange title="Reset response code" wait="10">
+                    <in>
+                        <sysvar name="StartApplication::DiagResponseCode">0</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::DiagResponseCode">0</sysvar>
+                    </expected>
+                </statechange>
+            </preparation>
+            <statechange title="Initialize: Reset DID value to 0 via RxData" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">1</sysvar>
+                </expected>
+            </statechange>
+            <wait title="Wait to allow for transmission of control signals" time="1200"/>
+            <statechange title="Get DID value via RDBI and verify that it was reset to 0x0000" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetCounter">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagCounterValue">0x0000</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x62</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Set event status to passed to increment the DID value by 1" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagSetEventStatusPassed">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSetEventStatusPassed">1</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Get DID value via RDBI and verify that it was set to 0x0001" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetCounter">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagCounterValue">0x0001</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x62</sysvar>
+                </expected>
+            </statechange>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <testcasetemplate name="WriteDiagnosticDataViaUDS template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parDiagChannel" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate DIAG Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">2</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">2</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::DiagRequestState">0</sysvar>
+                    <sysvar name="StartApplication::DiagChannel">$parDiagChannel$</sysvar>
+                    <sysvar name="StartApplication::DiagSetCounter">0</sysvar>
+                    <sysvar name="StartApplication::DiagCounterValueFromTxData">0</sysvar>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <awaitvaluematch title="Wait until there is no diagnostic request active and no further requests are queued." timeout="30000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="DiagRequestState">
+                        <eq>0</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <statechange title="Reset response code" wait="10">
+                    <in>
+                        <sysvar name="StartApplication::DiagResponseCode">0</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::DiagResponseCode">0</sysvar>
+                    </expected>
+                </statechange>
+            </preparation>
+            <statechange title="Initialize: Reset DID value to 0 via RxData" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">0</sysvar>
+                </expected>
+            </statechange>
+            <wait title="Wait to allow for transmission of control signals" time="1200"/>
+            <awaitvaluematch title="Get DID value via TxData and verify that it was reset to 0x0000" timeout="10000" joincondition="all">
+                <sysvar name="StartApplication::DiagCounterValueFromTxData">
+                    <eq>0</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <statechange title="Set DID value to 0x0005 via WDBI" wait="1000">
+                <in>
+                    <sysvar name="StartApplication::DiagSetCounter">0x0005</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagResponseCode">0x6E</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Get DID value via TxData and verify that it was set to 0x0005" timeout="10000" joincondition="all">
+                <sysvar name="StartApplication::DiagCounterValueFromTxData">
+                    <eq>5</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <testcasetemplate name="DiagnosticEventHandlingWithFreezeFrameAndWithoutDebouncing template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parDiagChannel" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate DIAG Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">2</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">2</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::DiagChannel">$parDiagChannel$</sysvar>
+                    <sysvar name="StartApplication::DiagSetEventStatusPassed">0</sysvar>
+                    <sysvar name="StartApplication::DiagGetCounter">0</sysvar>
+                    <sysvar name="StartApplication::DiagGetDTCSnapshot">0</sysvar>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">0</sysvar>
+                    <sysvar name="StartApplication::DiagClearDTC">0</sysvar>
+                    <sysvar name="StartApplication::DiagCounterValue">0</sysvar>
+                    <sysvar name="StartApplication::DiagSnapshotDataValue">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <awaitvaluematch title="Wait until there is no diagnostic request active and no further requests are queued." timeout="30000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="DiagRequestState">
+                        <eq>0</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <statechange title="Reset response code" wait="10">
+                    <in>
+                        <sysvar name="StartApplication::DiagResponseCode">0</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::DiagResponseCode">0</sysvar>
+                    </expected>
+                </statechange>
+            </preparation>
+            <statechange title="Initialize: Reset event counter to 0 via RxData" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagResetCounterWithRxData">1</sysvar>
+                </expected>
+            </statechange>
+            <wait title="Wait to allow for transmission of control signals" time="1200"/>
+            <statechange title="Initialize: Clear DTC" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagClearDTC">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagResponseCode">0x54</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Get DTC snapshot and verify that no snapshot record is returned (i.e. -1)" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetDTCSnapshot">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSnapshotDataValue">-1</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x59</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Set event status to passed" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagSetEventStatusPassed">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSetEventStatusPassed">1</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Get DTC snapshot and verify that still no snapshot record is returned (i.e. -1)" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetDTCSnapshot">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSnapshotDataValue">-1</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x59</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Set event status to failed" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagSetEventStatusFailed">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSetEventStatusFailed">1</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Get DTC snapshot and verify that a snapshot record with the value 2 is returned" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetDTCSnapshot">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSnapshotDataValue">2</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x59</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Set event status to passed" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagSetEventStatusPassed">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSetEventStatusPassed">1</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Get DTC snapshot and verify that still a snapshot record with the value 2 is returned" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetDTCSnapshot">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSnapshotDataValue">2</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x59</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Set event status to failed" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagSetEventStatusFailed">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSetEventStatusFailed">1</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Get DTC snapshot and verify that still a snapshot record with the value 2 is returned" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetDTCSnapshot">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSnapshotDataValue">2</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x59</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Clear DTC" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagClearDTC">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagResponseCode">0x54</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Get DTC snapshot and verify that no snapshot record is returned (i.e. -1)" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetDTCSnapshot">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSnapshotDataValue">-1</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x59</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Set event status to failed" wait="100" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagSetEventStatusFailed">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSetEventStatusFailed">1</sysvar>
+                </expected>
+            </statechange>
+            <statechange title="Get DTC snapshot and verify that a snapshot record with the value 5 is returned" wait="1000" resettime="100">
+                <in>
+                    <sysvar name="StartApplication::DiagGetDTCSnapshot">1</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::DiagSnapshotDataValue">5</sysvar>
+                    <sysvar name="StartApplication::DiagResponseCode">0x59</sysvar>
+                </expected>
+            </statechange>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+        <!-- ************************************************************************* -->
+        <!-- ***                    NM Use Case Templates                          *** -->
+        <!-- ************************************************************************* -->
+        <testcasetemplate name="InternalWakeupAutosarNm template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parNmCurrentChannel" />
+            <paramdef name="parNmNoComTimeout" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate NM Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <statechange title="Initialize variables" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the channel is in FullCom mode" timeout="1000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </preparation>
+            <statechange title="Request NoCom for Tester and ECU" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmTesterNetworkRequest">0</sysvar>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmTesterNetworkRequest">0</sysvar>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Wait for transition into bus sleep mode" timeout="$parNmNoComTimeout$" joincondition="all">
+                <sysvar name="StartApplication::NmTesterComMode">
+                    <eq>2</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <statechange title="Reset ECU NM message counter" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmNmMsgCounterEcu">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmNmMsgCounterEcu">0</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Verify that the test application request FullCom for all ComM users" timeout="120000" joincondition="all">
+                <sysvar namespace="StartApplication" name="NmEcuTimerNetworkRequestState">
+                    <eq>1</eq>
+                </sysvar>
+                <sysvar namespace="StartApplication" name="NmTesterComMode">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Check appearance of NM messages from ECU" timeout="$parNmNoComTimeout$" joincondition="all">
+                <sysvar name="StartApplication::NmNmMsgCounterEcu">
+                    <gt>0</gt>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <statechange title="Request FullCom for Tester and ECU" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmTesterNetworkRequest">1</sysvar>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmTesterNetworkRequest">1</sysvar>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Wait up to 10s for FullCom on channel" timeout="10000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="NmEcuUserNetworkRequestState">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <testcasetemplate name="NmVoteReceptionAutosarNm template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parNmCurrentChannel" />
+            <paramdef name="parNmNoComTime" />
+            <paramdef name="parNmNmMsgTimeOut" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate NM Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <statechange title="Initialize variables" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the channel is in FullCom mode" timeout="1000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </preparation>
+            <statechange title="Request NoCom for ECU and FullCom for Tester" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmTesterNetworkRequest">1</sysvar>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmTesterNetworkRequest">1</sysvar>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Verify that ECU stops the transmission of Nm messages" timeout="60000">
+                <sysvar namespace="StartApplication" name="NmTimeSinceLastEcuNmMsg">
+                    <gt>$parNmNmMsgTimeOut$</gt>
+                </sysvar>
+            </awaitvaluematch>
+            <statechange title="Reset ECU timer/user network request counter" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmEcuTimerNetworkRequestCounter">0</sysvar>
+                    <sysvar name="StartApplication::NmEcuUserNetworkRequestCounter">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmEcuTimerNetworkRequestCounter">0</sysvar>
+                    <sysvar name="StartApplication::NmEcuUserNetworkRequestCounter">0</sysvar>
+                </expected>
+            </statechange>
+            <wait title="Wait before evaluation of ECU timer/user network request state" time="$parNmNoComTime$"/>
+            <awaitvaluematch title="Verify that the channel is in FullCom mode and the ECU did not request the network" timeout="100" joincondition="all">
+                <sysvar namespace="StartApplication" name="NmEcuTimerNetworkRequestCounter">
+                    <eq>0</eq>
+                </sysvar>
+                <sysvar namespace="StartApplication" name="NmEcuUserNetworkRequestCounter">
+                    <eq>0</eq>
+                </sysvar>
+                <sysvar namespace="StartApplication" name="NmTesterComMode">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <statechange title="Request FullCom for Tester and ECU" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmTesterNetworkRequest">1</sysvar>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmTesterNetworkRequest">1</sysvar>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Wait up to 10s for FullCom on channel" timeout="10000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="NmEcuUserNetworkRequestState">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <testcasetemplate name="InternalWakeupLin template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parNmCurrentChannel" />
+            <paramdef name="parNmNoComTimeout" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate NM Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </expected>
+                </statechange>
+                <statechange title="Initialize variables" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the channel is in FullCom mode" timeout="1000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </preparation>
+            <statechange title="Request NoCom for Tester" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmTesterNetworkRequest">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmTesterNetworkRequest">0</sysvar>
+                </expected>
+            </statechange>
+            <wait title="Wait before ComMode evaluation" time="500"/>
+            <awaitvaluematch title="Verify that the channel is in FullCom mode" timeout="1000" joincondition="all">
+                <sysvar namespace="StartApplication" name="NmTesterComMode">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <statechange title="Request NoCom for ECU" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Wait for transition into bus sleep mode" timeout="$parNmNoComTimeout$" joincondition="all">
+                <sysvar name="StartApplication::NmTesterComMode">
+                    <eq>2</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Verify that the test application request FullCom for all ComM users" timeout="120000" joincondition="all">
+                <sysvar namespace="StartApplication" name="NmEcuTimerNetworkRequestState">
+                    <eq>1</eq>
+                </sysvar>
+                <sysvar namespace="StartApplication" name="NmTesterComMode">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <statechange title="Request FullCom ECU" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Wait up to 10s for FullCom on channel" timeout="10000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="NmEcuUserNetworkRequestState">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <!-- ********************************************* -->
+        <!--            NON Autosar NM Templates           -->
+        <!-- ********************************************* -->
+        <!-- for non-Autosar NM the Tester Switch (NW Request / NW Release) is disabled -->
+        <testcasetemplate name="InternalWakeup template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parNmCurrentChannel" />
+            <paramdef name="parNmNoComTimeout" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate NM Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </expected>
+                </statechange>
+                <statechange title="Initialize variables" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the channel is in FullCom mode" timeout="1000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </preparation>
+            <statechange title="Request NoCom for ECU" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Wait for transition into bus sleep mode" timeout="$parNmNoComTimeout$" joincondition="all">
+                <sysvar name="StartApplication::NmTesterComMode">
+                    <eq>2</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Verify that the test application request FullCom for all ComM users" timeout="120000" joincondition="all">
+                <sysvar namespace="StartApplication" name="NmEcuTimerNetworkRequestState">
+                    <eq>1</eq>
+                </sysvar>
+                <sysvar namespace="StartApplication" name="NmTesterComMode">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <statechange title="Request FullCom ECU" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Wait up to 10s for FullCom on channel" timeout="10000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="NmEcuUserNetworkRequestState">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <testcasetemplate name="InternalWakeupOsekNm template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parNmCurrentChannel" />
+            <paramdef name="parNmNoComTimeout" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate NM Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">9</sysvar>
+                    </expected>
+                </statechange>
+                <statechange title="Initialize variables" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmCurrentChannel">$parNmCurrentChannel$</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the channel is in FullCom mode" timeout="1000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </preparation>
+            <statechange title="Request NoCom for ECU" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmEcuNetworkRequest">0</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Wait for transition into bus sleep mode" timeout="$parNmNoComTimeout$" joincondition="all">
+                <sysvar name="StartApplication::NmTesterComMode">
+                    <eq>2</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <statechange title="Reset ECU NM message counter" wait="100">
+                <in>
+                    <sysvar name="StartApplication::NmNmMsgCounterEcu">0</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::NmNmMsgCounterEcu">0</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Verify that the test application request FullCom for all ComM users" timeout="120000" joincondition="all">
+                <sysvar namespace="StartApplication" name="NmEcuTimerNetworkRequestState">
+                    <eq>1</eq>
+                </sysvar>
+                <sysvar namespace="StartApplication" name="NmTesterComMode">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <awaitvaluematch title="Check appearance of NM messages from ECU" timeout="$parNmNoComTimeout$" joincondition="all">
+                <sysvar name="StartApplication::NmNmMsgCounterEcu">
+                    <gt>0</gt>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <statechange title="Request FullCom for ECU" wait="100">
+                    <in>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::NmEcuNetworkRequest">1</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Wait up to 10s for FullCom on channel" timeout="10000" joincondition="all">
+                    <sysvar namespace="StartApplication" name="NmTesterComMode">
+                        <eq>1</eq>
+                    </sysvar>
+                    <sysvar namespace="StartApplication" name="NmEcuUserNetworkRequestState">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+    <!-- ************************************************************************* -->
+    <!-- ***                        MEM Use Case Templates                     *** -->
+    <!-- ************************************************************************* -->
+        <testcasetemplate name="Write and Read NV block template" version="2.0">
+            <paramdef name="parDescription" default="Verify that the application can write and read non-volatile data."/>
+            <paramdef name="parBlockSelector"/>
+            <description>$parDescription$</description>
+            <preparation>
+                <vardef title="The value which is written" name="valueToWrite" type="int">0</vardef>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate MEM Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">1</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">1</sysvar>
+                    </expected>
+                </statechange>
+                <statechange title="Set active block" wait="500">
+                    <in>
+                        <sysvar name="StartApplication::MemNvBlockSelector">$parBlockSelector$</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::MemNvBlockSelector">$parBlockSelector$</sysvar>
+                    </expected>
+                </statechange>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::MemNvStore">0</sysvar>
+                    <sysvar name="StartApplication::MemNvStoreValue">0</sysvar>
+                    <sysvar name="StartApplication::MemNvReadCurrValue">0</sysvar>
+                    <sysvar name="StartApplication::MemNvPendingExtended">0</sysvar>
+                </set>
+                <awaitvaluematch title="Wait for initial read operation after use case activation to complete" timeout="10000" joincondition="any">
+                    <sysvar name="StartApplication::MemNvPendingExtended">
+                        <eq>4</eq>
+                    </sysvar>
+                    <sysvar name="StartApplication::MemNvPendingExtended">
+                        <eq>6</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </preparation>
+            <for_loop title="Repeat writing and reading of the NV block with the values 0, 15 and 30" loopvar="valueToWrite" startvalue="0" stopvalue="31" increment="15">
+                <set title="Set the new value to write">
+                    <sysvar name="StartApplication::MemNvStoreValue">
+                        <var name="valueToWrite"/>
+                    </sysvar>
+                </set>
+                <statechange title="Trigger writing of the value. After the write is complete the read operation is started automatically" wait="100" resettime="100">
+                    <in>
+                        <sysvar name="StartApplication::MemNvStore">1</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::MemNvStore">1</sysvar>
+                    </expected>
+                </statechange>
+                <wait title="Wait to allow for transmission of control signals" time="1000"/>
+                <awaitvaluematch title="Wait for the read operation to complete and verify that the received value is the one which was previously set to be written" timeout="10000" joincondition="all">
+                    <sysvar name="StartApplication::MemNvReadCurrValue">
+                        <eq>
+                            <var name="valueToWrite"/>
+                        </eq>
+                    </sysvar>
+                    <sysvar name="StartApplication::MemNvPendingExtended">
+                        <eq>4</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </for_loop>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+        <!-- ************************************************************************* -->
+        <!-- ***                   WDG Use Case Templates                          *** -->
+        <!-- ************************************************************************* -->
+        <testcasetemplate name="AliveSupervisionIndicationWithinAcceptedRange template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parInsideRangeCycleTime" />
+            <description>$parDescription$</description>
+            <preparation>
+                <vardef title="counter variable for the for-loop" name="loopCounter" type="int">0</vardef>
+                <vardef title="store the last uptime value" name="oldUptime" type="int">0</vardef>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate WDG Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">4</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">4</sysvar>
+                    </expected>
+                </statechange>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::WdgPlayStatus">2</sysvar>
+                </set>
+            </preparation>
+            <statechange title="Set the initial cycle time" wait="100">
+                <in>
+                    <sysvar name="StartApplication::WdgAliveIndicationCycleTime">$parInsideRangeCycleTime$</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::WdgAliveIndicationCycleTime">$parInsideRangeCycleTime$</sysvar>
+                </expected>
+            </statechange>
+            <for_loop title="Repeat the evaluation of the uptime" loopvar="loopCounter" startvalue="0" stopvalue="5" increment="1">
+                <varset name="oldUptime">
+                    <sysvar name="StartApplication::WdgUptimeCounter" />
+                </varset>
+                <wait title="Wait 1s before next evaluation of the uptime" time="1000"/>
+                <awaitvaluematch title="Verify that the uptime either increases or saturates at 255s" timeout="300" joincondition="any">
+                    <sysvar name="StartApplication::WdgUptimeCounter">
+                        <gt><var name="oldUptime"/></gt>
+                    </sysvar>
+                    <sysvar name="StartApplication::WdgUptimeCounter">
+                        <eq>255</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </for_loop>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+
+        <testcasetemplate name="AliveSupervisionIndicationOutsideAcceptedRange template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parInsideRangeCycleTime" />
+            <paramdef name="parOutsideRangeCycleTime" />
+            <description>$parDescription$</description>
+            <preparation>
+                <vardef title="counter variable for the for-loop" name="loopCounter" type="int">0</vardef>
+                <vardef title="store the last uptime value" name="oldUptime" type="int">0</vardef>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate WDG Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">4</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">4</sysvar>
+                    </expected>
+                </statechange>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::WdgPlayStatus">2</sysvar>
+                </set>
+            </preparation>
+            <statechange title="Set the initial cycle time" wait="100">
+                <in>
+                    <sysvar name="StartApplication::WdgAliveIndicationCycleTime">$parInsideRangeCycleTime$</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::WdgAliveIndicationCycleTime">$parInsideRangeCycleTime$</sysvar>
+                </expected>
+            </statechange>
+            <for_loop title="Repeat the evaluation of the uptime before the reset" loopvar="loopCounter" startvalue="0" stopvalue="3" increment="1">
+                <varset name="oldUptime">
+                    <sysvar name="StartApplication::WdgUptimeCounter" />
+                </varset>
+                <wait title="Wait 1s before next evaluation of the uptime" time="1000"/>
+                <awaitvaluematch title="Verify that the uptime either increases or saturates at 255s" timeout="300" joincondition="any">
+                    <sysvar name="StartApplication::WdgUptimeCounter">
+                        <gt><var name="oldUptime"/></gt>
+                    </sysvar>
+                    <sysvar name="StartApplication::WdgUptimeCounter">
+                        <eq>255</eq>
+                    </sysvar>
+                </awaitvaluematch>
+            </for_loop>
+            <statechange title="Set the cycle time outside the accepted range" wait="100">
+                <in>
+                    <sysvar name="StartApplication::WdgAliveIndicationCycleTime">$parOutsideRangeCycleTime$</sysvar>
+                </in>
+                <expected>
+                    <sysvar name="StartApplication::WdgAliveIndicationCycleTime">$parOutsideRangeCycleTime$</sysvar>
+                </expected>
+            </statechange>
+            <awaitvaluematch title="Verify that the reset occurs based on an uptime smaller than 2s" timeout="2300" joincondition="all">
+                <sysvar name="StartApplication::WdgUptimeCounter">
+                    <le>2</le>
+                </sysvar>
+            </awaitvaluematch>
+            <for_loop title="Repeat the evaluation of the uptime after the reset" loopvar="loopCounter" startvalue="0" stopvalue="5" increment="1">
+                <varset name="oldUptime">
+                    <sysvar name="StartApplication::WdgUptimeCounter" />
+                </varset>
+                <wait title="Wait 1s before next evaluation of the uptime" time="1000"/>
+                <awaitvaluematch title="Verify that the uptime increases" timeout="300" joincondition="all">
+                    <sysvar name="StartApplication::WdgUptimeCounter">
+                        <gt><var name="oldUptime"/></gt>
+                    </sysvar>
+                </awaitvaluematch>
+            </for_loop>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+        <!-- ************************************************************************* -->
+        <!-- ***                   XCP Use Case Templates                          *** -->
+        <!-- ************************************************************************* -->
+        <testcasetemplate name="DownAndUpload template" version="2.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parXcpCurrentChannel" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate XCP Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">5</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">5</sysvar>
+                    </expected>
+                </statechange>
+                <statechange title="Initialize variables" wait="1000">
+                    <in>
+                        <sysvar name="StartApplication::XcpCurrentChannel">$parXcpCurrentChannel$</sysvar>
+                        <sysvar name="StartApplication::XcpPlayStatus">0</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::XcpCurrentChannel">$parXcpCurrentChannel$</sysvar>
+                        <sysvar name="StartApplication::XcpPlayStatus">0</sysvar>
+                    </expected>
+                </statechange>
+            </preparation>
+            <set title="Set sensor value to 254, triggers download from Master to Slave">
+                <sysvar name="StartApplication::XcpInput">254</sysvar>
+            </set>
+            <awaitvaluematch title="Verify that the uploaded value from the Slave is equal to the downloaded value from the Master." timeout="2000" joincondition="all">
+                <sysvar name="StartApplication::XcpOutput">
+                    <eq>254</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <set title="Set sensor value to 128, triggers download from Master to Slave">
+                <sysvar name="StartApplication::XcpInput">128</sysvar>
+            </set>
+            <awaitvaluematch title="Verify that the uploaded value from the Slave is equal to the downloaded value from the Master." timeout="2000" joincondition="all">
+                <sysvar name="StartApplication::XcpOutput">
+                    <eq>128</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <set title="Set sensor value to 0, triggers download from Master to Slave">
+                <sysvar name="StartApplication::XcpInput">0</sysvar>
+            </set>
+            <awaitvaluematch title="Verify that the uploaded value from the Slave is equal to the downloaded value from the Master." timeout="2000" joincondition="all">
+                <sysvar name="StartApplication::XcpOutput">
+                    <eq>0</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+        <!-- ************************************************************************* -->
+        <!-- ***                  SECURITY Use Case Templates                      *** -->
+        <!-- ************************************************************************* -->
+        <testcasetemplate name="CsmKeyHandling template" version="1.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parKeySelector" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate SECURITY Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">13</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">13</sysvar>
+                    </expected>
+                </statechange>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::SecurityKeySelector">$parKeySelector$</sysvar>
+                    <sysvar name="StartApplication::SecurityKeysAreEqual">0</sysvar>
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityKeySetValidFail">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacSetMacKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacSetMacKeySetValidFailed">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoSetEcuDecKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoSetEcuDecKeySetValidFailed">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoSetEcuEncKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoSetEcuEncKeySetValidFailed">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+            </preparation>
+            <set title="Set the input key to a predefined value">
+                <sysvar name="StartApplication::SecurityKeySelectorForTestScript">$parKeySelector$</sysvar>
+            </set>
+            <wait title="Wait to allow System Variable to change" time="10"/>
+            <set title="Trigger setting of the given input key value">
+                <sysvar name="StartApplication::SecuritySetKey">1</sysvar>
+            </set>
+            <awaitvaluematch title="Verify that key set valid result is successful" timeout="5000" joincondition="all">
+                <sysvar name="StartApplication::SecurityKeySetValidSuccess">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <wait title="Wait to allow processing on ECU" time="750"/>
+            <set title="Trigger getting of the stored key value">
+                <sysvar name="StartApplication::SecurityGetKey">1</sysvar>
+            </set>
+            <awaitvaluematch title="Verify that the input key value equals the output key value which was sent back by the ECU" timeout="5000" joincondition="all">
+                <sysvar name="StartApplication::SecurityKeysAreEqual">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+        <testcasetemplate name="MacGenerate template" version="1.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate SECURITY Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">13</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">13</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::SecurityKeySelector">0</sysvar>
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityKeySetValidFail">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacGeneratedMacsAreEqual">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacSetMacKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacSetMacKeySetValidFailed">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <set title="Set the MAC key to a predefined value">
+                    <sysvar name="StartApplication::SecurityKeySelectorForTestScript">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variable to change" time="10"/>
+                <set title="Trigger setting of the given input key value">
+                    <sysvar name="StartApplication::SecuritySetKey">1</sysvar>
+                </set>
+                <awaitvaluematch title="Verify that key set valid result is successful" timeout="5000" joincondition="all">
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <wait title="Wait to allow processing on ECU" time="750"/>
+            </preparation>
+            <set title="Set input message for MAC Generate">
+                <sysvar name="StartApplication::SecurityMacInput">This message is used for the MAC Generate operation. The Tester generates a MAC and the ECU generates a MAC. Both MACs will be compared afterwards.</sysvar>
+            </set>
+            <set title="Trigger MAC Generate operation">
+                <sysvar name="StartApplication::SecurityMacGenerate">1</sysvar>
+            </set>
+            <awaitvaluematch title="Verify that the Tester MAC equals the ECU MAC which was sent back by the ECU" timeout="5000" joincondition="all">
+                <sysvar name="StartApplication::SecurityMacGeneratedMacsAreEqual">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+        <testcasetemplate name="MacVerify template" version="1.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate SECURITY Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">13</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">13</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::SecurityKeySelector">0</sysvar>
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityKeySetValidFail">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacVerifyAuthentic">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacVerifyInauthentic">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacSetMacKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityMacSetMacKeySetValidFailed">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <set title="Set the MAC key to a predefined value">
+                    <sysvar name="StartApplication::SecurityKeySelectorForTestScript">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variable to change" time="10"/>
+                <set title="Trigger setting of the given input key value">
+                    <sysvar name="StartApplication::SecuritySetKey">1</sysvar>
+                </set>
+                <awaitvaluematch title="Verify that key set valid result is successful" timeout="5000" joincondition="all">
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <wait title="Wait to allow processing on ECU" time="750"/>
+            </preparation>
+            <set title="Set input message for MAC Generate">
+                <sysvar name="StartApplication::SecurityMacInput">This message and the generated Tester MAC are used for the MAC Verify operation. The Tester generates a MAC for the given input message. The Tester MAC and the message is transmitted to the ECU for authenticity verification based on ECU MAC key.</sysvar>
+            </set>
+            <set title="Trigger MAC Generate operation">
+                <sysvar name="StartApplication::SecurityMacVerify">1</sysvar>
+            </set>
+            <awaitvaluematch title="Verify that the received MAC Verify result indicated an authentical message" timeout="5000" joincondition="all">
+                <sysvar name="StartApplication::SecurityMacVerifyAuthentic">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+        <testcasetemplate name="DecryptionAndEncryption template" version="1.0">
+            <paramdef name="parDescription" />
+            <paramdef name="parCANoeVersion" default="80200" />
+            <description>$parDescription$</description>
+            <preparation>
+                <set title="Clear error log">
+                    <sysvar name="StartApplication::ErrorLog"></sysvar>
+                </set>
+                <statechange title="Activate SECURITY Use Case" wait="1200">
+                    <in>
+                        <sysvar name="StartApplication::UseCaseActivator">13</sysvar>
+                    </in>
+                    <expected>
+                        <sysvar name="StartApplication::UseCaseActivator">13</sysvar>
+                    </expected>
+                </statechange>
+                <awaitvaluematch title="Verify that the current CANoe version is suitable for the Start Application" timeout="10" joincondition="all">
+                    <sysvar name="StartApplication::CANoeVersionInfo">
+                        <ge>$parCANoeVersion$</ge>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Initialize variables">
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityKeySetValidFail">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoEncryptionFlag">1</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoMessagesAreEqual">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoSetEcuDecKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoSetEcuDecKeySetValidFailed">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoSetEcuEncKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityCryptoSetEcuEncKeySetValidFailed">0</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <set title="Switch Key Selector to Dec key">
+                    <sysvar name="StartApplication::SecurityKeySelector">1</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <set title="Set the Dec key to a predefined value">
+                    <sysvar name="StartApplication::SecurityKeySelectorForTestScript">1</sysvar>
+                </set>
+                <wait title="Wait to allow System Variable to change" time="10"/>
+                <set title="Trigger setting of the given input key value">
+                    <sysvar name="StartApplication::SecuritySetKey">1</sysvar>
+                </set>
+                <awaitvaluematch title="Verify that key set valid result is successful" timeout="5000" joincondition="all">
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <set title="Reset KeySetValid status before next KeyElementSet operation">
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">0</sysvar>
+                    <sysvar name="StartApplication::SecurityKeySetValidFail">0</sysvar>
+                </set>
+                <set title="Switch Key Selector to Enc key">
+                    <sysvar name="StartApplication::SecurityKeySelector">2</sysvar>
+                </set>
+                <wait title="Wait to allow System Variables to change" time="10"/>
+                <set title="Set the Enc key to a predefined value">
+                    <sysvar name="StartApplication::SecurityKeySelectorForTestScript">2</sysvar>
+                </set>
+                <wait title="Wait to allow System Variable to change" time="10"/>
+                <set title="Trigger setting of the given input key value">
+                    <sysvar name="StartApplication::SecuritySetKey">1</sysvar>
+                </set>
+                <awaitvaluematch title="Verify that key set valid result is successful" timeout="5000" joincondition="all">
+                    <sysvar name="StartApplication::SecurityKeySetValidSuccess">
+                        <eq>1</eq>
+                    </sysvar>
+                </awaitvaluematch>
+                <wait title="Wait to allow processing on ECU" time="750"/>
+            </preparation>
+            <set title="Set input message for encryption">
+                <sysvar name="StartApplication::SecurityCryptoInput">This message is used for encryption on Tester side based on the Tester Enc key. Afterwards it is transmitted to the ECU and decrypted with the ECU Dec key. The decrypted message is encrypted on ECU side again with the ECU Enc key and transmitted to the Tester. Finally the Tester decrypts the message again with the Tester Dec key.</sysvar>
+            </set>
+            <set title="Send encrypted message to the ECU">
+                <sysvar name="StartApplication::SecurityCryptoSend">1</sysvar>
+            </set>
+            <awaitvaluematch title="Verify that the received and decrypted message is equal to the transmitted message" timeout="5000" joincondition="all">
+                <sysvar name="StartApplication::SecurityCryptoMessagesAreEqual">
+                    <eq>1</eq>
+                </sysvar>
+            </awaitvaluematch>
+            <completion>
+                <valuecomment>
+                    <description></description>
+                    <sysvar name="StartApplication::ErrorLog"/>
+                </valuecomment>
+            </completion>
+        </testcasetemplate>
+    </templates>
+
+    <!-- ************************************************************************* -->
+    <!-- ***                    Template Instances                             *** -->
+    <!-- ************************************************************************* -->
+        <testgroup title="Usecase COM">
+            <testgroup title="CAN Data Transmission and Reception">
+                <templateinstances template="DataTransmission template">
+                    <testcaseinstance ident="TCASE-375705" title="CAN Data Transmission ( CAN )">
+                        <paramvalue name="parDescription">Verify that the application can transmit data on CAN using signals or signal groups.
+                        Ecu Rx: 'RxData',
+                        Ecu Tx signal: 'Signal_MyECU_SecOC_Tx1_omsg_SecOC_MyECU_Tx_oCAN_fe3fbdd2_Tx'.</paramvalue>
+                        <paramvalue name="parComSignalPairSelector">0</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="DataReception template">
+                    <testcaseinstance ident="TCASE-375706" title="CAN Data Reception ( CAN )">
+                        <paramvalue name="parDescription">Verify that the application can receive data on CAN using signals or signal groups.
+                        Ecu Rx signal: 'Signal_MyECU_SecOC_Rx1_omsg_SecOC_MyECU_Rx_oCAN_985386a6_Rx',
+                        Ecu Tx signal: 'Signal_MyECU_SecOC_Tx1_omsg_SecOC_MyECU_Tx_oCAN_fe3fbdd2_Tx'.</paramvalue>
+                        <paramvalue name="parComSignalPairSelector">0</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="DataTransmission template">
+                    <testcaseinstance ident="TCASE-394602" title="CAN-FD Data Transmission ( CAN )">
+                        <paramvalue name="parDescription">Verify that the application can transmit data on CAN_FD using signals or signal groups.
+                        Ecu Rx: 'RxData',
+                        Ecu Tx signal: 'Signal_StartAppl_TxData_MyECU_omsg_StartAppl_Tx_MyECU_oCAN_8c58228b_Tx'.</paramvalue>
+                        <paramvalue name="parComSignalPairSelector">1</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="DataReception template">
+                    <testcaseinstance ident="TCASE-394603" title="CAN-FD Data Reception ( CAN )">
+                        <paramvalue name="parDescription">Verify that the application can receive data on CAN_FD using signals or signal groups.
+                        Ecu Rx signal: 'Signal_StartAppl_RxData_MyECU_omsg_StartAppl_Rx_MyECU_oCAN_315f9453_Rx',
+                        Ecu Tx signal: 'Signal_StartAppl_TxData_MyECU_omsg_StartAppl_Tx_MyECU_oCAN_8c58228b_Tx'.</paramvalue>
+                        <paramvalue name="parComSignalPairSelector">1</paramvalue>
+                        <paramvalue name="parCANoeVersion">80506</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="LIN Data Transmission and Reception">
+                <templateinstances template="DataTransmission template">
+                    <testcaseinstance ident="TCASE-375709" title="LIN Data Transmission ( LIN )">
+                        <paramvalue name="parDescription">Verify that the application can transmit data on LIN using signals.
+                        Ecu Rx: 'RxData',
+                        Ecu Tx signal: 'Sig_StartAppl_LinData_Tx_oFrame_LinTr_MyECU_oLIN00_d383dc6b_Tx'.</paramvalue>
+                        <paramvalue name="parComSignalPairSelector">2</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="DataReception template">
+                    <testcaseinstance ident="TCASE-375710" title="LIN Data Reception ( LIN )">
+                        <paramvalue name="parDescription">Verify that the application can receive data on LIN using signals.
+                        Ecu Rx signal: 'Sig_StartAppl_LinData_Rx_oFrame_LinTr_Slave1_oLIN00_149fe319_Rx',
+                        Ecu Tx signal: 'Sig_StartAppl_LinData_Tx_oFrame_LinTr_MyECU_oLIN00_d383dc6b_Tx'.</paramvalue>
+                        <paramvalue name="parComSignalPairSelector">2</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="FlexRay Data Transmission and Reception">
+                <templateinstances template="DataTransmission template">
+                    <testcaseinstance ident="TCASE-375707" title="FlexRay Data Transmission ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that the application can transmit data on FlexRay using signals or signal groups.
+                        Ecu Rx: 'RxData',
+                        Ecu Tx signal: 'StartAppl_Fr_MyECU_TX_Data_oPDU_Fr_StartAppl_MyECU_TX_6a5990c2_Tx'.</paramvalue>
+                        <paramvalue name="parComSignalPairSelector">3</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="DataReception template">
+                    <testcaseinstance ident="TCASE-375708" title="FlexRay Data Reception ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that the application can receive data on FlexRay using signals or signal groups.
+                        Ecu Rx signal: 'StartAppl_Fr_BothECU_RX_Data_oPDU_Fr_StartAppl_BothECU_RX_052b6b3f_Rx',
+                        Ecu Tx signal: 'StartAppl_Fr_MyECU_TX_Data_oPDU_Fr_StartAppl_MyECU_TX_6a5990c2_Tx'.</paramvalue>
+                        <paramvalue name="parComSignalPairSelector">3</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+        </testgroup>
+        <testgroup title="Usecase DIAG">
+            <testgroup title="Diagnostics over CAN">
+                <templateinstances template="BasicRequestResponseViaUDS template">
+                    <testcaseinstance ident="TCASE-478915" title="Basic Request/Response via UDS over CAN ( CAN )">
+                        <paramvalue name="parDescription">Verify that a DCM request can be sent and a response can be received via UDS over CAN</paramvalue>
+                        <paramvalue name="parDiagChannel">0</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="ReadDiagnosticDataViaUDS template">
+                    <testcaseinstance ident="TCASE-481982" title="Read Diagnostic Data via UDS over CAN ( CAN )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be read via UDS over CAN</paramvalue>
+                        <paramvalue name="parDiagChannel">0</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="WriteDiagnosticDataViaUDS template">
+                    <testcaseinstance ident="TCASE-483095" title="Write Diagnostic Data via UDS over CAN ( CAN )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be written via UDS over CAN</paramvalue>
+                        <paramvalue name="parDiagChannel">0</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="Diagnostic Event Handling">
+                <templateinstances template="DiagnosticEventHandlingWithFreezeFrameAndWithoutDebouncing template">
+                    <testcaseinstance ident="TCASE-379331" title="Diagnostic Event Handling with FreezeFrame and without Debouncing ( CAN )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be written and read via UDS over CAN</paramvalue>
+                        <paramvalue name="parDiagChannel">0</paramvalue>
+                    </testcaseinstance>
+                    <testcaseinstance ident="TCASE-379331" title="Diagnostic Event Handling with FreezeFrame and without Debouncing ( Ethernet )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be written and read via UDS over Ethernet</paramvalue>
+                        <paramvalue name="parDiagChannel">1</paramvalue>
+                        <paramvalue name="parCANoeVersion">80503</paramvalue>
+                    </testcaseinstance>
+                    <testcaseinstance ident="TCASE-379331" title="Diagnostic Event Handling with FreezeFrame and without Debouncing ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be written and read via UDS over FlexRay</paramvalue>
+                        <paramvalue name="parDiagChannel">2</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="Diagnostics over Ethernet">
+                <templateinstances template="BasicRequestResponseViaUDS template">
+                    <testcaseinstance ident="TCASE-478917" title="Basic Request/Response via UDS over Ethernet ( Ethernet )">
+                        <paramvalue name="parDescription">Verify that a DCM request can be sent and a response can be received via UDS over Ethernet</paramvalue>
+                        <paramvalue name="parDiagChannel">1</paramvalue>
+                        <paramvalue name="parCANoeVersion">80503</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="ReadDiagnosticDataViaUDS template">
+                    <testcaseinstance ident="TCASE-481984" title="Read Diagnostic Data via UDS over Ethernet ( Ethernet )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be read via UDS over Ethernet</paramvalue>
+                        <paramvalue name="parDiagChannel">1</paramvalue>
+                        <paramvalue name="parCANoeVersion">80503</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="WriteDiagnosticDataViaUDS template">
+                    <testcaseinstance ident="TCASE-483097" title="Write Diagnostic Data via UDS over Ethernet ( Ethernet )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be written via UDS over Ethernet</paramvalue>
+                        <paramvalue name="parDiagChannel">1</paramvalue>
+                        <paramvalue name="parCANoeVersion">80503</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="Diagnostics over FlexRay">
+                <templateinstances template="BasicRequestResponseViaUDS template">
+                    <testcaseinstance ident="TCASE-478916" title="Basic Request/Response via UDS over FlexRay ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that a DCM request can be sent and a response can be received via UDS over FlexRay</paramvalue>
+                        <paramvalue name="parDiagChannel">2</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="ReadDiagnosticDataViaUDS template">
+                    <testcaseinstance ident="TCASE-481983" title="Read Diagnostic Data via UDS over FlexRay ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be read via UDS over FlexRay</paramvalue>
+                        <paramvalue name="parDiagChannel">2</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="WriteDiagnosticDataViaUDS template">
+                    <testcaseinstance ident="TCASE-483096" title="Write Diagnostic Data via UDS over FlexRay ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that a diagnostic data record (DID) can be written via UDS over FlexRay</paramvalue>
+                        <paramvalue name="parDiagChannel">2</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+        </testgroup>
+        <testgroup title="Usecase MEM">
+            <testgroup title="Write and Read Nonvolatile Memory">
+                <templateinstances template="Write and Read NV block template">
+                    <testcaseinstance ident="TCASE-379342" title="Write and Read NV block (Block 1, FEE)">
+                        <paramvalue name="parDescription">Verify that the application can write and read non-volatile data.</paramvalue>
+                        <paramvalue name="parBlockSelector">0</paramvalue>
+                    </testcaseinstance>
+                    <testcaseinstance ident="TCASE-379342" title="Write and Read NV block (Block 2, EA)">
+                        <paramvalue name="parDescription">Verify that the application can write and read non-volatile data.</paramvalue>
+                        <paramvalue name="parBlockSelector">1</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+        </testgroup>
+        <testgroup title="Usecase NM">
+            <testgroup title="Wakeup and Sleep on CAN">
+                <templateinstances template="InternalWakeupAutosarNm template">
+                    <testcaseinstance ident="TCASE-393480" title="Internal Wakeup on CAN with Autosar NM ( CAN )">
+                        <paramvalue name="parDescription">Verify that the application can trigger the transition from Bus Sleep to Normal Operation on CAN</paramvalue>
+                        <paramvalue name="parNmCurrentChannel">0</paramvalue>
+                        <paramvalue name="parNmNoComTimeout">20000</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="NmVoteReceptionAutosarNm template">
+                    <testcaseinstance ident="TCASE-393482" title="NM Vote Reception on CAN with Autosar NM ( CAN )">
+                        <paramvalue name="parDescription">Verify that the DUT keeps the CAN channel awake as long as it receives NM messages.</paramvalue>
+                        <paramvalue name="parNmCurrentChannel">0</paramvalue>
+                        <paramvalue name="parNmNoComTime">25000</paramvalue>
+                        <paramvalue name="parNmNmMsgTimeOut">200</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="Wakeup and Sleep on LIN">
+                <templateinstances template="InternalWakeupLin template">
+                    <testcaseinstance ident="TCASE-393590" title="Internal Wakeup on LIN ( LIN )">
+                        <paramvalue name="parDescription">Verify that the application can trigger the transition from Bus Sleep to Normal Operation on LIN</paramvalue>
+                        <paramvalue name="parNmCurrentChannel">1</paramvalue>
+                        <paramvalue name="parNmNoComTimeout">7500</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="Wakeup and Sleep on FlexRay">
+                <templateinstances template="InternalWakeupAutosarNm template">
+                    <testcaseinstance ident="TCASE-393585" title="Internal Wakeup on FlexRay with Autosar NM ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that the application can trigger the transition from Bus Sleep to Normal Operation on FlexRay</paramvalue>
+                        <paramvalue name="parNmCurrentChannel">2</paramvalue>
+                        <paramvalue name="parNmNoComTimeout">10000</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="NmVoteReceptionAutosarNm template">
+                    <testcaseinstance ident="TCASE-393587" title="NM Vote Reception on FlexRay with Autosar NM ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that the DUT keeps the FlexRay channel awake as long as it receives NM messages.</paramvalue>
+                        <paramvalue name="parNmCurrentChannel">2</paramvalue>
+                        <paramvalue name="parNmNoComTime">15000</paramvalue>
+                        <paramvalue name="parNmNmMsgTimeOut">640</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+        </testgroup>
+        <testgroup title="Usecase WDG">
+            <testgroup title="WdgM Alive Supervision">
+                <templateinstances template="AliveSupervisionIndicationWithinAcceptedRange template">
+                    <testcaseinstance ident="TCASE-420589" title="Number of Alive Supervision Indications within the Accepted Range">
+                        <paramvalue name="parDescription">Verify that the DUT does not perform a reset when the number of alive indications issued by the test application complies with the configured acceptance range.</paramvalue>
+                        <paramvalue name="parInsideRangeCycleTime">20</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="AliveSupervisionIndicationOutsideAcceptedRange template">
+                    <testcaseinstance ident="TCASE-420590" title="Number of Alive Supervision Indications outside the Accepted Range">
+                        <paramvalue name="parDescription">Verify that the DUT does perform a reset when the number of alive indications issued by the test application does not comply with the configured acceptance range.</paramvalue>
+                        <paramvalue name="parInsideRangeCycleTime">20</paramvalue>
+                        <paramvalue name="parOutsideRangeCycleTime">120</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+        </testgroup>
+        <testgroup title="Usecase XCP">
+            <testgroup title="XCP Download and Upload over CAN">
+                <templateinstances template="DownAndUpload template">
+                    <testcaseinstance ident="TCASE-489438" title="XCP Download and Upload over CAN ( CAN )">
+                        <paramvalue name="parDescription">Verify that the Master can download data to the DUT as well as upload data from the DUT over a CAN channel.</paramvalue>
+                        <paramvalue name="parXcpCurrentChannel">0</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="XCP Download and Upload over Ethernet">
+                <templateinstances template="DownAndUpload template">
+                    <testcaseinstance ident="TCASE-659730" title="XCP Download and Upload over Ethernet ( Ethernet )">
+                        <paramvalue name="parDescription">Verify that the Master can download data to the DUT as well as upload data from the DUT over a Ethernet channel.</paramvalue>
+                        <paramvalue name="parXcpCurrentChannel">1</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="XCP Download and Upload over FlexRay">
+                <templateinstances template="DownAndUpload template">
+                    <testcaseinstance ident="TCASE-489437" title="XCP Download and Upload over FlexRay ( FlexRay )">
+                        <paramvalue name="parDescription">Verify that the Master can download data to the DUT as well as upload data from the DUT over a FlexRay channel.</paramvalue>
+                        <paramvalue name="parXcpCurrentChannel">2</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+        </testgroup>
+        <testgroup title="Usecase SECURITY">
+            <testgroup title="Key Management">
+                <templateinstances template="CsmKeyHandling template">
+                    <testcaseinstance ident="TCASE-2189659" title="Csm Key Handling (MAC Key)">
+                        <paramvalue name="parDescription">Verify that the application can set and get a Csm key.\nSet MAC key to: 0xA1 0xB2 0xC3 0xD4 0xE5 0xF6 0x17 0x18 0x2A 0x3B 0x4C 0x5D 0x6E 0x7F 0x81 0x82.</paramvalue>
+                        <paramvalue name="parKeySelector">0</paramvalue>
+                    </testcaseinstance>
+                    <testcaseinstance ident="TCASE-2189659" title="Csm Key Handling (Dec Key)">
+                        <paramvalue name="parDescription">Verify that the application can set and get a Csm key.\nSet Dec key to: 0xAA 0xBB 0xCC 0xDD 0x11 0x22 0x33 0x44 0xA1 0xB1 0xC1 0xD1 0xE1 0xE2 0xF3 0xF4.</paramvalue>
+                        <paramvalue name="parKeySelector">1</paramvalue>
+                    </testcaseinstance>
+                    <testcaseinstance ident="TCASE-2189659" title="Csm Key Handling (Enc Key)">
+                        <paramvalue name="parDescription">Verify that the application can set and get a Csm key.\nSet Enc key to: 0xA1 0xA2 0xA3 0xA4 0xB2 0xB3 0xB4 0xB5 0xC3 0xC4 0xC5 0xC6 0xD4 0xD5 0xD6 0xD7.</paramvalue>
+                        <paramvalue name="parKeySelector">2</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="MAC">
+                <templateinstances template="MacGenerate template">
+                    <testcaseinstance ident="TCASE-2189660" title="MAC Generate">
+                        <paramvalue name="parDescription">Verify that the DUT can generate a MAC for a given message and MAC Key.</paramvalue>
+                        <paramvalue name="parCANoeVersion">110003</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+                <templateinstances template="MacVerify template">
+                    <testcaseinstance ident="TCASE-2189661" title="MAC Verify">
+                        <paramvalue name="parDescription">Verify that the DUT can do an authenticity verification for a given message and corresponding MAC.</paramvalue>
+                        <paramvalue name="parCANoeVersion">110003</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+            <testgroup title="Crypto">
+                <templateinstances template="DecryptionAndEncryption template">
+                    <testcaseinstance ident="TCASE-2189662" title="Decryption and Encryption of messages">
+                        <paramvalue name="parDescription">Verify that the DUT can decrypt received messages and encrypt them again.</paramvalue>
+                        <paramvalue name="parCANoeVersion">110003</paramvalue>
+                    </testcaseinstance>
+                </templateinstances>
+            </testgroup>
+        </testgroup>
+</testmodule>
+

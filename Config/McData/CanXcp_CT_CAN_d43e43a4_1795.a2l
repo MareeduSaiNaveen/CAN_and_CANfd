@@ -1,0 +1,102 @@
+/**********************************************************************************************************************
+ *  COPYRIGHT
+ *  -------------------------------------------------------------------------------------------------------------------
+ *  \verbatim
+ *
+ *                 This software is copyright protected and proprietary to Vector Informatik GmbH.
+ *                 Vector Informatik GmbH grants to you only those rights as set out in the license conditions.
+ *                 All other rights remain with Vector Informatik GmbH.
+ *  \endverbatim
+ *  -------------------------------------------------------------------------------------------------------------------
+ *  LICENSE
+ *  -------------------------------------------------------------------------------------------------------------------
+ *            Module: Xcp
+ *           Program: MSR_Vector_SLP4
+ *          Customer: AUTOSAR 4 Evaluation Bundle for CANoe/VTT
+ *       Expiry Date: Not restricted
+ *  Ordered Derivat.: VTT
+ *    License Scope : The usage is restricted to CBD1500710_D15
+ *
+ *  -------------------------------------------------------------------------------------------------------------------
+ *  FILE DESCRIPTION
+ *  -------------------------------------------------------------------------------------------------------------------
+ *              File: CanXcp_CT_CAN_d43e43a4_1795.a2l
+ *   Generation Time: 2026-03-30 10:55:40
+ *           Project: Demo - Version 1.0
+ *          Delivery: CBD1500710_D15
+ *      Tool Version: DaVinci Configurator Classic (beta) 5.26.30 SP1
+ *
+ *
+ *********************************************************************************************************************/
+
+/**********************************************************************************************************************
+ ! BETA VERSION                                                                                                       !
+ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ ! This version of DaVinci Configurator Classic and/or the related Basic Software Package is BETA software.               !
+ ! BETA Software is basically operable, but not sufficiently tested, verified and/or qualified for use in series      !
+ ! production and/or in vehicles operating on public or non-public roads.                                             !
+ ! In particular, without limitation, BETA Software may cause unpredictable ECU behavior, may not provide all         !
+ ! functions necessary for use in series production and/or may not comply with quality requirements which are         !
+ ! necessary according to the state of the art. BETA Software must not be used in series production.                  !
+ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+**********************************************************************************************************************/
+
+
+    /begin XCP_ON_CAN
+      0x0102 /* XCP on CAN version */
+      CAN_ID_MASTER   1795 /* CMD/STIM */
+      CAN_ID_SLAVE    1796 /* RES/ERR/EV/SERV/DAQ */
+      BAUDRATE        500000 /* BAUDRATE */
+      SAMPLE_POINT    75 /* SAMPLE_POINT */
+      SAMPLE_RATE     SINGLE /* SAMPLE_RATE */
+      BTL_CYCLES      16 /* BTL_CYCLES */
+      SJW             1 /* length synchr. segment */
+       
+      MAX_DLC_REQUIRED  /* master to slave frames always to have DLC = MAX_DLC = 8 */ 
+      /begin CAN_FD
+        MAX_DLC                         8 /* DLC of CAN frame */
+        CAN_FD_DATA_TRANSFER_BAUDRATE   1000000 /* Baudrate [Hz] */
+        SAMPLE_POINT                    75 /* Sample Point Receiver */
+        BTL_CYCLES                      16 /* BTL_CYCLES */
+        SJW                             1 /* length synchr. segment */
+         MAX_DLC_REQUIRED               /* Master to Slave Max DLC */
+        SECONDARY_SAMPLE_POINT          0 /* Sender Sample Point */
+        TRANSCEIVER_DELAY_COMPENSATION  OFF
+      /end CAN_FD
+      /begin PROTOCOL_LAYER 
+        0x0104 
+        2000
+        10000
+        2000
+        2000
+        2000
+        2000
+        0
+        8 /* kXcpMaxCto */
+        8 /* kXcpMaxDto */
+        BYTE_ORDER_MSB_LAST /* Byte Order */
+        ADDRESS_GRANULARITY_BYTE
+        OPTIONAL_CMD GET_COMM_MODE_INFO
+        OPTIONAL_CMD SET_MTA
+        OPTIONAL_CMD UPLOAD
+        OPTIONAL_CMD SHORT_UPLOAD
+        OPTIONAL_CMD DOWNLOAD
+        OPTIONAL_CMD DOWNLOAD_NEXT
+        OPTIONAL_CMD SHORT_DOWNLOAD
+        OPTIONAL_CMD SET_DAQ_PTR
+        OPTIONAL_CMD WRITE_DAQ
+        OPTIONAL_CMD SET_DAQ_LIST_MODE
+        OPTIONAL_CMD GET_DAQ_LIST_MODE
+        OPTIONAL_CMD START_STOP_DAQ_LIST
+        OPTIONAL_CMD START_STOP_SYNCH
+        OPTIONAL_CMD GET_DAQ_PROCESSOR_INFO
+        OPTIONAL_CMD GET_DAQ_RESOLUTION_INFO
+        OPTIONAL_CMD GET_DAQ_EVENT_INFO
+        OPTIONAL_CMD FREE_DAQ
+        OPTIONAL_CMD ALLOC_DAQ
+        OPTIONAL_CMD ALLOC_ODT
+        OPTIONAL_CMD ALLOC_ODT_ENTRY
+        COMMUNICATION_MODE_SUPPORTED  BLOCK  
+      /end PROTOCOL_LAYER        
+    /end XCP_ON_CAN
+

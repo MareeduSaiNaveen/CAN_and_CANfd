@@ -1,0 +1,301 @@
+[*]	Start of measurement 04:52:12.503 pm
+[W]	Node '<< default >>' (NodeLayer) LIN channel 1: LIN API call LINStopScheduler() ignored! This command can only be used when LIN-Master node is simulated!
+[*]	Triggered → Event Validation Start
+[*]	Msg503 Event Frame
+[*]	FAIL: First Delay
+[*]	Msg126 Event Frame
+[*]	FAIL: First Delay
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg123 PASS: 1000 ms
+[*]	Msg500 PASS: 1000 ms
+[*]	Msg124 PASS: 500 ms
+[*]	Msg501 PASS: 501 ms
+[*]	Msg503 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg126 Event Frame
+[*]	FAIL: Repetition
+[*]	Msg501 PASS: 499 ms
+[*]	Msg124 PASS: 500 ms
+[*]	30 sec completed → Event checking stopped
+[*]	End of measurement 04:53:17.431 pm

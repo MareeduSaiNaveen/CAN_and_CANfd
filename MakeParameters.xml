@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MakeParameters xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <VersionInfo MajorVer="0" MinorVer="0" BuildVer="2" PrivateVer="0">
+    <ProcessName>Vector.VTT.Shared.dll</ProcessName>
+  </VersionInfo>
+  <Timestamp>2026-05-25T13:54:31.6605645+05:30</Timestamp>
+  <GlobalMakeStepList>
+    <MakeStep FullName="Vector.VTT.Generator.CreateSimulationSetup" Duration="1000">2026-05-25T13:54:20.9522995+05:30</MakeStep>
+    <MakeStep FullName="Vector.VTT.Generator.GenerateVsProject" HashCode="7a256e397399c608e0a89602f137a253" Duration="10559">2026-05-25T13:54:31.5222423+05:30</MakeStep>
+  </GlobalMakeStepList>
+  <EcuInfoList>
+    <EcuInfo>
+      <EcuName>MyECU</EcuName>
+      <MakeStepList>
+        <MakeStep FullName="Vector.VTT.Generator.GenerateRteHooksNG" HashCode="18bb88f5a49bb96c9183dc3089e795fc" Duration="6491">2026-05-25T13:54:20.8627722+05:30</MakeStep>
+        <MakeStep FullName="Vector.VTT.Generator.PopulateSourceFiles" HashCode="0f96d42e9c3ec4c59ef6cbb3b35bc865" Duration="1000">2026-05-12T12:59:05.7765263+05:30</MakeStep>
+      </MakeStepList>
+    </EcuInfo>
+  </EcuInfoList>
+</MakeParameters>

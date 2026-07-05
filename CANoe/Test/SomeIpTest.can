@@ -1,0 +1,413 @@
+/*@!Encoding:1252*/
+includes
+{
+  
+}
+
+variables
+{
+  /* refer to CAPL online help of SomeIpOpenLocalApplicationEndpoint */
+  const dword SOMEIP_APP_ENDPOINT_TP_UDP         = 17;
+  const dword SOMEIP_APP_ENDPOINT_TP_TCP         = 6;
+  const dword SOMEIP_SERVICE_PORT_BASICS         = 30501;
+  const dword SOMEIP_SERVICE_ID_BASICS           = 10;
+  const dword SOMEIP_SERVICE_INSTANCEID_BASICS   = 1;
+  const dword SOMEIP_EVENTGROUP_ID_BASICS        = 1;
+  const dword SOMEIP_SERVICE_PORT_MATHS          = 30491;
+  const dword SOMEIP_SERVICE_ID_MATHS            = 11;
+  const dword SOMEIP_SERVICE_INSTANCEID_MATHS    = 2;
+  const dword SOMEIP_EVENTGROUP_ID_MATHS         = 3;
+  const dword SOMEIP_EVENT_ID_MATHS_TRIANGLE     = 0x8001;
+  const dword SOMEIP_EVENT_ID_BASICS_ECHO        = 0x8001;
+  const dword SOMEIPTEST_MATHS_TRIANGLE_CYCLE_MS = 50;
+  const dword SOMEIPTEST_MATHS_TRIANGLE_ONE_SEC  = 1000;
+  
+  dword SomeIp_AppEndPoint_Basics;
+  dword SomeIp_ServiceInstance_Basics;
+  dword SomeIp_EventGroup_Basics;
+  dword SomeIp_EventHandler_Basics;
+  pdu * SOMEIP_PDU_ID_BASICS_ECHO;
+
+  dword SomeIp_AppEndPoint_Maths;
+  dword SomeIp_ServiceInstance_Maths;
+  dword SomeIp_EventGroup_Maths;
+  dword SomeIp_EventConsumer_Maths;
+
+  dword SomeIp_MethodCall_Maths_Add;
+  dword SomeIp_MethodCall_Maths_Div;
+  dword SomeIp_MethodCall_Maths_Mul;
+  dword SomeIp_MethodCall_Maths_Sub;
+
+  byte SomeIpTest_InitStatus;
+  word SomeIpTest_EvtCounter;
+  float SomeIpTest_TriangleValue;
+  float SomeIpTest_fResult;
+
+}
+
+testfunction TestSdEvents()
+{
+  char reportText[512];
+  char errCode[256];
+
+  SomeIpTest_InitStatus = 0;
+  SomeIpTest_TriangleValue = 0;
+  SomeIpTest_EvtCounter = 0;
+
+  /* wait some time network startup */
+  testWaitForTimeout(2000);
+  
+  SomeIp_AppEndPoint_Basics = SomeIpOpenLocalApplicationEndpoint(SOMEIP_APP_ENDPOINT_TP_UDP, SOMEIP_SERVICE_PORT_BASICS);
+  if (SomeIp_AppEndPoint_Basics == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Opening Application Endpoint 'Basics' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Opening Application Endpoint 'Basics' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_AppEndPoint_Maths = SomeIpOpenLocalApplicationEndpoint(SOMEIP_APP_ENDPOINT_TP_UDP, SOMEIP_SERVICE_PORT_MATHS);
+  if (SomeIp_AppEndPoint_Maths == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Opening Application Endpoint 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Opening Application Endpoint 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_ServiceInstance_Basics = SomeIpCreateProvidedServiceInstance(SomeIp_AppEndPoint_Basics, SOMEIP_SERVICE_ID_BASICS, SOMEIP_SERVICE_INSTANCEID_BASICS);
+  if (SomeIp_ServiceInstance_Basics == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Creating Server Service 'Basics' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Creating Server Service 'Basics' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_ServiceInstance_Maths = SomeIpCreateConsumedServiceInstance(SomeIp_AppEndPoint_Maths, SOMEIP_SERVICE_ID_MATHS, SOMEIP_SERVICE_INSTANCEID_MATHS);
+  if (SomeIp_ServiceInstance_Maths == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Creating Client Service 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Creating Client Service 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_EventGroup_Basics = SomeIpAddProvidedEventGroup(SomeIp_ServiceInstance_Basics, SOMEIP_EVENTGROUP_ID_BASICS);
+  if (SomeIp_EventGroup_Basics == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Creating Event Group of Server Service 'Basics' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Creating Event Group of Server Service 'Basics' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_EventGroup_Maths = SomeIpAddConsumedEventGroup(SomeIp_ServiceInstance_Maths, SOMEIP_EVENTGROUP_ID_MATHS);
+  if (SomeIp_EventGroup_Maths == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Adding Event Group of Client Service 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Adding Event Group of Client Service 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_EventConsumer_Maths = SomeIpCreateEventConsumer(SomeIp_ServiceInstance_Maths, SOMEIP_EVENT_ID_MATHS_TRIANGLE, "OnMathsEvent_Triangle");
+  if (SomeIp_EventConsumer_Maths == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Installing Consumer of Event Group of Client Service 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Installing Consumer of Event Group of Client Service 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_EventHandler_Basics = SomeIpAddEvent(SomeIp_ServiceInstance_Basics, SOMEIP_EVENT_ID_BASICS_ECHO, "OnBasicsEvent_Echo");
+  if (SomeIp_EventHandler_Basics == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Installing Event Handler of Server Service 'Basics' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Installing Event Handler of Server Service 'Basics' successful.");
+    testStepPass(reportText);
+    SomeIpAddEventToEventgroup(SomeIp_EventGroup_Basics, SomeIp_EventHandler_Basics);
+
+    /* wait some time to let client subscribe to server */
+    testWaitForTimeout(300);
+    SomeIpTest_InitStatus = 1;
+
+    /* let test run for 1 second */
+    testWaitForTimeout(SOMEIPTEST_MATHS_TRIANGLE_ONE_SEC);
+    if (SomeIpTest_EvtCounter >= (SOMEIPTEST_MATHS_TRIANGLE_ONE_SEC / SOMEIPTEST_MATHS_TRIANGLE_CYCLE_MS) - 1) {
+      snprintf(reportText, elCount(reportText), "Received %d events of Maths:Triangle", SomeIpTest_EvtCounter);
+      testStepPass(reportText);
+    }
+    else {
+      snprintf(reportText, elCount(reportText), "Received %d events of Maths:Triangle, but expected at least %d events", SomeIpTest_EvtCounter, (SOMEIPTEST_MATHS_TRIANGLE_ONE_SEC / SOMEIPTEST_MATHS_TRIANGLE_CYCLE_MS) - 1);
+      testStepFail(reportText);
+    }
+  }
+  
+  /* Tear down services */
+  SomeIpTest_InitStatus = 0;
+  SomeIpRemoveEventConsumer(SomeIp_EventConsumer_Maths);
+  SomeIpRemoveEvent(SomeIp_EventHandler_Basics);
+  SomeIpRemoveConsumedEventGroup(SomeIp_EventGroup_Maths);
+  SomeIpRemoveProvidedEventGroup(SomeIp_EventGroup_Basics);
+  SomeIpReleaseConsumedServiceInstance(SomeIp_ServiceInstance_Maths);
+  SomeIpReleaseProvidedServiceInstance(SomeIp_ServiceInstance_Basics);
+  SomeIpCloseLocalApplicationEndpoint(SomeIp_AppEndPoint_Maths);
+  SomeIpCloseLocalApplicationEndpoint(SomeIp_AppEndPoint_Basics);
+
+  /* wait a little to let ECU disconnect */
+  testWaitForTimeout(200);
+}
+
+testfunction TestSdMethods()
+{
+  char reportText[512];
+  char errCode[256];
+  
+  dword opA;
+  dword opB;
+
+  SomeIp_AppEndPoint_Maths = SomeIpOpenLocalApplicationEndpoint(SOMEIP_APP_ENDPOINT_TP_UDP, SOMEIP_SERVICE_PORT_MATHS);
+  if (SomeIp_AppEndPoint_Maths == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Opening Application Endpoint 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Opening Application Endpoint 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_ServiceInstance_Maths = SomeIpCreateConsumedServiceInstance(SomeIp_AppEndPoint_Maths, SOMEIP_SERVICE_ID_MATHS, SOMEIP_SERVICE_INSTANCEID_MATHS);
+  if (SomeIp_ServiceInstance_Basics == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Creating Client Service 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Creating Client Service 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_MethodCall_Maths_Add = SomeIpCreateMethodCall(SomeIp_ServiceInstance_Maths,31,"OnMethodResponse_MathsAdd");
+  if (SomeIp_MethodCall_Maths_Add == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Creating Method call 'Add' of Service 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Creating Method call 'Add' of Service 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_MethodCall_Maths_Div = SomeIpCreateMethodCall(SomeIp_ServiceInstance_Maths,34,"OnMethodResponse_MathsDiv");
+  if (SomeIp_MethodCall_Maths_Div == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Creating Method call 'Div' of Service 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Creating Method call 'Div' of Service 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_MethodCall_Maths_Mul = SomeIpCreateMethodCall(SomeIp_ServiceInstance_Maths,33,"OnMethodResponse_MathsMul");
+  if (SomeIp_MethodCall_Maths_Mul == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Creating Method call 'Mul' of Service 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Creating Method call 'Mul' of Service 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  SomeIp_MethodCall_Maths_Sub = SomeIpCreateMethodCall(SomeIp_ServiceInstance_Maths,32,"OnMethodResponse_MathsSub");
+  if (SomeIp_MethodCall_Maths_Sub == 0) {
+    SomeIpGetLastErrorText(256, errCode);
+    snprintf(reportText, elCount(reportText), "Creating Method call 'Sub' of Service 'Maths' failed with error '%s'", errCode);
+    testStepFail(reportText);
+  }
+  else {
+    snprintf(reportText, elCount(reportText), "Creating Method call 'Sub' of Service 'Maths' successful.");
+    testStepPass(reportText);
+  }
+
+  /* Create operands randomly */
+  opA = random(256);
+  opB = random(256);
+  
+  /* Execute local calculation */
+  SomeIpTest_fResult = opA+opB;
+
+  /* Execute remote operation to see, if it delivers the same result */
+  SomeIpSetValueDWord(SomeIp_MethodCall_Maths_Add, "operand1", opA);
+  SomeIpSetValueDWord(SomeIp_MethodCall_Maths_Add, "operand2", opB);
+  SomeIpCallMethod(SomeIp_MethodCall_Maths_Add);
+
+  testWaitForTimeout(50);
+  
+  /* Create operands randomly */
+  opA = random(256);
+  opB = random(256);
+  
+  /* Execute local calculation */
+  SomeIpTest_fResult = opA*opB;
+
+  /* Execute remote operation to see, if it delivers the same result */
+  SomeIpSetValueDWord(SomeIp_MethodCall_Maths_Mul, "operand1", opA);
+  SomeIpSetValueDWord(SomeIp_MethodCall_Maths_Mul, "operand2", opB);
+  SomeIpCallMethod(SomeIp_MethodCall_Maths_Mul);
+
+  testWaitForTimeout(50);
+  
+  /* Create operands randomly */
+  opA = random(256);
+  opB = random(256);
+  
+  /* Execute local calculation */
+  SomeIpTest_fResult = (int)opA-(int)opB;
+
+  /* Execute remote operation to see, if it delivers the same result */
+  SomeIpSetValueDWord(SomeIp_MethodCall_Maths_Sub, "operand1", opA);
+  SomeIpSetValueDWord(SomeIp_MethodCall_Maths_Sub, "operand2", opB);
+  SomeIpCallMethod(SomeIp_MethodCall_Maths_Sub);
+
+  testWaitForTimeout(50);
+  
+  /* Create operands randomly */
+  opA = random(256);
+  opB = random(256)+1;  /* avoid division by zero */
+  
+  /* Execute local calculation */
+  SomeIpTest_fResult = (float)opA/(float)opB;
+
+  /* Execute remote operation to see, if it delivers the same result */
+  SomeIpSetValueDWord(SomeIp_MethodCall_Maths_Div, "operand1", opA);
+  SomeIpSetValueDWord(SomeIp_MethodCall_Maths_Div, "operand2", opB);
+  SomeIpCallMethod(SomeIp_MethodCall_Maths_Div);
+
+  testWaitForTimeout(50);
+  
+  SomeIpRemoveMethodCall(SomeIp_MethodCall_Maths_Add);
+  SomeIpRemoveMethodCall(SomeIp_MethodCall_Maths_Div);
+  SomeIpRemoveMethodCall(SomeIp_MethodCall_Maths_Mul);
+  SomeIpRemoveMethodCall(SomeIp_MethodCall_Maths_Sub);
+  SomeIpReleaseConsumedServiceInstance(SomeIp_ServiceInstance_Maths);
+  SomeIpCloseLocalApplicationEndpoint(SomeIp_AppEndPoint_Maths);
+}
+
+void OnMathsEvent_Triangle(dword eventHandle, dword msgHandle)
+{
+  if (eventHandle == SomeIp_EventConsumer_Maths) {
+    if (SomeIpTest_InitStatus > 0) {
+      SomeIpTest_TriangleValue = SomeIpGetValueFloat(msgHandle, "sample");
+      SomeIpTriggerEvent(SomeIp_EventHandler_Basics);
+    }
+  }
+}
+
+void OnBasicsEvent_Echo(dword eventHandle, dword msgHandle)
+{
+  if (eventHandle == SomeIp_EventHandler_Basics) {
+    SomeIpTest_EvtCounter++;  /* increase counter to show test success state */
+    SomeIpSetValueFloat(msgHandle, "value", -SomeIpTest_TriangleValue);
+  }
+}
+
+void OnMethodResponse_MathsAdd(dword methodCallHandle, dword messageResponseHandle )
+{
+  char reportText[512];
+  char errCode[256];
+
+  if (SomeIp_MethodCall_Maths_Add == methodCallHandle) {
+    float result;
+
+    result = SomeIpGetValueFloat(messageResponseHandle, "result");
+    if (result == SomeIpTest_fResult) {
+      snprintf(reportText, elCount(reportText), "Method call to Add delivered expected result %f", SomeIpTest_fResult);
+      testStepPass(reportText);
+    }
+    else {
+      snprintf(reportText, elCount(reportText), "Method call to Add delivered result %f instead of expected result %f", result, SomeIpTest_fResult);
+      testStepFail(reportText);
+    }
+  }
+}
+
+void OnMethodResponse_MathsDiv(dword methodCallHandle, dword messageResponseHandle )
+{
+  char reportText[512];
+  char errCode[256];
+
+  if (SomeIp_MethodCall_Maths_Div == methodCallHandle) {
+    float result;
+
+    result = SomeIpGetValueFloat(messageResponseHandle, "result");
+    if (((result - SomeIpTest_fResult) <= 0.000001) && ((SomeIpTest_fResult - result) <= 0.000001)) {
+      snprintf(reportText, elCount(reportText), "Method call to Div delivered expected result %f", SomeIpTest_fResult);
+      testStepPass(reportText);
+    }
+    else {
+      snprintf(reportText, elCount(reportText), "Method call to Div delivered result %f instead of expected result %f", result, SomeIpTest_fResult);
+      testStepFail(reportText);
+    }
+  }
+}
+
+void OnMethodResponse_MathsMul(dword methodCallHandle, dword messageResponseHandle )
+{
+  char reportText[512];
+  char errCode[256];
+
+  if (SomeIp_MethodCall_Maths_Mul == methodCallHandle) {
+    float result;
+
+    result = SomeIpGetValueFloat(messageResponseHandle, "result");
+    if (result == SomeIpTest_fResult) {
+      snprintf(reportText, elCount(reportText), "Method call to Mul delivered expected result %f", SomeIpTest_fResult);
+      testStepPass(reportText);
+    }
+    else {
+      snprintf(reportText, elCount(reportText), "Method call to Mul delivered result %f instead of expected result %f", result, SomeIpTest_fResult);
+      testStepFail(reportText);
+    }
+  }
+}
+
+void OnMethodResponse_MathsSub(dword methodCallHandle, dword messageResponseHandle )
+{
+  char reportText[512];
+  char errCode[256];
+
+  if (SomeIp_MethodCall_Maths_Sub == methodCallHandle) {
+    float result;
+
+    result = SomeIpGetValueFloat(messageResponseHandle, "result");
+    if (result == SomeIpTest_fResult) {
+      snprintf(reportText, elCount(reportText), "Method call to Sub delivered expected result %f", SomeIpTest_fResult);
+      testStepPass(reportText);
+    }
+    else {
+      snprintf(reportText, elCount(reportText), "Method call to Sub delivered result %f instead of expected result %f", result, SomeIpTest_fResult);
+      testStepFail(reportText);
+    }
+  }
+}

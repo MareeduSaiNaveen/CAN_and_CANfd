@@ -1,0 +1,7 @@
+ifneq ($(STARTAPPLGENDATA_DIR),)
+  APP_SOURCE_LST += $(STARTAPPLGENDATA_DIR)\Source\StartApplication.c
+  APP_SOURCE_LST += $(STARTAPPLGENDATA_DIR)\Source\StartApplicationCanIf.c
+  APP_SOURCE_LST += $(STARTAPPLGENDATA_DIR)\Source\BswInit.c
+else
+  $(error STARTAPPLGENDATA_DIR is not set, this variable must specify the path to Makefile.StartApplication)
+endif
